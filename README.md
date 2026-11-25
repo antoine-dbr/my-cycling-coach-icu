@@ -2,12 +2,34 @@
 
 My Cycling Coach ICU is an independent cycling coach built around Intervals.icu. The first version will run as an assistant skill for Intervals.icu Supporters and use the official connector to read each rider’s training. Riders will keep their preferences in their Intervals.icu Coaching file so they can switch assistants and carry their coaching rules with them.
 
-## First milestone
+## Development status
 
-1. During onboarding, read the rider’s existing coaching rules. Ask about available time, focused sessions, recurring group rides, and any goals the rider wants to share.
-2. Show the rider the proposed changes to their Coaching file and save them after approval.
-3. In a fresh conversation, use the saved commitments and recent riding to suggest a week. Count a hard group ride toward the rider’s preferred number of focused sessions.
+The ChatGPT-first skill supports conversational onboarding, coaching style, ad-hoc ride feedback and workout changes, illness/injury recovery, bounded coaching memory, and one combined weekly review/week-ahead automation template. There is no custom backend or fixed plan end date.
 
-For example, a rider with six available hours, two focused sessions, and a hard three-hour Saturday group ride has three hours left for the rest of the week and room for one more focused session.
+Focused sessions and group rides are separate commitments. Two focused sessions plus a hard Saturday group ride can mean three hard days; the coach can lighten or drop focused work based on recovery. Intervals.icu activities, wellness, and the calendar hold training facts. The Coaching file holds preferences, current decisions/restrictions, and a rolling six-week history. Its updates require preview and approval; scheduled runs only propose changes.
+
+## Develop and package
+
+Python 3.12+ is the only development dependency. From the repository root:
+
+```sh
+python3 scripts/validate.py
+python3 -m unittest discover -s tests -v
+python3 scripts/build.py
+python3 scripts/evals.py list
+python3 scripts/evals.py prepare --case partial-onboarding --output /tmp/coach-eval
+```
+
+The build writes `dist/my-cycling-coach-icu-0.1.0.zip` plus a SHA-256 checksum. Only the plugin manifest and skill resources ship. Evals, development tools, athlete data, and credentials are excluded.
+
+See [ChatGPT setup](docs/chatgpt-setup.md), [testing](docs/testing.md), and [architecture](docs/architecture.md). A repository marketplace supports desktop development clients. Building a ZIP does not publish a directory listing or establish cloud/mobile/scheduled support.
+
+Start with: “Use My Cycling Coach ICU to set up my coach.”
+
+## Live validation still required
+
+No live athlete records or automation are created by development, building, or installation. Before pilot use, verify Supporter access, refresh the connector's tools and Library permissions, test approved coaching-file persistence in a fresh chat, and prove a scheduled ChatGPT run loads the skill and reads current training and memory. Delivery defaults to Sunday at 18:00 in the rider's confirmed IANA timezone, including DST.
+
+ChatGPT is the only v1 target. Other assistants can reuse the coaching references and fixtures with their own adapter, package, and integration validation.
 
 [Intervals.icu connector](https://www.intervals.icu/connector/) · [Coaching file documentation](https://www.intervals.icu/connector/coaching-rules/)

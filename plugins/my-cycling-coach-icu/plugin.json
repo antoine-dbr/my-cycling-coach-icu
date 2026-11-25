@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "my-cycling-coach-icu",
+  "version": "0.1.0",
+  "description": "An ongoing cycling coach using Intervals.icu preferences, recent training, and recovery.",
+  "author": {"name": "antoine-dbr"},
+  "repository": "https://github.com/antoine-dbr/my-cycling-coach-icu",
+  "extensions": {"com.openai": {
+    "onboardingSkill": "./skills/cycling-coach/SKILL.md",
+    "interface": {
+      "displayName": "My Cycling Coach ICU",
+      "shortDescription": "Cycling coaching for the week you actually ride",
+      "longDescription": "Onboard, review rides, adapt workouts, and propose the week ahead using the official Intervals.icu connector. Requires a Supporter account and a separately authorized connector connection.",
+      "developerName": "antoine-dbr",
+      "category": "Productivity",
+      "defaultPrompt": [
+        "Use My Cycling Coach ICU to set up my coach.",
+        "Use My Cycling Coach ICU to review my week and propose next week.",
+        "Use My Cycling Coach ICU to adapt tomorrow's workout."
+      ]
+    }
+  }}
+}
