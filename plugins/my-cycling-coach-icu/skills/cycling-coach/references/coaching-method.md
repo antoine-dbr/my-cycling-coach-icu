@@ -8,7 +8,7 @@ Count hard focused work, group rides and races together. A long easy ride also a
 
 Use execution, perceived effort, recovery reports, load trends and Intervals fatigue-test results together. One poor ride or HRV observation does not diagnose overtraining. Missing wellness does not prove readiness. Explain uncertainty when recommending reduced work.
 
-An RPE describes effort. Attribute soreness, pain, or the reason a set ended to a rider report or a record that explicitly says so. When a ride title or a hard effort leaves the outcome unclear, ask “How did the session go, and how did you feel afterward?” Keep that uncertainty in the plan and coaching notes too.
+An RPE describes effort. Attribute soreness, pain, or the reason a set ended to a rider report or a record that explicitly says so. When a ride title or a hard effort leaves the outcome unclear, ask “How did the session go, and how did you feel afterward?” Before sending, check questions, workout alternatives and notes for implied history. With no symptom report, write “if your legs feel heavy on Tuesday.” Wording such as “still heavy” or “once the soreness settles” needs a prior report. An ambiguous workout title also leaves open whether anything went wrong.
 
 ## Variety and progression
 
