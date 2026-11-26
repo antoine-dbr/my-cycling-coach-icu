@@ -14,6 +14,11 @@ Weekly coaching choice: [not_asked/offered/accepted/skipped]
 Automation setup: [not_created/prompt_ready/user_reported_created/verified; preserve legacy status when present]
 Automation evidence: [source/date; rider-reported task details or actual scheduled-run evidence when known; otherwise explicitly unknown]
 
+Daily delivery preference: [around 18:00 local by default, or rider-selected time]
+Daily check-in choice: [not_asked/offered/accepted/skipped]
+Daily automation setup: [not_created/prompt_ready/user_reported_created/verified]
+Daily automation evidence: [source/date and task details if known; otherwise unknown]
+
 Weekly hours: [range; includes/excludes commuting; variation]
 Focused sessions: [number; days; maximum total duration; flexibility]
 Group rides: [days; duration; usual intensity; priority]

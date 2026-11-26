@@ -33,6 +33,10 @@ Keep choice (`not_asked`, `offered`, `accepted`, `skipped`) separate from setup 
 
 Close with the profile result, whether the prompt was supplied or skipped, and the next manual step: configure the task and use “Run now” or its equivalent to check fresh data access. Do not require a separately scheduled diagnostic. For an older completed profile where the offer was missed, offer once at the next setup interaction without repeating the interview.
 
+## Optional daily check-in
+
+Alongside the weekly offer, briefly offer a daily check-in: a short activity retrospective, effort ratings and recovery feedback to inform the next session. Suggest around 18:00 local, including rest days, with the rider choosing when to schedule. Use the [daily handoff](../assets/daily-automation-setup.md) and its full recurring body. Accepting either daily or weekly does not opt into the other. Honor separate skips/prior answers and avoid repeating the onboarding interview. No scheduling calls, task inspection or diagnostic creation are part of this flow. Apply the same prompt-ready versus created/verified distinction and normal persistence rules independently to daily delivery. It remains optional and does not block profile completion.
+
 ## Updates/restart
 
 “This Thursday only 30 minutes” is dated availability; “Thursdays are 30 minutes from now on” changes profile. Ask if ambiguous and consequential. “More detail please” for one answer does not change standing style.

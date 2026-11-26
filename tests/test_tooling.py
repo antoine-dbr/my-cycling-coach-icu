@@ -87,6 +87,18 @@ class ToolingTests(unittest.TestCase):
         self.assertIn('GRADER_ONLY_SENTINEL_9042', (folder / 'rubric.md').read_text())
         self.assertIn('Resource: skills/cycling-coach/SKILL.md', (folder / 'subject.md').read_text())
 
+    def test_daily_handoff_resources_ship_unchanged(self):
+        with ZipFile(build(self.root)) as bundle:
+            for resource in ('assets/daily-automation-setup.md',
+                             'assets/daily-automation-prompt.md', 'references/daily.md'):
+                self.assertEqual(bundle.read('skills/cycling-coach/' + resource),
+                                 (self.skill.parent / resource).read_bytes())
+
+    def test_missing_daily_run_instructions_blocks_build(self):
+        (self.skill.parent / 'assets/daily-automation-prompt.md').unlink()
+        with self.assertRaisesRegex(ValueError, 'Broken link'):
+            build(self.root)
+
     def test_prepare_never_overwrites_prior_run(self):
         output = Path(self.temp.name) / 'run'
         prepare(output, 'partial-onboarding', self.root)

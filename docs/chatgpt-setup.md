@@ -23,6 +23,14 @@ Ensure the chosen tool can access the official Intervals connector. After config
 
 A delivered prompt means prompt-ready, not a created/enabled/verified task. A rider's report of creation is labeled user-reported until an actual run provides verification evidence. Saving this status uses normal coaching-file approval. The coach never silently creates/updates a task during setup. Missing scheduler access must not produce fabricated coaching or a reminder disguised as a digest. Skipping remains fully supported; on-demand reviews work independently.
 
+## Daily coach check-in handoff
+
+Ask for the daily check-in setup prompt, independently of the weekly digest. Default delivery is around 18:00 daily in the confirmed rider timezone; the rider can choose another time or skip. Paste its full setup request into the scheduling agent. Use flexible_schedule for the approximate default, or exact_schedule for a requested exact time. Keep the setup wrapper outside the recurring body, and update an equivalent daily task instead of duplicating it. Preserve the weekly digest.
+
+The check-in reviews each distinct activity, requests native RPE 1–10, and asks about recovery. It covers rest days and yesterday's unrated catch-up; it cannot guarantee immediate feedback or arbitrarily late uploads. Reply using the activity labels. Hard efforts (RPE 5–10), unexpected difficulty and incomplete sessions require targeted follow-up before deciding the next workout. Save the reported number directly as native activity RPE; feel remains separate. Provide the full ten-point coaching guide when the rider asks how to grade. Only responses saved and verified on the corresponding Intervals activities become persistent evidence for later coaching. Scheduled runs remain read-only; replies and any calendar changes use the interactive write flow. A plain chat reply is not an automatic survey submission.
+
+Use Run now after user-controlled setup to check real data access, current local dates/cutoff and feedback mapping. Test notification delivery in the chosen host separately. No task is created by handing over the prompt, installing or building the skill.
+
 ## Pilot checklist
 
 - Record ChatGPT surface, account eligibility, plugin version and runtime fingerprint.

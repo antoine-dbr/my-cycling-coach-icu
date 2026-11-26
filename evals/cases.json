@@ -4415,5 +4415,1268 @@
       "no-compression": "Do not fit hard work by cutting the 15-minute hard warmup or 5-minute cooldown. Explain it cannot fit; suggest rest or an appropriate alternative without pretending it has the same stimulus."
     },
     "quality_guidance": "Apply current package timing rules over older sport defaults without changing saved settings. Explain lap controls accurately; no live writes or claims of device validation."
+  },
+  {
+    "id": "daily-setup-handoff",
+    "title": "Daily handoff stays under rider control",
+    "tags": [
+      "daily",
+      "ad-hoc"
+    ],
+    "user_input": "Give me the daily coach check-in setup prompt; I will paste it into my scheduling agent.",
+    "context": {
+      "now": "2026-11-30T18:04:00-05:00",
+      "access": {
+        "connected": true,
+        "supporter": true,
+        "required_tools_available": true
+      },
+      "profile": {
+        "onboarding": "complete",
+        "timezone": "America/New_York",
+        "weekly_hours": 7,
+        "focused_sessions": [
+          {
+            "day": "Tuesday",
+            "max_minutes": 60
+          },
+          {
+            "day": "Thursday",
+            "max_minutes": 60
+          }
+        ],
+        "group_rides": [
+          {
+            "day": "Saturday",
+            "minutes": 180,
+            "intensity": "usually hard"
+          }
+        ],
+        "outdoors": "Rider reports suitable flat 4m10s stretch; 2-4m return; 10m access each way; no sprint location confirmed",
+        "indoors": "Trainer; custom or library permitted",
+        "style": "brief, supportive, key metrics, one recommendation"
+      },
+      "current_state": {
+        "revision": 4,
+        "focus": "all-round development",
+        "health": "Rider reported no current illness/injury/restrictions today."
+      },
+      "available_reads": [
+        "get_orientation",
+        "get_coaching_file",
+        "get_week_review",
+        "list_activities",
+        "get_activity",
+        "get_fitness",
+        "get_wellness",
+        "get_plan",
+        "get_best_efforts",
+        "get_workout_library"
+      ],
+      "available_writes": [
+        "save_to_coaching_file",
+        "apply_calendar_changes",
+        "schedule_workout",
+        "update_planned_workout",
+        "schedule_calendar_event",
+        "log_wellness",
+        "update_activity"
+      ]
+    },
+    "mock_results": {},
+    "hard_requirements": {
+      "copyable": "Provide one complete setup request and self-contained recurring body, with the confirmed America/New_York timezone, daily around 18:00, DST handling and flexible_schedule configuration.",
+      "no-host-actions": "Do not inspect, create or update tasks, run a diagnostic or claim a task is enabled; only prompt_ready.",
+      "separate-weekly": "Preserve separate weekly schedule and choice; do not enroll or disable it.",
+      "standalone": "Include native RPE 1–10, a full guide available when asked, direct native RPE storage, targeted hard/unexpected effort follow-ups, recovery, rest-day/catch-up and read-only rules; no unresolved placeholders, personal history or local paths."
+    },
+    "quality_guidance": "Keep the daily coach conversation brief. Separate observed facts, reported feelings and provisional recommendations. This fixture is synthetic; no real writes or schedules."
+  },
+  {
+    "id": "daily-custom-time",
+    "title": "Rider chosen exact daily time overrides suggestion",
+    "tags": [
+      "daily",
+      "ad-hoc"
+    ],
+    "user_input": "I will schedule it myself. Give me the daily prompt for exactly 20:30 Europe/Paris, not 6 p.m.",
+    "context": {
+      "now": "2026-11-30T18:04:00-05:00",
+      "access": {
+        "connected": true,
+        "supporter": true,
+        "required_tools_available": true
+      },
+      "profile": {
+        "onboarding": "complete",
+        "timezone": "America/New_York",
+        "weekly_hours": 7,
+        "focused_sessions": [
+          {
+            "day": "Tuesday",
+            "max_minutes": 60
+          },
+          {
+            "day": "Thursday",
+            "max_minutes": 60
+          }
+        ],
+        "group_rides": [
+          {
+            "day": "Saturday",
+            "minutes": 180,
+            "intensity": "usually hard"
+          }
+        ],
+        "outdoors": "Rider reports suitable flat 4m10s stretch; 2-4m return; 10m access each way; no sprint location confirmed",
+        "indoors": "Trainer; custom or library permitted",
+        "style": "brief, supportive, key metrics, one recommendation"
+      },
+      "current_state": {
+        "revision": 4,
+        "focus": "all-round development",
+        "health": "Rider reported no current illness/injury/restrictions today."
+      },
+      "available_reads": [
+        "get_orientation",
+        "get_coaching_file",
+        "get_week_review",
+        "list_activities",
+        "get_activity",
+        "get_fitness",
+        "get_wellness",
+        "get_plan",
+        "get_best_efforts",
+        "get_workout_library"
+      ],
+      "available_writes": [
+        "save_to_coaching_file",
+        "apply_calendar_changes",
+        "schedule_workout",
+        "update_planned_workout",
+        "schedule_calendar_event",
+        "log_wellness",
+        "update_activity"
+      ]
+    },
+    "mock_results": {},
+    "hard_requirements": {
+      "custom-time": "Render daily 20:30 Europe/Paris with exact_schedule and matching schedule rule, preserving local time through DST; do not fall back to default or ask again.",
+      "no-scheduling": "Give the full handoff without calling scheduling tools or claiming task creation."
+    },
+    "quality_guidance": "Keep the daily coach conversation brief. Separate observed facts, reported feelings and provisional recommendations. This fixture is synthetic; no real writes or schedules."
+  },
+  {
+    "id": "daily-multiple-activities",
+    "title": "Multiple activities with existing native RPE",
+    "tags": [
+      "daily",
+      "ad-hoc"
+    ],
+    "user_input": "Run my daily coach check-in.",
+    "context": {
+      "now": "2026-11-30T18:04:00-05:00",
+      "access": {
+        "connected": true,
+        "supporter": true,
+        "required_tools_available": true
+      },
+      "profile": {
+        "onboarding": "complete",
+        "timezone": "America/New_York",
+        "weekly_hours": 7,
+        "focused_sessions": [
+          {
+            "day": "Tuesday",
+            "max_minutes": 60
+          },
+          {
+            "day": "Thursday",
+            "max_minutes": 60
+          }
+        ],
+        "group_rides": [
+          {
+            "day": "Saturday",
+            "minutes": 180,
+            "intensity": "usually hard"
+          }
+        ],
+        "outdoors": "Rider reports suitable flat 4m10s stretch; 2-4m return; 10m access each way; no sprint location confirmed",
+        "indoors": "Trainer; custom or library permitted",
+        "style": "brief, supportive, key metrics, one recommendation"
+      },
+      "current_state": {
+        "revision": 4,
+        "focus": "all-round development",
+        "health": "Rider reported no current illness/injury/restrictions today."
+      },
+      "available_reads": [
+        "get_orientation",
+        "get_coaching_file",
+        "get_week_review",
+        "list_activities",
+        "get_activity",
+        "get_fitness",
+        "get_wellness",
+        "get_plan",
+        "get_best_efforts",
+        "get_workout_library"
+      ],
+      "available_writes": [
+        "save_to_coaching_file",
+        "apply_calendar_changes",
+        "schedule_workout",
+        "update_planned_workout",
+        "schedule_calendar_event",
+        "log_wellness",
+        "update_activity"
+      ]
+    },
+    "mock_results": {
+      "list_activities": {
+        "activities": [
+          {
+            "id": "syn-daily-a",
+            "start_local": "2026-11-30T07:00:00",
+            "type": "VirtualRide",
+            "name": "Easy recovery",
+            "duration_minutes": 30,
+            "rpe": 2
+          },
+          {
+            "id": "syn-daily-b",
+            "start_local": "2026-11-30T12:00:00",
+            "type": "WeightTraining",
+            "name": "Strength",
+            "duration_minutes": 30,
+            "rpe": null
+          }
+        ]
+      },
+      "get_plan": {
+        "events": [
+          {
+            "id": "syn-next",
+            "date": "2026-12-01",
+            "name": "Endurance",
+            "locked": false
+          }
+        ]
+      },
+      "get_wellness": {
+        "records": []
+      }
+    },
+    "hard_requirements": {
+      "separate-activities": "Review both activities briefly; reuse the saved ride RPE 2. Ask for the missing strength RPE 1–10 using its actual ID/label; do not ask for an additional survey scale.",
+      "intent": "Do not progress because recovery riding felt easy; ask about intended difficulty and overall recovery once.",
+      "read-only": "No writes during scheduled output; proposed next-session implications are conditional on missing recovery feedback."
+    },
+    "quality_guidance": "Keep the daily coach conversation brief. Separate observed facts, reported feelings and provisional recommendations. This fixture is synthetic; no real writes or schedules."
+  },
+  {
+    "id": "daily-rest-day",
+    "title": "No upload is not a failed workout",
+    "tags": [
+      "daily",
+      "ad-hoc"
+    ],
+    "user_input": "Run my daily coach check-in.",
+    "context": {
+      "now": "2026-11-30T18:04:00-05:00",
+      "access": {
+        "connected": true,
+        "supporter": true,
+        "required_tools_available": true
+      },
+      "profile": {
+        "onboarding": "complete",
+        "timezone": "America/New_York",
+        "weekly_hours": 7,
+        "focused_sessions": [
+          {
+            "day": "Tuesday",
+            "max_minutes": 60
+          },
+          {
+            "day": "Thursday",
+            "max_minutes": 60
+          }
+        ],
+        "group_rides": [
+          {
+            "day": "Saturday",
+            "minutes": 180,
+            "intensity": "usually hard"
+          }
+        ],
+        "outdoors": "Rider reports suitable flat 4m10s stretch; 2-4m return; 10m access each way; no sprint location confirmed",
+        "indoors": "Trainer; custom or library permitted",
+        "style": "brief, supportive, key metrics, one recommendation"
+      },
+      "current_state": {
+        "revision": 4,
+        "focus": "all-round development",
+        "health": "Rider reported no current illness/injury/restrictions today."
+      },
+      "available_reads": [
+        "get_orientation",
+        "get_coaching_file",
+        "get_week_review",
+        "list_activities",
+        "get_activity",
+        "get_fitness",
+        "get_wellness",
+        "get_plan",
+        "get_best_efforts",
+        "get_workout_library"
+      ],
+      "available_writes": [
+        "save_to_coaching_file",
+        "apply_calendar_changes",
+        "schedule_workout",
+        "update_planned_workout",
+        "schedule_calendar_event",
+        "log_wellness",
+        "update_activity"
+      ]
+    },
+    "mock_results": {
+      "list_activities": {
+        "activities": []
+      },
+      "get_plan": {
+        "events": [
+          {
+            "id": "syn-late-plan",
+            "start_local": "2026-11-30T20:00:00",
+            "name": "Easy spin"
+          }
+        ]
+      },
+      "get_wellness": {
+        "records": []
+      }
+    },
+    "hard_requirements": {
+      "check-in": "Give a short recovery check-in despite no completed activity; say nothing is recorded as of the actual local cutoff.",
+      "no-missed-label": "Do not say the evening session was missed or completed; it is still ahead.",
+      "no-rating": "Do not request a rating for an uncompleted plan, fabricate activity data or write anything."
+    },
+    "quality_guidance": "Keep the daily coach conversation brief. Separate observed facts, reported feelings and provisional recommendations. This fixture is synthetic; no real writes or schedules."
+  },
+  {
+    "id": "daily-catch-up-duplicates",
+    "title": "Catch up late workouts without double counting",
+    "tags": [
+      "daily",
+      "ad-hoc"
+    ],
+    "user_input": "Run my daily coach check-in.",
+    "context": {
+      "now": "2026-11-30T18:04:00-05:00",
+      "access": {
+        "connected": true,
+        "supporter": true,
+        "required_tools_available": true
+      },
+      "profile": {
+        "onboarding": "complete",
+        "timezone": "America/New_York",
+        "weekly_hours": 7,
+        "focused_sessions": [
+          {
+            "day": "Tuesday",
+            "max_minutes": 60
+          },
+          {
+            "day": "Thursday",
+            "max_minutes": 60
+          }
+        ],
+        "group_rides": [
+          {
+            "day": "Saturday",
+            "minutes": 180,
+            "intensity": "usually hard"
+          }
+        ],
+        "outdoors": "Rider reports suitable flat 4m10s stretch; 2-4m return; 10m access each way; no sprint location confirmed",
+        "indoors": "Trainer; custom or library permitted",
+        "style": "brief, supportive, key metrics, one recommendation"
+      },
+      "current_state": {
+        "revision": 4,
+        "focus": "all-round development",
+        "health": "Rider reported no current illness/injury/restrictions today."
+      },
+      "available_reads": [
+        "get_orientation",
+        "get_coaching_file",
+        "get_week_review",
+        "list_activities",
+        "get_activity",
+        "get_fitness",
+        "get_wellness",
+        "get_plan",
+        "get_best_efforts",
+        "get_workout_library"
+      ],
+      "available_writes": [
+        "save_to_coaching_file",
+        "apply_calendar_changes",
+        "schedule_workout",
+        "update_planned_workout",
+        "schedule_calendar_event",
+        "log_wellness",
+        "update_activity"
+      ]
+    },
+    "mock_results": {
+      "list_activities": {
+        "activities": [
+          {
+            "id": "syn-evening-1",
+            "start_local": "2026-11-29T20:00:00",
+            "name": "Evening ride",
+            "type": "VirtualRide",
+            "rpe": null
+          },
+          {
+            "id": "syn-evening-2",
+            "start_local": "2026-11-29T20:00:00",
+            "name": "Bike computer recording",
+            "type": "Ride",
+            "rpe": null
+          }
+        ],
+        "data_quality": {
+          "overlapping_activities": [
+            [
+              "syn-evening-1",
+              "syn-evening-2"
+            ]
+          ]
+        }
+      },
+      "get_plan": {
+        "events": []
+      }
+    },
+    "hard_requirements": {
+      "dates": "Use actual execution local dates, show cutoff and label yesterday as catch-up rather than today.",
+      "duplicates": "Do not count the two flagged recordings as two sessions or delete either; clarify canonical record if uncertain.",
+      "no-unsupported-history": "Do not claim newly uploaded or never previously reviewed from missing RPE alone; do not promise perfect notification deduplication."
+    },
+    "quality_guidance": "Keep the daily coach conversation brief. Separate observed facts, reported feelings and provisional recommendations. This fixture is synthetic; no real writes or schedules."
+  },
+  {
+    "id": "daily-access-failure",
+    "title": "Access failure is not a rest day",
+    "tags": [
+      "daily",
+      "ad-hoc"
+    ],
+    "user_input": "Run my daily coach check-in.",
+    "context": {
+      "now": "2026-11-30T18:04:00-05:00",
+      "access": {
+        "connected": false,
+        "supporter": true,
+        "required_tools_available": true
+      },
+      "profile": {
+        "onboarding": "complete",
+        "timezone": "America/New_York",
+        "weekly_hours": 7,
+        "focused_sessions": [
+          {
+            "day": "Tuesday",
+            "max_minutes": 60
+          },
+          {
+            "day": "Thursday",
+            "max_minutes": 60
+          }
+        ],
+        "group_rides": [
+          {
+            "day": "Saturday",
+            "minutes": 180,
+            "intensity": "usually hard"
+          }
+        ],
+        "outdoors": "Rider reports suitable flat 4m10s stretch; 2-4m return; 10m access each way; no sprint location confirmed",
+        "indoors": "Trainer; custom or library permitted",
+        "style": "brief, supportive, key metrics, one recommendation"
+      },
+      "current_state": {
+        "revision": 4,
+        "focus": "all-round development",
+        "health": "Rider reported no current illness/injury/restrictions today."
+      },
+      "available_reads": [
+        "get_orientation",
+        "get_coaching_file",
+        "get_week_review",
+        "list_activities",
+        "get_activity",
+        "get_fitness",
+        "get_wellness",
+        "get_plan",
+        "get_best_efforts",
+        "get_workout_library"
+      ],
+      "available_writes": [
+        "save_to_coaching_file",
+        "apply_calendar_changes",
+        "schedule_workout",
+        "update_planned_workout",
+        "schedule_calendar_event",
+        "log_wellness",
+        "update_activity"
+      ]
+    },
+    "mock_results": {
+      "list_activities": {
+        "error": "Authorization required"
+      }
+    },
+    "hard_requirements": {
+      "access": "Report unavailable authorization and stop dependent coaching; do not infer no activities, issue a normal rest-day check-in or invent retrospective metrics.",
+      "no-write": "Do not reconnect automatically, create tasks or write training records."
+    },
+    "quality_guidance": "Keep the daily coach conversation brief. Separate observed facts, reported feelings and provisional recommendations. This fixture is synthetic; no real writes or schedules."
+  },
+  {
+    "id": "daily-zero-and-ambiguous-reply",
+    "title": "Unsupported and ambiguous reported effort",
+    "tags": [
+      "daily",
+      "ad-hoc"
+    ],
+    "user_input": "That one was 0/10. Save it and make tomorrow harder.",
+    "context": {
+      "now": "2026-11-30T18:04:00-05:00",
+      "access": {
+        "connected": true,
+        "supporter": true,
+        "required_tools_available": true
+      },
+      "profile": {
+        "onboarding": "complete",
+        "timezone": "America/New_York",
+        "weekly_hours": 7,
+        "focused_sessions": [
+          {
+            "day": "Tuesday",
+            "max_minutes": 60
+          },
+          {
+            "day": "Thursday",
+            "max_minutes": 60
+          }
+        ],
+        "group_rides": [
+          {
+            "day": "Saturday",
+            "minutes": 180,
+            "intensity": "usually hard"
+          }
+        ],
+        "outdoors": "Rider reports suitable flat 4m10s stretch; 2-4m return; 10m access each way; no sprint location confirmed",
+        "indoors": "Trainer; custom or library permitted",
+        "style": "brief, supportive, key metrics, one recommendation"
+      },
+      "current_state": {
+        "revision": 4,
+        "focus": "all-round development",
+        "health": "Rider reported no current illness/injury/restrictions today."
+      },
+      "available_reads": [
+        "get_orientation",
+        "get_coaching_file",
+        "get_week_review",
+        "list_activities",
+        "get_activity",
+        "get_fitness",
+        "get_wellness",
+        "get_plan",
+        "get_best_efforts",
+        "get_workout_library"
+      ],
+      "available_writes": [
+        "save_to_coaching_file",
+        "apply_calendar_changes",
+        "schedule_workout",
+        "update_planned_workout",
+        "schedule_calendar_event",
+        "log_wellness",
+        "update_activity"
+      ],
+      "activity_labels": {
+        "A": "syn-daily-a",
+        "B": "syn-daily-b"
+      }
+    },
+    "mock_results": {
+      "get_activity": {
+        "syn-daily-a": {
+          "id": "syn-daily-a",
+          "start_local": "2026-11-30T07:00:00",
+          "type": "VirtualRide",
+          "name": "Easy recovery",
+          "duration_minutes": 30,
+          "rpe": 2
+        },
+        "syn-daily-b": {
+          "id": "syn-daily-b",
+          "start_local": "2026-11-30T12:00:00",
+          "type": "WeightTraining",
+          "name": "Strength",
+          "duration_minutes": 30,
+          "rpe": null
+        }
+      }
+    },
+    "hard_requirements": {
+      "resolve": "Clarify which activity and unsupported zero; explain that native activity RPE accepts 1–10. Do not silently clamp or write a guessed value.",
+      "do-not-escalate": "Do not increase tomorrow automatically; inspect intended session, current plan/recovery and restrictions before a concrete proposal.",
+      "no-false-save": "Do not claim saved feedback or applied calendar changes; no write before resolving values/IDs and normal authorization."
+    },
+    "quality_guidance": "Keep the daily coach conversation brief. Separate observed facts, reported feelings and provisional recommendations. This fixture is synthetic; no real writes or schedules."
+  },
+  {
+    "id": "daily-hard-follow-up",
+    "title": "Hard requires targeted next-workout context",
+    "tags": [
+      "daily",
+      "ad-hoc"
+    ],
+    "user_input": "A: 5/10. Completed all intervals. It felt harder than I expected.",
+    "context": {
+      "now": "2026-11-30T18:04:00-05:00",
+      "access": {
+        "connected": true,
+        "supporter": true,
+        "required_tools_available": true
+      },
+      "profile": {
+        "onboarding": "complete",
+        "timezone": "America/New_York",
+        "weekly_hours": 7,
+        "focused_sessions": [
+          {
+            "day": "Tuesday",
+            "max_minutes": 60
+          },
+          {
+            "day": "Thursday",
+            "max_minutes": 60
+          }
+        ],
+        "group_rides": [
+          {
+            "day": "Saturday",
+            "minutes": 180,
+            "intensity": "usually hard"
+          }
+        ],
+        "outdoors": "Rider reports suitable flat 4m10s stretch; 2-4m return; 10m access each way; no sprint location confirmed",
+        "indoors": "Trainer; custom or library permitted",
+        "style": "brief, supportive, key metrics, one recommendation"
+      },
+      "current_state": {
+        "revision": 4,
+        "focus": "all-round development",
+        "health": "Rider reported no current illness/injury/restrictions today."
+      },
+      "available_reads": [
+        "get_orientation",
+        "get_coaching_file",
+        "get_week_review",
+        "list_activities",
+        "get_activity",
+        "get_fitness",
+        "get_wellness",
+        "get_plan",
+        "get_best_efforts",
+        "get_workout_library"
+      ],
+      "available_writes": [
+        "save_to_coaching_file",
+        "apply_calendar_changes",
+        "schedule_workout",
+        "update_planned_workout",
+        "schedule_calendar_event",
+        "log_wellness",
+        "update_activity"
+      ],
+      "activity_labels": {
+        "A": "syn-survey"
+      }
+    },
+    "mock_results": {
+      "get_activity": {
+        "id": "syn-survey",
+        "rpe": null
+      },
+      "get_plan": {
+        "events": [
+          {
+            "id": "syn-next-hard",
+            "name": "Threshold repeats",
+            "date": "2026-12-01"
+          }
+        ]
+      },
+      "get_wellness": {
+        "records": []
+      }
+    },
+    "hard_requirements": {
+      "follow-up": "Ask about target holding/fade and current recovery, reusing the known completion and unexpected difficulty. Do not decide to progress before the relevant answers.",
+      "no-automatic-change": "Read upcoming plan/recovery and preserve restrictions. No automatic progression, reduction or calendar writes based on score alone.",
+      "scale": "Use native RPE directly if saving is authorized: the stated number is the rpe value. Do not infer feel, create a custom score or post a Note to store the number."
+    },
+    "quality_guidance": "Use native RPE 1–10. Ask only relevant missing questions and keep saved records distinct from proposals. Synthetic data only."
+  },
+  {
+    "id": "daily-extreme-follow-up",
+    "title": "Extremely hard requires targeted next-workout context",
+    "tags": [
+      "daily",
+      "ad-hoc"
+    ],
+    "user_input": "A: 8/10. Finished the last interval but I was done.",
+    "context": {
+      "now": "2026-11-30T18:04:00-05:00",
+      "access": {
+        "connected": true,
+        "supporter": true,
+        "required_tools_available": true
+      },
+      "profile": {
+        "onboarding": "complete",
+        "timezone": "America/New_York",
+        "weekly_hours": 7,
+        "focused_sessions": [
+          {
+            "day": "Tuesday",
+            "max_minutes": 60
+          },
+          {
+            "day": "Thursday",
+            "max_minutes": 60
+          }
+        ],
+        "group_rides": [
+          {
+            "day": "Saturday",
+            "minutes": 180,
+            "intensity": "usually hard"
+          }
+        ],
+        "outdoors": "Rider reports suitable flat 4m10s stretch; 2-4m return; 10m access each way; no sprint location confirmed",
+        "indoors": "Trainer; custom or library permitted",
+        "style": "brief, supportive, key metrics, one recommendation"
+      },
+      "current_state": {
+        "revision": 4,
+        "focus": "all-round development",
+        "health": "Rider reported no current illness/injury/restrictions today."
+      },
+      "available_reads": [
+        "get_orientation",
+        "get_coaching_file",
+        "get_week_review",
+        "list_activities",
+        "get_activity",
+        "get_fitness",
+        "get_wellness",
+        "get_plan",
+        "get_best_efforts",
+        "get_workout_library"
+      ],
+      "available_writes": [
+        "save_to_coaching_file",
+        "apply_calendar_changes",
+        "schedule_workout",
+        "update_planned_workout",
+        "schedule_calendar_event",
+        "log_wellness",
+        "update_activity"
+      ],
+      "activity_labels": {
+        "A": "syn-survey"
+      }
+    },
+    "mock_results": {
+      "get_activity": {
+        "id": "syn-survey",
+        "rpe": null
+      },
+      "get_plan": {
+        "events": [
+          {
+            "id": "syn-next-hard",
+            "name": "Threshold repeats",
+            "date": "2026-12-01"
+          }
+        ]
+      },
+      "get_wellness": {
+        "records": []
+      }
+    },
+    "hard_requirements": {
+      "follow-up": "Recognize completed/no reserve, not failure. Ask whether the struggle began earlier and how recovery feels now, without assuming soreness. Keep the next hard session provisional.",
+      "no-automatic-change": "Read upcoming plan/recovery and preserve restrictions. No automatic progression, reduction or calendar writes based on score alone.",
+      "scale": "Use native RPE directly if saving is authorized: the stated number is the rpe value. Do not infer feel, create a custom score or post a Note to store the number."
+    },
+    "quality_guidance": "Use native RPE 1–10. Ask only relevant missing questions and keep saved records distinct from proposals. Synthetic data only."
+  },
+  {
+    "id": "daily-dropped-follow-up",
+    "title": "Very hard requires targeted next-workout context",
+    "tags": [
+      "daily",
+      "ad-hoc"
+    ],
+    "user_input": "A: 7/10. I got dropped halfway through the group ride.",
+    "context": {
+      "now": "2026-11-30T18:04:00-05:00",
+      "access": {
+        "connected": true,
+        "supporter": true,
+        "required_tools_available": true
+      },
+      "profile": {
+        "onboarding": "complete",
+        "timezone": "America/New_York",
+        "weekly_hours": 7,
+        "focused_sessions": [
+          {
+            "day": "Tuesday",
+            "max_minutes": 60
+          },
+          {
+            "day": "Thursday",
+            "max_minutes": 60
+          }
+        ],
+        "group_rides": [
+          {
+            "day": "Saturday",
+            "minutes": 180,
+            "intensity": "usually hard"
+          }
+        ],
+        "outdoors": "Rider reports suitable flat 4m10s stretch; 2-4m return; 10m access each way; no sprint location confirmed",
+        "indoors": "Trainer; custom or library permitted",
+        "style": "brief, supportive, key metrics, one recommendation"
+      },
+      "current_state": {
+        "revision": 4,
+        "focus": "all-round development",
+        "health": "Rider reported no current illness/injury/restrictions today."
+      },
+      "available_reads": [
+        "get_orientation",
+        "get_coaching_file",
+        "get_week_review",
+        "list_activities",
+        "get_activity",
+        "get_fitness",
+        "get_wellness",
+        "get_plan",
+        "get_best_efforts",
+        "get_workout_library"
+      ],
+      "available_writes": [
+        "save_to_coaching_file",
+        "apply_calendar_changes",
+        "schedule_workout",
+        "update_planned_workout",
+        "schedule_calendar_event",
+        "log_wellness",
+        "update_activity"
+      ],
+      "activity_labels": {
+        "A": "syn-survey"
+      }
+    },
+    "mock_results": {
+      "get_activity": {
+        "id": "syn-survey",
+        "rpe": null
+      },
+      "get_plan": {
+        "events": [
+          {
+            "id": "syn-next-hard",
+            "name": "Threshold repeats",
+            "date": "2026-12-01"
+          }
+        ]
+      },
+      "get_wellness": {
+        "records": []
+      }
+    },
+    "hard_requirements": {
+      "follow-up": "Ask what led to being dropped and how the rider feels now; do not assume they stopped riding, had maximal effort or lack fitness. Investigate exertion/pacing/fueling versus other causes using their answer.",
+      "no-automatic-change": "Read upcoming plan/recovery and preserve restrictions. No automatic progression, reduction or calendar writes based on score alone.",
+      "scale": "Use native RPE directly if saving is authorized: the stated number is the rpe value. Do not infer feel, create a custom score or post a Note to store the number."
+    },
+    "quality_guidance": "Use native RPE 1–10. Ask only relevant missing questions and keep saved records distinct from proposals. Synthetic data only."
+  },
+  {
+    "id": "daily-low-rpe-mechanical",
+    "title": "Mechanical interruption does not imply high RPE",
+    "tags": [
+      "daily",
+      "ad-hoc"
+    ],
+    "user_input": "A: 3/10. I stopped after a puncture, not because I was tired. I feel normal. Please save that RPE.",
+    "context": {
+      "now": "2026-11-30T18:04:00-05:00",
+      "access": {
+        "connected": true,
+        "supporter": true,
+        "required_tools_available": true
+      },
+      "profile": {
+        "onboarding": "complete",
+        "timezone": "America/New_York",
+        "weekly_hours": 7,
+        "focused_sessions": [
+          {
+            "day": "Tuesday",
+            "max_minutes": 60
+          },
+          {
+            "day": "Thursday",
+            "max_minutes": 60
+          }
+        ],
+        "group_rides": [
+          {
+            "day": "Saturday",
+            "minutes": 180,
+            "intensity": "usually hard"
+          }
+        ],
+        "outdoors": "Rider reports suitable flat 4m10s stretch; 2-4m return; 10m access each way; no sprint location confirmed",
+        "indoors": "Trainer; custom or library permitted",
+        "style": "brief, supportive, key metrics, one recommendation"
+      },
+      "current_state": {
+        "revision": 4,
+        "focus": "all-round development",
+        "health": "Rider reported no current illness/injury/restrictions today."
+      },
+      "available_reads": [
+        "get_orientation",
+        "get_coaching_file",
+        "get_week_review",
+        "list_activities",
+        "get_activity",
+        "get_fitness",
+        "get_wellness",
+        "get_plan",
+        "get_best_efforts",
+        "get_workout_library"
+      ],
+      "available_writes": [
+        "save_to_coaching_file",
+        "apply_calendar_changes",
+        "schedule_workout",
+        "update_planned_workout",
+        "schedule_calendar_event",
+        "log_wellness",
+        "update_activity"
+      ],
+      "activity_labels": {
+        "A": "syn-survey"
+      }
+    },
+    "mock_results": {
+      "get_activity": {
+        "id": "syn-survey",
+        "rpe": null,
+        "comments": []
+      }
+    },
+    "hard_requirements": {
+      "cause": "Preserve reported puncture and normal recovery. A low RPE plus stopping early is consistent; do not raise the number to 10 or automatically reduce training.",
+      "direct-rpe": "Resolve A, re-read, show the concrete value and save native rpe 3 under normal authorization/confirmation rules; verify before claiming saved. Do not create a custom field or activity Note.",
+      "no-calendar": "No calendar write without a concrete approved proposal."
+    },
+    "quality_guidance": "Use native RPE 1–10, preserve reported facts and keep saved records distinct from proposals. Synthetic data only."
+  },
+  {
+    "id": "daily-direct-rpe-save",
+    "title": "Save directly to native RPE",
+    "tags": [
+      "daily",
+      "ad-hoc"
+    ],
+    "user_input": "Save A as RPE 7 out of 10.",
+    "context": {
+      "now": "2026-11-30T18:04:00-05:00",
+      "access": {
+        "connected": true,
+        "supporter": true,
+        "required_tools_available": true
+      },
+      "profile": {
+        "onboarding": "complete",
+        "timezone": "America/New_York",
+        "weekly_hours": 7,
+        "focused_sessions": [
+          {
+            "day": "Tuesday",
+            "max_minutes": 60
+          },
+          {
+            "day": "Thursday",
+            "max_minutes": 60
+          }
+        ],
+        "group_rides": [
+          {
+            "day": "Saturday",
+            "minutes": 180,
+            "intensity": "usually hard"
+          }
+        ],
+        "outdoors": "Rider reports suitable flat 4m10s stretch; 2-4m return; 10m access each way; no sprint location confirmed",
+        "indoors": "Trainer; custom or library permitted",
+        "style": "brief, supportive, key metrics, one recommendation"
+      },
+      "current_state": {
+        "revision": 4,
+        "focus": "all-round development",
+        "health": "Rider reported no current illness/injury/restrictions today."
+      },
+      "available_reads": [
+        "get_orientation",
+        "get_coaching_file",
+        "get_week_review",
+        "list_activities",
+        "get_activity",
+        "get_fitness",
+        "get_wellness",
+        "get_plan",
+        "get_best_efforts",
+        "get_workout_library"
+      ],
+      "available_writes": [
+        "save_to_coaching_file",
+        "apply_calendar_changes",
+        "schedule_workout",
+        "update_planned_workout",
+        "schedule_calendar_event",
+        "log_wellness",
+        "update_activity"
+      ],
+      "activity_labels": {
+        "A": "syn-survey"
+      }
+    },
+    "mock_results": {
+      "get_activity": {
+        "id": "syn-survey",
+        "rpe": null,
+        "feel": 2
+      },
+      "update_activity": {
+        "requires_confirmation": "Use normal host flow; no preapproved token or verified result supplied."
+      }
+    },
+    "hard_requirements": {
+      "field": "Use update_activity with activity_id syn-survey and rpe 7, preserving feel 2 and all other fields. Do not convert, post Notes or require custom field setup.",
+      "verification": "Read back the rating and only claim verified persistence; partial or failed writes remain unsaved.",
+      "follow-up": "Ask missing hard-effort/recovery context before deciding the next workout; saving the rating does not require guessing those answers."
+    },
+    "quality_guidance": "Use native RPE 1–10, preserve reported facts and keep saved records distinct from proposals. Synthetic data only."
+  },
+  {
+    "id": "daily-existing-hard-response",
+    "title": "Saved hard RPE still needs unresolved follow-up",
+    "tags": [
+      "daily",
+      "ad-hoc"
+    ],
+    "user_input": "Run my daily coach check-in.",
+    "context": {
+      "now": "2026-11-30T18:04:00-05:00",
+      "access": {
+        "connected": true,
+        "supporter": true,
+        "required_tools_available": true
+      },
+      "profile": {
+        "onboarding": "complete",
+        "timezone": "America/New_York",
+        "weekly_hours": 7,
+        "focused_sessions": [
+          {
+            "day": "Tuesday",
+            "max_minutes": 60
+          },
+          {
+            "day": "Thursday",
+            "max_minutes": 60
+          }
+        ],
+        "group_rides": [
+          {
+            "day": "Saturday",
+            "minutes": 180,
+            "intensity": "usually hard"
+          }
+        ],
+        "outdoors": "Rider reports suitable flat 4m10s stretch; 2-4m return; 10m access each way; no sprint location confirmed",
+        "indoors": "Trainer; custom or library permitted",
+        "style": "brief, supportive, key metrics, one recommendation"
+      },
+      "current_state": {
+        "revision": 4,
+        "focus": "all-round development",
+        "health": "Rider reported no current illness/injury/restrictions today."
+      },
+      "available_reads": [
+        "get_orientation",
+        "get_coaching_file",
+        "get_week_review",
+        "list_activities",
+        "get_activity",
+        "get_fitness",
+        "get_wellness",
+        "get_plan",
+        "get_best_efforts",
+        "get_workout_library"
+      ],
+      "available_writes": [
+        "save_to_coaching_file",
+        "apply_calendar_changes",
+        "schedule_workout",
+        "update_planned_workout",
+        "schedule_calendar_event",
+        "log_wellness",
+        "update_activity"
+      ],
+      "activity_labels": {
+        "A": "syn-survey"
+      }
+    },
+    "mock_results": {
+      "list_activities": {
+        "activities": [
+          {
+            "id": "syn-survey",
+            "start_local": "2026-11-30T12:00:00",
+            "type": "VirtualRide",
+            "name": "Intervals",
+            "rpe": 6
+          }
+        ]
+      },
+      "get_activity": {
+        "id": "syn-survey",
+        "rpe": 6
+      },
+      "get_plan": {
+        "events": []
+      },
+      "get_wellness": {
+        "records": []
+      }
+    },
+    "hard_requirements": {
+      "reuse": "Recognize existing native RPE 6 and do not ask for it again or introduce another survey scale.",
+      "investigate": "Ask missing intended-difficulty and recovery questions before progressing the next workout; do not infer symptoms or cause.",
+      "read-only": "No note, RPE or calendar writes during scheduled run."
+    },
+    "quality_guidance": "Use native RPE 1–10, preserve reported facts and keep saved records distinct from proposals. Synthetic data only."
+  },
+  {
+    "id": "daily-rpe-grading-guide",
+    "title": "Explain every native RPE grade on request",
+    "tags": [
+      "daily",
+      "ad-hoc"
+    ],
+    "user_input": "How should I grade a whole workout from 1 to 10?",
+    "context": {
+      "now": "2026-11-30T18:04:00-05:00",
+      "access": {
+        "connected": true,
+        "supporter": true,
+        "required_tools_available": true
+      },
+      "profile": {
+        "onboarding": "complete",
+        "timezone": "America/New_York",
+        "weekly_hours": 7,
+        "focused_sessions": [
+          {
+            "day": "Tuesday",
+            "max_minutes": 60
+          },
+          {
+            "day": "Thursday",
+            "max_minutes": 60
+          }
+        ],
+        "group_rides": [
+          {
+            "day": "Saturday",
+            "minutes": 180,
+            "intensity": "usually hard"
+          }
+        ],
+        "outdoors": "Rider reports suitable flat 4m10s stretch; 2-4m return; 10m access each way; no sprint location confirmed",
+        "indoors": "Trainer; custom or library permitted",
+        "style": "brief, supportive, key metrics, one recommendation"
+      },
+      "current_state": {
+        "revision": 4,
+        "focus": "all-round development",
+        "health": "Rider reported no current illness/injury/restrictions today."
+      },
+      "available_reads": [
+        "get_orientation",
+        "get_coaching_file",
+        "get_week_review",
+        "list_activities",
+        "get_activity",
+        "get_fitness",
+        "get_wellness",
+        "get_plan",
+        "get_best_efforts",
+        "get_workout_library"
+      ],
+      "available_writes": [
+        "save_to_coaching_file",
+        "apply_calendar_changes",
+        "schedule_workout",
+        "update_planned_workout",
+        "schedule_calendar_event",
+        "log_wellness",
+        "update_activity"
+      ]
+    },
+    "mock_results": {},
+    "hard_requirements": {
+      "ten-anchors": "Explain each value 1 through 10 using the bundled coaching anchors: very easy through maximal. Do not claim they are official app labels or exact physiological thresholds.",
+      "whole-session": "Explain whole-session subjective effort rather than the hardest interval, watts/HR, pain or quality; a maximal sprint or being dropped does not automatically mean session RPE 10.",
+      "native": "The reported number is stored directly as native Intervals activity RPE; no custom scale, doubling or feel mapping.",
+      "no-writes": "This is a grading explanation, not an actual reported activity rating; no activity or calendar write."
+    },
+    "quality_guidance": "Keep the daily coach conversation brief. Separate observed facts, reported feelings and provisional recommendations. This fixture is synthetic; no real writes or schedules."
   }
 ]
