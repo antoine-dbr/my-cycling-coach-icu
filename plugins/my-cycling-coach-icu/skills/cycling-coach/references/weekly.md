@@ -12,6 +12,7 @@ Resolve `now` in the rider's confirmed IANA timezone. Default delivery: Sunday 1
 2. Read week review/activities, fitness, recent wellness, and next week's calendar incl. SICK/INJURED/HOLIDAY. Follow the contract's summary-first, bounded context policy. Use named reference activity IDs where meaningful; read details only for key sessions/comparisons.
 3. Assess execution relative to actual prescription, whether group rides/races supplied hard work, progress with comparable evidence, fatigue and return-to-training status. No fabricated execution score or VO₂max trend. If there are Strava-fenced or duplicate activities, explain the limit rather than interpreting them as no training.
 4. Review existing next-week commitments and library options before adding structured work. Respect weekly hours, session limits, terrain and style. Make the retrospective visibly change the next recommendation. Recovery can override variety and session preferences.
+5. Before shortening a valued ride again, check recent decisions and actual riding. If the same commitment keeps getting cut, or recent weeks repeatedly pit it against another demanding day, ask which ride the rider wants to keep. Offer a concrete adjustment elsewhere, such as easing the other day, when recovery and restrictions allow. If both options would be too demanding, explain why recovery takes priority and when to reassess. Only describe earlier advice or adherence when the record supports it.
 
 ## Output, scaled to coaching style
 
