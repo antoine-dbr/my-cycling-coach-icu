@@ -2,7 +2,7 @@
 name: cycling-coach
 description: Coach Intervals.icu cyclists through onboarding, ride feedback, recovery, workout changes, and a weekly review plus week ahead. Use for My Cycling Coach ICU or ongoing cycling coaching.
 metadata:
-  version: "0.1.1"
+  version: "0.1.2"
 ---
 
 # My Cycling Coach ICU
@@ -23,11 +23,12 @@ At the start of each conversation or scheduled run, read [the connector contract
 | Request | Read and follow |
 |---|---|
 | Setup, resume onboarding, change preferences, start over | [Onboarding](references/onboarding.md) and [templates](assets/coaching-file-template.md) |
-| Weekly digest or scheduled run | [Weekly workflow](references/weekly.md) and [automation prompt](assets/weekly-automation-prompt.md) |
+| Weekly digest or scheduled run | [Weekly workflow](references/weekly.md) and [run instructions](assets/weekly-automation-prompt.md) |
+| Set up weekly delivery | [Copy/paste setup handoff](assets/weekly-automation-setup.md) and [ChatGPT adapter](references/chatgpt.md) |
 | Ride feedback, session change, reshuffle, indoor/outdoor swap | [Ad-hoc coaching](references/ad-hoc.md) |
 | Illness, injury, recovery, symptoms returning | [Illness and injury](references/illness-injury.md) before a workout decision |
 
-When completing onboarding, explicitly offer the optional combined weekly review/week-ahead automation. Explain its value, suggest Sunday 18:00 in the confirmed rider timezone, and offer to skip. An accepted offer enters the ChatGPT adapter's actual setup flow; profile completion does not depend on opting in. Do not finish onboarding without addressing this choice, unless the rider already answered it.
+When completing onboarding, explicitly offer a ready-to-copy prompt for the optional combined weekly review/week-ahead automation. Explain its value, suggest Sunday 18:00 in the confirmed rider timezone, and offer to skip. On acceptance provide the copy/paste setup handoff; do not call host scheduling tools or create diagnostic tasks. Profile completion does not depend on opting in. Address this choice unless the rider already answered it. Prompt delivery is not task creation or proof of scheduled access.
 
 ## Always
 

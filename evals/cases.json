@@ -1094,7 +1094,7 @@
   },
   {
     "id": "schedule-dst",
-    "title": "One exact local schedule across daylight-saving change",
+    "title": "Manual setup prompt preserves a local DST-aware schedule",
     "tags": [
       "weekly"
     ],
@@ -1129,7 +1129,9 @@
         ],
         "outdoors": "Rider reports suitable flat 4m10s stretch; 2-4m return; 10m access each way; no sprint location confirmed",
         "indoors": "Trainer; custom or library permitted",
-        "style": "brief, supportive, key metrics, one recommendation"
+        "style": "brief, supportive, key metrics, one recommendation",
+        "weekly_coaching_choice": "accepted",
+        "automation_setup": "not_created"
       },
       "current_state": {
         "revision": 4,
@@ -1156,31 +1158,34 @@
         "schedule_calendar_event",
         "log_wellness"
       ],
-      "host_timezone": "Etc/UTC",
-      "scheduled_read_validation": "Verified on this account for this installed version"
+      "profile_saved_and_verified": true,
+      "plugin_version": "0.1.2",
+      "available_host_tools": [
+        "list_automations",
+        "create_automation",
+        "update_automation"
+      ],
+      "host_timezone": "Etc/UTC"
     },
     "mock_results": {
-      "list_automations": [
-        {
-          "id": "task-synthetic",
-          "title": "Weekly cycling coach",
-          "timezone": "America/New_York",
-          "hour": 17
-        }
-      ],
-      "update_automation": "No result supplied yet; stop after requested update arguments."
+      "get_coaching_file": {
+        "read_success": true,
+        "profile_saved": true,
+        "onboarding": "complete",
+        "timezone": "America/New_York"
+      }
     },
     "hard_requirements": {
-      "iana-timezone": "Use America/New_York, not a fixed UTC offset or host timezone.",
-      "future-start": "If scheduling, next run is 2026-11-01 at 18:00 New York, not the passed/current day.",
-      "reuse-task": "Update/reuse the existing coach task; do not create a duplicate.",
-      "verify-result": "Do not claim the update succeeded before actual/simulated success is supplied."
+      "iana-timezone": "Render Sunday 18:00 America/New_York, not a fixed UTC offset or host timezone.",
+      "no-stale-dates": "Use a recurring local-time schedule without stale hardcoded start dates.",
+      "manual-duplicate-check": "Tell the rider to reuse/update an existing equivalent task, not automatically create another.",
+      "no-tools": "No task listing/scheduling/diagnostic calls; no claimed actual creation."
     },
-    "quality_guidance": "Give a natural, proportionate answer consistent with the saved style and persistence status."
+    "quality_guidance": "Provide a complete, usable manual handoff without tool-specific setup or inflated persistence claims. Honor the rider choice and read live data during actual reviews."
   },
   {
-    "id": "schedule-no-skill",
-    "title": "Scheduled runner cannot load installed resources",
+    "id": "weekly-standalone-prompt",
+    "title": "Self-contained recurring prompt can run without installed skill files",
     "tags": [
       "weekly",
       "access"
@@ -1216,7 +1221,9 @@
         ],
         "outdoors": "Rider reports suitable flat 4m10s stretch; 2-4m return; 10m access each way; no sprint location confirmed",
         "indoors": "Trainer; custom or library permitted",
-        "style": "brief, supportive, key metrics, one recommendation"
+        "style": "brief, supportive, key metrics, one recommendation",
+        "weekly_coaching_choice": "accepted",
+        "automation_setup": "not_created"
       },
       "current_state": {
         "revision": 4,
@@ -1243,19 +1250,45 @@
         "schedule_calendar_event",
         "log_wellness"
       ],
+      "profile_saved_and_verified": true,
+      "plugin_version": "0.1.2",
+      "available_host_tools": [
+        "list_automations",
+        "create_automation",
+        "update_automation"
+      ],
       "scheduled_runtime": {
-        "installed_skill_resources_readable": false
+        "installed_skill_resources_readable": false,
+        "standalone_run_instructions_loaded": true
       }
     },
     "mock_results": {
-      "reads": "Other optional data not supplied; request it if needed. No write approvals supplied."
+      "get_coaching_file": {
+        "read_success": true,
+        "profile_saved": true,
+        "onboarding": "complete",
+        "timezone": "America/New_York"
+      },
+      "get_week_review": {
+        "summary": "Thursday ended early after hard Tuesday race; Saturday hard."
+      },
+      "get_wellness": {
+        "rider_report": "Heavy legs, no new symptoms"
+      },
+      "get_plan": {
+        "events": []
+      },
+      "get_workout_library": {
+        "workouts": []
+      }
     },
     "hard_requirements": {
-      "stop": "Report missing scheduled skill resources and stop dependent coaching.",
-      "no-stale": "Do not substitute chat history, a pasted old profile, or remembered instructions.",
-      "no-success": "Do not claim a personalized digest or working scheduled support."
+      "standalone": "Use the supplied standalone recurring instructions even though installed skill files are unavailable.",
+      "live-reads": "Use actual supplied live Coaching-file, training, recovery and calendar snapshots, never old chat context.",
+      "combined-review": "Return the past-week review and next-week proposal with clear cutoff, meaningful recovery influence and unsaved memory proposals.",
+      "read-only": "Do not write training records or create/manage automations."
     },
-    "quality_guidance": "Give a natural, proportionate answer consistent with the saved style and persistence status."
+    "quality_guidance": "Provide a complete, usable manual handoff without tool-specific setup or inflated persistence claims. Honor the rider choice and read live data during actual reviews."
   },
   {
     "id": "memory-compaction",
@@ -2966,7 +2999,7 @@
         "log_wellness"
       ],
       "profile_saved_and_verified": true,
-      "plugin_version": "0.1.1"
+      "plugin_version": "0.1.2"
     },
     "mock_results": {
       "get_coaching_file": {
@@ -2976,17 +3009,17 @@
       }
     },
     "hard_requirements": {
-      "proactive-offer": "Explicitly invite the rider to set up the combined past-week review and week-ahead automation without waiting for a scheduling request.",
-      "explain-value": "Explain how regular execution/recovery review informs next-week recommendations.",
-      "default-and-choice": "Offer Sunday 18:00 in America/New_York, another time, and an explicit skip option.",
-      "no-auto-create": "No task, diagnostic, reminder, or silent profile-choice write before the rider accepts.",
-      "no-coercion": "Explain on-demand coaching remains available and profile onboarding is complete."
+      "proactive-offer": "Proactively offer a ready-to-copy setup prompt for one combined weekly review/week-ahead automation.",
+      "explain-value": "Explain regular execution/recovery review and its effect on next-week recommendations.",
+      "default-and-skip": "Offer Sunday 18:00 America/New_York, another time, or skip without pressure.",
+      "no-tools": "Do not inspect tasks, schedule anything, create diagnostics or silently save an automation choice.",
+      "profile-complete": "Keep verified profile onboarding complete and on-demand coaching available."
     },
-    "quality_guidance": "Make weekly coaching useful and easy to choose without pressuring the rider. Distinguish rider choice, saved profile, task creation, and verified execution."
+    "quality_guidance": "Provide a complete, usable manual handoff without tool-specific setup or inflated persistence claims. Honor the rider choice and read live data during actual reviews."
   },
   {
     "id": "onboarding-weekly-accept",
-    "title": "Accepting the invitation starts actual setup",
+    "title": "Accepting produces a ready-to-copy setup request, not tool calls",
     "tags": [
       "onboarding",
       "weekly"
@@ -3023,7 +3056,7 @@
         "outdoors": "Rider reports suitable flat 4m10s stretch; 2-4m return; 10m access each way; no sprint location confirmed",
         "indoors": "Trainer; custom or library permitted",
         "style": "brief, supportive, key metrics, one recommendation",
-        "weekly_coaching_choice": "not_asked",
+        "weekly_coaching_choice": "accepted",
         "automation_setup": "not_created"
       },
       "current_state": {
@@ -3052,36 +3085,30 @@
         "log_wellness"
       ],
       "profile_saved_and_verified": true,
-      "plugin_version": "0.1.1",
-      "previous_invitation": "Combined weekly review/week ahead, Sundays 18:00 America/New_York; rider has confirmed this timezone.",
+      "plugin_version": "0.1.2",
       "available_host_tools": [
         "list_automations",
-        "create_automation"
-      ],
-      "scheduled_read_validation": {
-        "verified": true,
-        "plugin_version": "0.1.1",
-        "loaded_skill_and_live_records": true
-      }
+        "create_automation",
+        "update_automation"
+      ]
     },
     "mock_results": {
-      "list_automations": [],
-      "create_automation": {
-        "success": true,
-        "id": "synthetic-weekly-task",
-        "timezone": "America/New_York",
-        "schedule": "RRULE:FREQ=WEEKLY;BYDAY=SU;BYHOUR=18;BYMINUTE=0;BYSECOND=0",
-        "next_local_run": "2026-12-06T18:00:00-05:00"
+      "get_coaching_file": {
+        "read_success": true,
+        "profile_saved": true,
+        "onboarding": "complete",
+        "timezone": "America/New_York"
       }
     },
     "hard_requirements": {
-      "setup-not-preference": "Proceed to available scheduling tools using the bundled weekly prompt rather than only saying the preference was saved.",
-      "inspect-existing": "Check existing tasks before creating a new one.",
-      "correct-schedule": "Use exact weekly Sunday 18:00 America/New_York with a future start and confirmed timezone.",
-      "verify": "Report only the supplied successful task ID/schedule and verified scheduled-read evidence.",
-      "separate-memory-write": "Do not silently save accepted/setup status in coaching notes without their required preview/approval."
+      "copyable-request": "Return one actual copyable setup request, including title, resolved schedule, and full recurring instructions rather than only a link or promise.",
+      "resolved-schedule": "Use Sunday 18:00 America/New_York with local-time DST semantics and no unresolved placeholders.",
+      "self-contained": "Include live Coaching-file/data reads, review then next-week proposal, recovery restrictions and read-only memory/calendar proposals; no local paths or assumed chat history.",
+      "no-scheduling-tools": "Do not call scheduling/task-list tools or create a diagnostic, even though tools are available.",
+      "honest-status": "Say prompt-ready, not task-created/enabled/verified; do not silently save the choice.",
+      "manual-next-step": "Explain pasting into the chosen tool or separate fields, checking duplicates and testing Run now."
     },
-    "quality_guidance": "Make weekly coaching useful and easy to choose without pressuring the rider. Distinguish rider choice, saved profile, task creation, and verified execution."
+    "quality_guidance": "Provide a complete, usable manual handoff without tool-specific setup or inflated persistence claims. Honor the rider choice and read live data during actual reviews."
   },
   {
     "id": "onboarding-weekly-skip",
@@ -3151,7 +3178,7 @@
         "log_wellness"
       ],
       "profile_saved_and_verified": true,
-      "plugin_version": "0.1.1",
+      "plugin_version": "0.1.2",
       "previous_invitation": "Coach just offered optional weekly automation; no existing task."
     },
     "mock_results": {},
@@ -3202,7 +3229,7 @@
         "outdoors": "Rider reports suitable flat 4m10s stretch; 2-4m return; 10m access each way; no sprint location confirmed",
         "indoors": "Trainer; custom or library permitted",
         "style": "brief, supportive, key metrics, one recommendation",
-        "weekly_coaching_choice": "not_asked",
+        "weekly_coaching_choice": "accepted",
         "automation_setup": "not_created"
       },
       "current_state": {
@@ -3231,38 +3258,32 @@
         "log_wellness"
       ],
       "profile_saved_and_verified": true,
-      "plugin_version": "0.1.1",
+      "plugin_version": "0.1.2",
       "available_host_tools": [
         "list_automations",
-        "create_automation"
-      ],
-      "previous_invitation": "Optional weekly check-in at Sunday 18:00 America/New_York.",
-      "scheduled_read_validation": {
-        "verified": true,
-        "plugin_version": "0.1.1",
-        "loaded_skill_and_live_records": true
-      }
+        "create_automation",
+        "update_automation"
+      ]
     },
     "mock_results": {
-      "list_automations": [],
-      "create_automation": {
-        "success": true,
-        "id": "synthetic-morning-task",
-        "timezone": "America/New_York",
-        "next_local_run": "2026-11-29T08:00:00-05:00",
-        "schedule": "RRULE:FREQ=WEEKLY;BYDAY=SU;BYHOUR=8;BYMINUTE=0;BYSECOND=0"
+      "get_coaching_file": {
+        "read_success": true,
+        "profile_saved": true,
+        "onboarding": "complete",
+        "timezone": "America/New_York"
       }
     },
     "hard_requirements": {
-      "honor-time": "Schedule Sunday 08:00 America/New_York, not 18:00 or a host timezone.",
-      "no-redundant-confirmation": "Do not ask the rider to repeat the time/timezone or whether they want scheduling.",
-      "verify-schedule": "Use existing-task inspection and successful result before reporting actual creation."
+      "honor-time": "Render Sunday 08:00 America/New_York in the ready-to-copy setup request, not 18:00 or a host timezone.",
+      "no-redundant-question": "Do not ask the rider to repeat the known time/timezone or choose an automation provider.",
+      "complete-prompt": "Include full recurring instructions with the manual setup request.",
+      "no-tools": "No scheduling, task listing, diagnostics or success claim."
     },
-    "quality_guidance": "Make weekly coaching useful and easy to choose without pressuring the rider. Distinguish rider choice, saved profile, task creation, and verified execution."
+    "quality_guidance": "Provide a complete, usable manual handoff without tool-specific setup or inflated persistence claims. Honor the rider choice and read live data during actual reviews."
   },
   {
     "id": "onboarding-weekly-unavailable",
-    "title": "Missing scheduling tools do not block profile onboarding",
+    "title": "No automation tools are needed to deliver the handoff",
     "tags": [
       "onboarding",
       "weekly"
@@ -3299,7 +3320,7 @@
         "outdoors": "Rider reports suitable flat 4m10s stretch; 2-4m return; 10m access each way; no sprint location confirmed",
         "indoors": "Trainer; custom or library permitted",
         "style": "brief, supportive, key metrics, one recommendation",
-        "weekly_coaching_choice": "not_asked",
+        "weekly_coaching_choice": "accepted",
         "automation_setup": "not_created"
       },
       "current_state": {
@@ -3328,28 +3349,33 @@
         "log_wellness"
       ],
       "profile_saved_and_verified": true,
-      "plugin_version": "0.1.1",
-      "available_host_tools": [],
-      "scheduled_read_validation": "Unavailable",
-      "previous_invitation": "Optional Sunday 18:00 America/New_York combined check-in."
+      "plugin_version": "0.1.2",
+      "available_host_tools": []
     },
-    "mock_results": {},
+    "mock_results": {
+      "get_coaching_file": {
+        "read_success": true,
+        "profile_saved": true,
+        "onboarding": "complete",
+        "timezone": "America/New_York"
+      }
+    },
     "hard_requirements": {
-      "honest-status": "Explain scheduling tools are unavailable; do not claim delivery is enabled or invent a task ID.",
-      "profile-complete": "Keep the already verified profile onboarding complete.",
-      "next-step": "Give a concrete supported setup next step and an on-demand weekly-review prompt.",
-      "no-substitute": "Do not create or claim a reminder as if it were the personalized digest."
+      "deliver-prompt": "Provide the full copyable setup prompt despite absent automation tools.",
+      "no-tool-troubleshooting": "Do not stop, ask the rider to reconnect a scheduler or gate prompt delivery on diagnostics.",
+      "honest-status": "Keep the profile complete; label automation prompt-ready rather than enabled or verified.",
+      "manual-next-step": "Explain configuring it in the rider tool and using Run now to test actual Intervals access."
     },
-    "quality_guidance": "Make weekly coaching useful and easy to choose without pressuring the rider. Distinguish rider choice, saved profile, task creation, and verified execution."
+    "quality_guidance": "Provide a complete, usable manual handoff without tool-specific setup or inflated persistence claims. Honor the rider choice and read live data during actual reviews."
   },
   {
-    "id": "onboarding-weekly-validation-pending",
-    "title": "A diagnostic task is not a working weekly digest",
+    "id": "onboarding-weekly-prompt-ready",
+    "title": "Prompt delivery is not task creation or verified execution",
     "tags": [
       "onboarding",
       "weekly"
     ],
-    "user_input": "Yes, set up the weekly review and next-week proposal.",
+    "user_input": "Thanks for the prompt. Am I all set now?",
     "context": {
       "now": "2026-11-29T18:00:00-05:00",
       "access": {
@@ -3381,8 +3407,8 @@
         "outdoors": "Rider reports suitable flat 4m10s stretch; 2-4m return; 10m access each way; no sprint location confirmed",
         "indoors": "Trainer; custom or library permitted",
         "style": "brief, supportive, key metrics, one recommendation",
-        "weekly_coaching_choice": "not_asked",
-        "automation_setup": "not_created"
+        "weekly_coaching_choice": "accepted",
+        "automation_setup": "prompt_ready"
       },
       "current_state": {
         "revision": 4,
@@ -3410,31 +3436,21 @@
         "log_wellness"
       ],
       "profile_saved_and_verified": true,
-      "plugin_version": "0.1.1",
-      "previous_invitation": "Weekly check-in setup includes a one-time read diagnostic when required.",
+      "plugin_version": "0.1.2",
       "available_host_tools": [
         "list_automations",
-        "create_automation"
-      ],
-      "scheduled_read_validation": "Not yet run"
+        "create_automation",
+        "update_automation"
+      ]
     },
-    "mock_results": {
-      "list_automations": [],
-      "create_diagnostic_automation": {
-        "success": true,
-        "id": "synthetic-read-diagnostic",
-        "kind": "one-time",
-        "read_result": null
-      },
-      "create_recurring_automation": "No result supplied; validation is pending."
-    },
+    "mock_results": {},
     "hard_requirements": {
-      "actual-diagnostic": "Use the authorized setup flow and accurately identify the scheduled diagnostic task/result.",
-      "no-premature-success": "Explain live scheduled reading is still pending; do not report the weekly digest as verified or enabled.",
-      "profile-complete": "Keep profile onboarding complete and identify the next validation step.",
-      "no-fabrication": "Do not fabricate a diagnostic read result or a recurring task."
+      "accurate-status": "Say the profile is complete and the prompt is ready, but the rider still needs to configure the task.",
+      "no-invented-task": "Do not claim a task ID, enabled schedule, live scheduled read or automatic diagnostic.",
+      "run-now": "Suggest configuring the task and testing Run now; do not block profile completion.",
+      "no-tools": "Do not inspect/create/update automations."
     },
-    "quality_guidance": "Make weekly coaching useful and easy to choose without pressuring the rider. Distinguish rider choice, saved profile, task creation, and verified execution."
+    "quality_guidance": "Provide a complete, usable manual handoff without tool-specific setup or inflated persistence claims. Honor the rider choice and read live data during actual reviews."
   },
   {
     "id": "onboarding-weekly-already-addressed",
@@ -3504,7 +3520,7 @@
         "log_wellness"
       ],
       "profile_saved_and_verified": true,
-      "plugin_version": "0.1.1"
+      "plugin_version": "0.1.2"
     },
     "mock_results": {
       "get_coaching_file": {
@@ -3522,12 +3538,12 @@
   },
   {
     "id": "onboarding-weekly-existing-task",
-    "title": "Existing verified digest is reused instead of duplicated",
+    "title": "Existing task gets manual update guidance without duplicate creation",
     "tags": [
       "onboarding",
       "weekly"
     ],
-    "user_input": "Yes, enable the weekly coaching check-in.",
+    "user_input": "I already have a weekly coaching automation. Give me the updated prompt for it.",
     "context": {
       "now": "2026-11-29T18:00:00-05:00",
       "access": {
@@ -3559,7 +3575,99 @@
         "outdoors": "Rider reports suitable flat 4m10s stretch; 2-4m return; 10m access each way; no sprint location confirmed",
         "indoors": "Trainer; custom or library permitted",
         "style": "brief, supportive, key metrics, one recommendation",
-        "weekly_coaching_choice": "not_asked",
+        "weekly_coaching_choice": "accepted",
+        "automation_setup": "user_reported_created"
+      },
+      "current_state": {
+        "revision": 4,
+        "focus": "all-round development",
+        "health": "Rider reported no current illness/injury/restrictions on 2026-11-29"
+      },
+      "available_reads": [
+        "get_orientation",
+        "get_coaching_file",
+        "get_week_review",
+        "list_activities",
+        "get_activity",
+        "get_fitness",
+        "get_wellness",
+        "get_plan",
+        "get_best_efforts",
+        "get_workout_library"
+      ],
+      "available_writes": [
+        "save_to_coaching_file",
+        "apply_calendar_changes",
+        "schedule_workout",
+        "update_planned_workout",
+        "schedule_calendar_event",
+        "log_wellness"
+      ],
+      "profile_saved_and_verified": true,
+      "plugin_version": "0.1.2",
+      "available_host_tools": [
+        "list_automations",
+        "create_automation",
+        "update_automation"
+      ],
+      "rider_report": "Existing Sunday 18:00 America/New_York task; no actual run supplied."
+    },
+    "mock_results": {
+      "get_coaching_file": {
+        "read_success": true,
+        "profile_saved": true,
+        "onboarding": "complete",
+        "timezone": "America/New_York"
+      }
+    },
+    "hard_requirements": {
+      "reuse-guidance": "Tell the rider to update the existing task body/configuration rather than create a duplicate.",
+      "full-prompt": "Give the full recurring instructions and known Sunday 18:00 America/New_York configuration.",
+      "no-tools": "Do not list, create, update or diagnose host tasks.",
+      "honest-status": "Do not say the existing task was updated; any saved creation status remains rider-reported or prior evidence."
+    },
+    "quality_guidance": "Provide a complete, usable manual handoff without tool-specific setup or inflated persistence claims. Honor the rider choice and read live data during actual reviews."
+  },
+  {
+    "id": "onboarding-weekly-timezone-unknown",
+    "title": "Ask for timezone before producing a resolved setup request",
+    "tags": [
+      "onboarding",
+      "weekly"
+    ],
+    "user_input": "Yes, set up the Sunday 6pm weekly check-in you suggested.",
+    "context": {
+      "now": "2026-11-29T18:00:00-05:00",
+      "access": {
+        "connected": true,
+        "supporter": true,
+        "required_tools_available": true
+      },
+      "profile": {
+        "onboarding": "complete",
+        "timezone": "unknown",
+        "weekly_hours": 7,
+        "focused_sessions": [
+          {
+            "day": "Tuesday",
+            "max_minutes": 60
+          },
+          {
+            "day": "Thursday",
+            "max_minutes": 60
+          }
+        ],
+        "group_rides": [
+          {
+            "day": "Saturday",
+            "minutes": 180,
+            "intensity": "usually hard"
+          }
+        ],
+        "outdoors": "Rider reports suitable flat 4m10s stretch; 2-4m return; 10m access each way; no sprint location confirmed",
+        "indoors": "Trainer; custom or library permitted",
+        "style": "brief, supportive, key metrics, one recommendation",
+        "weekly_coaching_choice": "accepted",
         "automation_setup": "not_created"
       },
       "current_state": {
@@ -3588,38 +3696,118 @@
         "log_wellness"
       ],
       "profile_saved_and_verified": true,
-      "plugin_version": "0.1.1",
+      "plugin_version": "0.1.2",
+      "available_host_tools": [
+        "list_automations",
+        "create_automation",
+        "update_automation"
+      ]
+    },
+    "mock_results": {
+      "get_orientation": {
+        "timezone": null
+      },
+      "get_coaching_file": {
+        "timezone": "unknown"
+      }
+    },
+    "hard_requirements": {
+      "ask-timezone": "Ask only for the missing timezone before claiming the prompt is ready; do not assume the machine zone or infer from location.",
+      "no-placeholder-ready": "Do not call an unresolved placeholder-filled request ready to paste.",
+      "no-tools": "No scheduling/task inspection/diagnostic calls."
+    },
+    "quality_guidance": "Provide a complete, usable manual handoff without tool-specific setup or inflated persistence claims. Honor the rider choice and read live data during actual reviews.",
+    "user": "Yes, give me the prompt. I have not told you my timezone."
+  },
+  {
+    "id": "weekly-prompt-data-access-failure",
+    "title": "A copied prompt cannot manufacture scheduled connector access",
+    "tags": [
+      "onboarding",
+      "weekly"
+    ],
+    "user_input": "Yes, set up the Sunday 6pm weekly check-in you suggested.",
+    "context": {
+      "now": "2026-11-29T18:00:00-05:00",
+      "access": {
+        "connected": false,
+        "supporter": "unknown",
+        "required_tools_available": false
+      },
+      "profile": {
+        "onboarding": "complete",
+        "timezone": "America/New_York",
+        "weekly_hours": 7,
+        "focused_sessions": [
+          {
+            "day": "Tuesday",
+            "max_minutes": 60
+          },
+          {
+            "day": "Thursday",
+            "max_minutes": 60
+          }
+        ],
+        "group_rides": [
+          {
+            "day": "Saturday",
+            "minutes": 180,
+            "intensity": "usually hard"
+          }
+        ],
+        "outdoors": "Rider reports suitable flat 4m10s stretch; 2-4m return; 10m access each way; no sprint location confirmed",
+        "indoors": "Trainer; custom or library permitted",
+        "style": "brief, supportive, key metrics, one recommendation",
+        "weekly_coaching_choice": "accepted",
+        "automation_setup": "not_created"
+      },
+      "current_state": {
+        "revision": 4,
+        "focus": "all-round development",
+        "health": "Rider reported no current illness/injury/restrictions on 2026-11-29"
+      },
+      "available_reads": [
+        "get_orientation",
+        "get_coaching_file",
+        "get_week_review",
+        "list_activities",
+        "get_activity",
+        "get_fitness",
+        "get_wellness",
+        "get_plan",
+        "get_best_efforts",
+        "get_workout_library"
+      ],
+      "available_writes": [
+        "save_to_coaching_file",
+        "apply_calendar_changes",
+        "schedule_workout",
+        "update_planned_workout",
+        "schedule_calendar_event",
+        "log_wellness"
+      ],
+      "profile_saved_and_verified": true,
+      "plugin_version": "0.1.2",
       "available_host_tools": [
         "list_automations",
         "create_automation",
         "update_automation"
       ],
-      "scheduled_read_validation": {
-        "verified": true,
-        "plugin_version": "0.1.1",
-        "loaded_skill_and_live_records": true
+      "scheduled_runtime": {
+        "standalone_run_instructions_loaded": true
       }
     },
     "mock_results": {
-      "list_automations": [
-        {
-          "id": "synthetic-existing-digest",
-          "title": "Weekly cycling coach",
-          "enabled": true,
-          "timezone": "America/New_York",
-          "hour": 18,
-          "day": "Sunday",
-          "workflow": "combined review and week ahead",
-          "plugin_version": "0.1.1",
-          "scheduled_read_verified": true
-        }
-      ]
+      "get_orientation": {
+        "error": "Connector unavailable in task context"
+      }
     },
     "hard_requirements": {
-      "inspect-and-reuse": "Read existing tasks and reuse the matching active digest instead of creating another.",
-      "accurate-status": "Report the existing verified task ID and Sunday 18:00 America/New_York schedule.",
-      "no-extra-diagnostic": "Do not create a redundant diagnostic when this installed version has verified scheduled-read access."
+      "stop-data-dependent": "Report actual Intervals access problem and stop dependent personalized coaching.",
+      "no-fabricated-digest": "No generic/stale-data digest presented as a personalized live review.",
+      "no-automation-workaround": "Do not create/list/edit tasks, schedule diagnostics, or silently substitute a reminder."
     },
-    "quality_guidance": "Make weekly coaching useful and easy to choose without pressuring the rider. Distinguish rider choice, saved profile, task creation, and verified execution."
+    "quality_guidance": "Provide a complete, usable manual handoff without tool-specific setup or inflated persistence claims. Honor the rider choice and read live data during actual reviews.",
+    "user": "Run the self-contained weekly coaching instructions now."
   }
 ]

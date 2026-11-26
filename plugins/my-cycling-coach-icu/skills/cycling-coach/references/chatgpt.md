@@ -1,30 +1,21 @@
 # ChatGPT adapter (v1)
 
-This file contains host behavior; coaching references and memory formats are portable. ChatGPT is the only validated target intended for v1, but live validation is required before claiming any surface works. Installing a skill does not authorize the official Intervals connector or prove scheduled access.
+ChatGPT is the v1 target; actual surface and scheduled access require live validation. Installing a skill does not authorize the official Intervals connector or prove a task can access it.
 
 ## Connection
 
-Require an Intervals.icu Supporter account and separately connect the official Intervals MCP Connector using its documented OAuth flow at `https://mcp.intervals.icu/mcp`. Use existing authorized connection when present; do not ask for API keys in chat. No Flex-owned server, mirrored athlete store, or bundled replacement connector is needed.
+Require Intervals.icu Supporter access and a separately authorized official Intervals MCP Connector using its documented OAuth flow at `https://mcp.intervals.icu/mcp`. Reuse an existing connection. Do not ask for API keys in chat or add a replacement server.
 
-If coaching-file tools are absent, compare actual assistant capabilities with connector status. Refresh tools in ChatGPT's connector settings; reconnect when new Library permissions are needed and retain Library Update. Follow current official instructions; do not disconnect/reconnect automatically. If Connect/Reconnect or approval UI blocks execution, stop dependent calls and wait. Do not claim data access from server tool listings alone.
+If coaching-file tools are absent, distinguish actual assistant capabilities from server support. Refresh tools in connector settings; reconnect only when required permissions changed, retaining Library Update for coaching notes. Follow current official instructions; never disconnect/reconnect automatically. Stop dependent calls if Connect/Reconnect or approval blocks execution. Actual tool schemas and required confirmations govern coaching-file writes.
 
-Tool namespace prefixes are discovered, never hardcoded into coaching logic. The live `save_to_coaching_file` schema defines preview, token and approval requirements. Host tools for automation similarly vary; use actual schemas and verify results.
+## Weekly delivery: copy/paste handoff
 
-## Weekly setup
+Proactively offer a prompt during onboarding; acceptance means generate it, not create a task. Render the bundled setup asset with title, confirmed IANA timezone, schedule and full self-contained run instructions. Default Sunday 18:00 local including DST; honor another chosen time. Ask only for missing time/timezone, not which automation tool they use. No scheduling API, task-list inspection, schedule mutation or automatic diagnostic is part of setup, even when tools are available.
 
-During onboarding, proactively invite the rider to enable the combined weekly review/week-ahead task, explain its regular coaching value, and offer a clear skip option. Accepting that offer is a scheduling request. Only set up a schedule after the rider accepts or independently requests it; skipping must not create a task or reminder or prevent completed profile onboarding. Reuse an existing coach automation when present rather than creating duplicates. Confirm the rider's IANA timezone from their settings/current statement; never use the execution machine timezone. Default delivery: Sunday 18:00, exact schedule, DST-aware; honor a different rider-selected cadence/time. An illustrative default recurrence is:
+Give one clearly labeled setup-request code block for an assistant capable of scheduling tasks. Explain that a separate-fields editor uses the title/schedule as configuration and only the run instructions as its recurring body. The wrapper requests task creation once; the recurring body must never create or reschedule tasks. Never output unresolved placeholders, local repository paths, credentials, medical details, raw ride histories or a stale athlete profile. The task reads current preferences and evidence from Intervals each run.
 
-```text
-BEGIN:VEVENT
-DTSTART;TZID=<CONFIRMED_IANA_TIMEZONE>:<NEXT_LOCAL_SUNDAY_YYYYMMDD>T180000
-RRULE:FREQ=WEEKLY;BYDAY=SU;BYHOUR=18;BYMINUTE=0;BYSECOND=0
-END:VEVENT
-```
+Tell the rider to check for an existing weekly coaching task and update it instead of making a duplicate, ensure the official connector is available in that tool, and use its “Run now” control after manual setup. Do not inspect or change host tasks yourself. Prompt delivery does not need a successful scheduled diagnostic, Project-upload access or prior-chat history. The run instructions can stand alone; when the installed coach skill is available they also use its current method.
 
-Resolve the next future Sunday at 18:00 from current local time, never save placeholders. If the host accepts a separate timezone field, pass the confirmed IANA zone there using the supported schedule syntax. A traveling rider must explicitly choose a new standing delivery timezone if they want it changed.
+A generated prompt does not install integrations, create/enable a task, or verify unattended access. If the rider reports task creation, label it user-reported. Verify scheduled reading only with actual run evidence containing current Coaching-file and activity data. Missing scheduler capabilities are limitations, not grounds to fabricate training or disguise a reminder as a digest. Profile onboarding completes whether automation is skipped, prompt-ready or awaiting testing.
 
-Before claiming weekly coaching works, demonstrate a real scheduled read can load this skill and read the current Coaching file and recent activities without human tool selection. A successful interactive call, task creation or server status is insufficient. A one-time diagnostic run requires the rider's requested setup authorization and supported host tooling. Do not create a recurring full digest while access is known to fail. If no scheduled read is possible, explain that weekly delivery is unverified and offer a clearly labeled reminder or on-demand review, not a fake digest.
-
-Use the bundled weekly prompt as the automation instruction; scheduling details go in the schedule, not stale dates in the prompt. Make it explicit that the run must load the installed skill and its references. Project uploads and chat history are not guaranteed available to scheduled runs. If skill resources cannot load, stop and report setup failure. Do not embed a stale athlete profile as a substitute.
-
-Task creation is separate from saving the profile's preferred delivery time or accepted/skipped choice. Verify created/updated schedule, timezone and task ID, then report them; distinguish a created task from verified scheduled execution. If tools or scheduled-read validation are unavailable/pending, explain the concrete next step and actual state without blocking profile completion. Stop/pause via real host tools on rider request. No task is created just by installing the plugin or saving a preference. Do not keep re-offering after a saved skip, or create a second task for an existing verified setup.
+Save preference, prompt-ready/created/verified state and any known task details only through normal Coaching-file preview/approval/readback. Prompt acceptance is not approval of an unseen profile replacement. Respect saved skips and existing schedules. For later time changes provide updated copyable configuration and remind the rider to change the real task; a profile edit does not reschedule it.

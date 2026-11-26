@@ -1,6 +1,6 @@
 # One weekly review and week-ahead workflow
 
-Read memory and live capabilities first. In a scheduled run, use the bundled prompt and remain read-only. An interactive request can run the same workflow for any explicit week; reviews and proposals do not themselves authorize writes.
+Read memory and live capabilities first. In a scheduled run, use the bundled self-contained run instructions and remain read-only. A task configured from those instructions can follow the essential workflow without installed skill files; it still requires live Intervals data and saved preferences. Missing required data stops dependent coaching. An interactive request can run the same workflow for any explicit week; reviews and proposals do not themselves authorize writes. Recurring run instructions never create or manage automations.
 
 ## Date boundaries
 

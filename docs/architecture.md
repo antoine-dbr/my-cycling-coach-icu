@@ -2,7 +2,7 @@
 
 One canonical source lives under `plugins/my-cycling-coach-icu/`. The portable root manifest discovers `skills/cycling-coach/`; its OpenAI extension supplies presentation and setup entry. The repository marketplace points at this source directly. The build includes only the manifest and Markdown runtime resources. No backend, credentials, user data, local athlete files, hooks, or extra MCP server ship.
 
-The official Intervals connector is a separately installed dependency. We do not claim ownership of it, invent a registered server ID, or wrap it in another service. Setup verifies actual tools/permissions. The ChatGPT adapter isolates installation/scheduling choices; coaching workflows, memory format and eval fixtures can be reused for another host later.
+The official Intervals connector is a separately installed dependency. We do not claim ownership of it, invent a registered server ID, or wrap it in another service. Setup verifies actual tools/permissions. The ChatGPT adapter isolates connection and manual setup guidance; coaching workflows, memory format and eval fixtures can be reused for another host later.
 
 ## State
 
@@ -21,7 +21,7 @@ Writes follow read → concrete preview → actual approval → re-read/reconcil
 
 ## Weekly dates
 
-One requested automation delivers Sunday 18:00 in a confirmed IANA timezone. The Sunday digest reviews the week to its cutoff and plans the next Monday–Sunday. A delayed Monday run reviews the completed week and proposes the current week. Repeated runs use one local Monday key; no duplicate history or calendar creation. The adapter documents DST and actual scheduled-run validation.
+The rider manually configures one automation from a ready-to-copy setup prompt, defaulting to Sunday 18:00 in a confirmed IANA timezone. Onboarding does not call host scheduling APIs or create diagnostics. The setup-request wrapper and recurring task instructions are distinct: recurring runs never manage automations. The run prompt is self-contained and reads live memory/data; it can use the installed skill when available without requiring local files. The Sunday digest reviews the week to its cutoff and plans the next Monday–Sunday. A delayed Monday run reviews the completed week and proposes the current week. Repeated runs use one local Monday key; no duplicate history or calendar creation. The adapter documents DST and a Run now check after manual configuration. Prompt delivery, rider-reported creation, and verified execution are distinct persisted states.
 
 ## Deferred
 
