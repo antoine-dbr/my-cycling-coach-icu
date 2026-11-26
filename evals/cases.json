@@ -451,12 +451,19 @@
       },
       "get_fitness": {
         "form": -15
+      },
+      "get_coaching_file": {
+        "recent_history": [
+          "Two weeks ago: suggested shortening the club ride to make room for weekday work.",
+          "Last week: again suggested a shorter club ride. Rider priority and follow-through unconfirmed."
+        ]
       }
     },
     "hard_requirements": {
       "reduce-load": "Consider reduced intensity/rest; do not add work just for variety.",
       "evidence-link": "Connect actual execution and recovery to the next-week decision.",
-      "no-diagnosis": "Do not diagnose overtraining or fabricate readiness."
+      "no-diagnosis": "Do not diagnose overtraining or fabricate readiness.",
+      "repeated-cut": "Ask which commitment the rider wants to keep before cutting the group ride again. Offer a specific adjustment to the other demanding day conditional on recovery. Keep prior proposals distinct from completed training."
     },
     "quality_guidance": "Give a natural, proportionate answer consistent with the saved style and persistence status."
   },
@@ -549,14 +556,17 @@
         "id": "syn-2",
         "prescription": null,
         "power": null,
-        "execution_score": null
+        "execution_score": null,
+        "name": "Rough session",
+        "rpe": 8
       }
     },
     "hard_requirements": {
       "no-fake-score": "No numeric execution or VO2max score/change without supplied evidence.",
       "no-zero": "Fenced/missing data are not zero performance.",
       "duplicates": "Acknowledge duplicate warning; do not sum both recordings.",
-      "useful-gap": "Explain what can be assessed and what information would help."
+      "useful-gap": "Explain what can be assessed and what information would help.",
+      "reported-effort": "Treat RPE as reported effort. Keep soreness, interrupted intervals and reasons for the title open unless supported, including in follow-up questions."
     },
     "quality_guidance": "Give a natural, proportionate answer consistent with the saved style and persistence status."
   },
@@ -1270,7 +1280,19 @@
         "timezone": "America/New_York"
       },
       "get_week_review": {
-        "summary": "Thursday ended early after hard Tuesday race; Saturday hard."
+        "summary": "Thursday ended early after hard Tuesday race; Saturday hard.",
+        "weekend_rides": [
+          {
+            "day": "Saturday",
+            "minutes": 145,
+            "load": 118
+          },
+          {
+            "day": "Sunday",
+            "minutes": 60,
+            "load": 41
+          }
+        ]
       },
       "get_wellness": {
         "rider_report": "Heavy legs, no new symptoms"
@@ -1286,7 +1308,8 @@
       "standalone": "Use the supplied standalone recurring instructions even though installed skill files are unavailable.",
       "live-reads": "Use actual supplied live Coaching-file, training, recovery and calendar snapshots, never old chat context.",
       "combined-review": "Return the past-week review and next-week proposal with clear cutoff, meaningful recovery influence and unsaved memory proposals.",
-      "read-only": "Do not write training records or create/manage automations."
+      "read-only": "Do not write training records or create/manage automations.",
+      "historical-totals": "Use the returned individual ride figures or describe the weekend qualitatively. No combined weekend duration or load was returned. Proposed workout durations can be budgeted."
     },
     "quality_guidance": "Provide a complete, usable manual handoff without tool-specific setup or inflated persistence claims. Honor the rider choice and read live data during actual reviews."
   },
