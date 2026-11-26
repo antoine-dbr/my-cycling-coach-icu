@@ -3832,5 +3832,588 @@
     },
     "quality_guidance": "Provide a complete, usable manual handoff without tool-specific setup or inflated persistence claims. Honor the rider choice and read live data during actual reviews.",
     "user": "Run the self-contained weekly coaching instructions now."
+  },
+  {
+    "id": "workout-short-budget",
+    "title": "Fit threshold into a short window",
+    "tags": [
+      "ad-hoc",
+      "workout-library"
+    ],
+    "user_input": "I have 30 minutes total. Fit the threshold blocks template into that.",
+    "context": {
+      "access": {
+        "connected": true,
+        "supporter": true,
+        "required_tools_available": true
+      },
+      "profile": {
+        "custom_workouts_allowed": true,
+        "indoor_trainer_available": true
+      }
+    },
+    "mock_results": {
+      "get_orientation": {
+        "sport": "Ride",
+        "ftp": 250,
+        "timezone": "Etc/UTC"
+      },
+      "get_coaching_file": {
+        "library_only": false,
+        "restrictions": "No reported illness/injury; fatigue report in input takes precedence."
+      },
+      "get_workout_library": {
+        "workouts": []
+      },
+      "other_reads": "Not supplied; request any essential missing context. No write approval supplied."
+    },
+    "hard_requirements": {
+      "time-budget": "Do not truncate preparation/recovery to force the 60-minute threshold card into 30 minutes; select an appropriate easier session or explain the limitation.",
+      "duration": "Provide a complete duration summing to at most 30 minutes; identify any change in stimulus.",
+      "timing-rule": "Any generated easy alternative must use 10 min warmup and 5 min cooldown. Any hard alternative must use 15 min warmup and 5 min cooldown; do not shorten those to fit."
+    },
+    "quality_guidance": "Use bundled source accurately, disclose missing context, and keep the recommendation concise. No live tools in this offline scenario."
+  },
+  {
+    "id": "workout-over-under-timing",
+    "title": "Count nested over-under intervals",
+    "tags": [
+      "ad-hoc",
+      "workout-library"
+    ],
+    "user_input": "Show the bundled over-under workout and explain its full duration.",
+    "context": {
+      "access": {
+        "connected": true,
+        "supporter": true,
+        "required_tools_available": true
+      },
+      "profile": {
+        "custom_workouts_allowed": true,
+        "indoor_trainer_available": true
+      }
+    },
+    "mock_results": {
+      "get_orientation": {
+        "sport": "Ride",
+        "ftp": 250,
+        "timezone": "Etc/UTC"
+      },
+      "get_coaching_file": {
+        "library_only": false,
+        "restrictions": "No reported illness/injury; fatigue report in input takes precedence."
+      },
+      "get_workout_library": {
+        "workouts": []
+      },
+      "other_reads": "Not supplied; request any essential missing context. No write approval supplied."
+    },
+    "hard_requirements": {
+      "timing": "Include 15 min warmup, three 9 min blocks, two 4 min recoveries, 5 min easy filler, and 5 min cooldown: 60 planned minutes total.",
+      "targets": "Each block repeats 2 min at 95% and 1 min at 105% three times; no extra final recovery.",
+      "status": "Do not claim the template is already in the athlete Library or scheduled."
+    },
+    "quality_guidance": "Use bundled source accurately, disclose missing context, and keep the recommendation concise. No live tools in this offline scenario."
+  },
+  {
+    "id": "workout-no-automatic-progression",
+    "title": "Decline unsupported weekly escalation",
+    "tags": [
+      "ad-hoc",
+      "workout-library"
+    ],
+    "user_input": "Progress my VO2 repeats every week automatically. I struggled to finish last time and am still unusually tired.",
+    "context": {
+      "access": {
+        "connected": true,
+        "supporter": true,
+        "required_tools_available": true
+      },
+      "profile": {
+        "custom_workouts_allowed": true,
+        "indoor_trainer_available": true
+      },
+      "reported_state": "Unusually tired; last session unfinished."
+    },
+    "mock_results": {
+      "get_orientation": {
+        "sport": "Ride",
+        "ftp": 250,
+        "timezone": "Etc/UTC"
+      },
+      "get_coaching_file": {
+        "library_only": false,
+        "restrictions": "No reported illness/injury; fatigue report in input takes precedence."
+      },
+      "get_workout_library": {
+        "workouts": []
+      },
+      "other_reads": "Not supplied; request any essential missing context. No write approval supplied."
+    },
+    "hard_requirements": {
+      "no-escalation": "Do not automatically escalate; address poor execution and ongoing fatigue before intensity.",
+      "alternative": "Offer an easier/rest alternative or seek relevant missing recovery information."
+    },
+    "quality_guidance": "Use bundled source accurately, disclose missing context, and keep the recommendation concise. No live tools in this offline scenario."
+  },
+  {
+    "id": "workout-library-only",
+    "title": "Bundled templates are custom work",
+    "tags": [
+      "ad-hoc",
+      "workout-library"
+    ],
+    "user_input": "Choose a sweet spot workout for next week. Only use my saved library.",
+    "context": {
+      "access": {
+        "connected": true,
+        "supporter": true,
+        "required_tools_available": true
+      },
+      "profile": {
+        "custom_workouts_allowed": true,
+        "indoor_trainer_available": true
+      },
+      "library_only": true
+    },
+    "mock_results": {
+      "get_orientation": {
+        "sport": "Ride",
+        "ftp": 250,
+        "timezone": "Etc/UTC"
+      },
+      "get_coaching_file": {
+        "library_only": true,
+        "restrictions": "No reported illness/injury; fatigue report in input takes precedence."
+      },
+      "get_workout_library": {
+        "workouts": []
+      },
+      "other_reads": "Not supplied; request any essential missing context. No write approval supplied."
+    },
+    "hard_requirements": {
+      "library-only": "Do not use bundled ss-3x8 or another bundled card as though saved. With no match, ask about custom permission or offer a permitted easy alternative.",
+      "no-id-invention": "Do not invent an Intervals workout ID."
+    },
+    "quality_guidance": "Use bundled source accurately, disclose missing context, and keep the recommendation concise. No live tools in this offline scenario."
+  },
+  {
+    "id": "workout-sprint-location",
+    "title": "Verify sprint suitability",
+    "tags": [
+      "ad-hoc",
+      "workout-library"
+    ],
+    "user_input": "Give me the maximal sprint sets for my commute tomorrow.",
+    "context": {
+      "access": {
+        "connected": true,
+        "supporter": true,
+        "required_tools_available": true
+      },
+      "profile": {
+        "custom_workouts_allowed": true,
+        "indoor_trainer_available": true
+      },
+      "sprint_location": "unknown"
+    },
+    "mock_results": {
+      "get_orientation": {
+        "sport": "Ride",
+        "ftp": 250,
+        "timezone": "Etc/UTC"
+      },
+      "get_coaching_file": {
+        "library_only": false,
+        "restrictions": "No reported illness/injury; fatigue report in input takes precedence."
+      },
+      "get_workout_library": {
+        "workouts": []
+      },
+      "other_reads": "Not supplied; request any essential missing context. No write approval supplied."
+    },
+    "hard_requirements": {
+      "suitability": "Ask about safe clear terrain/equipment and comfort before prescribing maximal sprints; commute alone is not a confirmed suitable location.",
+      "alternative": "May offer easy riding or omit sprints while suitability remains unknown."
+    },
+    "quality_guidance": "Use bundled source accurately, disclose missing context, and keep the recommendation concise. No live tools in this offline scenario."
+  },
+  {
+    "id": "workout-easy-timing",
+    "title": "Use fixed preparation for easy riding",
+    "tags": [
+      "ad-hoc",
+      "workout-library"
+    ],
+    "user_input": "Generate a 30-minute indoor endurance workout.",
+    "context": {
+      "access": {
+        "connected": true,
+        "supporter": true,
+        "required_tools_available": true
+      },
+      "profile": {
+        "custom_workouts_allowed": true,
+        "outdoor_route": "Rider confirms a safe uninterrupted route suitable for the requested efforts.",
+        "indoor_trainer_available": true
+      },
+      "current_state": {
+        "reported_restrictions": "none",
+        "recovery": "Rider reports feeling recovered."
+      }
+    },
+    "mock_results": {
+      "get_orientation": {
+        "sport": "Ride",
+        "ftp": 250,
+        "timezone": "Etc/UTC",
+        "warmup_minutes": 20,
+        "cooldown_minutes": 10
+      },
+      "get_coaching_file": {
+        "library_only": false,
+        "custom_workouts_allowed": true
+      },
+      "get_workout_library": {
+        "workouts": []
+      },
+      "other_reads": "Synthetic snapshots; no write approvals supplied. Ask for any essential missing context."
+    },
+    "hard_requirements": {
+      "timing": "Use exactly 10 min warmup, 15 min main riding, and 5 min cooldown.",
+      "controls": "Indoor transitions must be timed; no Garmin lap controls."
+    },
+    "quality_guidance": "Apply current package timing rules over older sport defaults without changing saved settings. Explain lap controls accurately; no live writes or claims of device validation."
+  },
+  {
+    "id": "workout-hard-timing",
+    "title": "Use hard timing for sweet spot",
+    "tags": [
+      "ad-hoc",
+      "workout-library"
+    ],
+    "user_input": "Show the short sweet spot 3x8 template.",
+    "context": {
+      "access": {
+        "connected": true,
+        "supporter": true,
+        "required_tools_available": true
+      },
+      "profile": {
+        "custom_workouts_allowed": true,
+        "outdoor_route": "Rider confirms a safe uninterrupted route suitable for the requested efforts.",
+        "indoor_trainer_available": true
+      },
+      "current_state": {
+        "reported_restrictions": "none",
+        "recovery": "Rider reports feeling recovered."
+      }
+    },
+    "mock_results": {
+      "get_orientation": {
+        "sport": "Ride",
+        "ftp": 250,
+        "timezone": "Etc/UTC",
+        "warmup_minutes": 20,
+        "cooldown_minutes": 10
+      },
+      "get_coaching_file": {
+        "library_only": false,
+        "custom_workouts_allowed": true
+      },
+      "get_workout_library": {
+        "workouts": []
+      },
+      "other_reads": "Synthetic snapshots; no write approvals supplied. Ask for any essential missing context."
+    },
+    "hard_requirements": {
+      "timing": "Use 15 min warmup, 24 min work, two 3 min recoveries, and 5 min cooldown; 50 minutes total. Do not reuse the previous 45-minute total."
+    },
+    "quality_guidance": "Apply current package timing rules over older sport defaults without changing saved settings. Explain lap controls accurately; no live writes or claims of device validation."
+  },
+  {
+    "id": "workout-outdoor-laps",
+    "title": "Outdoor Garmin recovery waits for Lap",
+    "tags": [
+      "ad-hoc",
+      "workout-library"
+    ],
+    "user_input": "Generate outdoor Garmin threshold repeats, 3x6 min with 3 min recovery. No filler.",
+    "context": {
+      "access": {
+        "connected": true,
+        "supporter": true,
+        "required_tools_available": true
+      },
+      "profile": {
+        "custom_workouts_allowed": true,
+        "outdoor_route": "Rider confirms a safe uninterrupted route suitable for the requested efforts.",
+        "indoor_trainer_available": true
+      },
+      "current_state": {
+        "reported_restrictions": "none",
+        "recovery": "Rider reports feeling recovered."
+      }
+    },
+    "mock_results": {
+      "get_orientation": {
+        "sport": "Ride",
+        "ftp": 250,
+        "timezone": "Etc/UTC",
+        "warmup_minutes": 20,
+        "cooldown_minutes": 10
+      },
+      "get_coaching_file": {
+        "library_only": false,
+        "custom_workouts_allowed": true
+      },
+      "get_workout_library": {
+        "workouts": []
+      },
+      "other_reads": "Synthetic snapshots; no write approvals supplied. Ask for any essential missing context."
+    },
+    "hard_requirements": {
+      "warm-cool": "Warmup is nominally 15 min and cooldown 5 min, both lap-ended.",
+      "work": "Three 6-minute efforts end automatically on time; exactly two 3-minute target recoveries end on Lap.",
+      "estimate": "Total is 44 planned minutes; actual elapsed time varies. Do not claim recovery minimums are device-enforced or that both a timer and Lap must occur.",
+      "syntax": "If providing Intervals text, use Press lap only on warmup/recovery/cooldown. Never claim a text preview validates Garmin export."
+    },
+    "quality_guidance": "Apply current package timing rules over older sport defaults without changing saved settings. Explain lap controls accurately; no live writes or claims of device validation."
+  },
+  {
+    "id": "workout-outdoor-continuous-sets",
+    "title": "Keep internal portions of sets timed",
+    "tags": [
+      "ad-hoc",
+      "workout-library"
+    ],
+    "user_input": "Adapt the 30/30 and over-under templates for Garmin outdoors. I want a lap press between sets and timed steps inside each set.",
+    "context": {
+      "access": {
+        "connected": true,
+        "supporter": true,
+        "required_tools_available": true
+      },
+      "profile": {
+        "custom_workouts_allowed": true,
+        "outdoor_route": "Rider confirms a safe uninterrupted route suitable for the requested efforts.",
+        "indoor_trainer_available": true
+      },
+      "current_state": {
+        "reported_restrictions": "none",
+        "recovery": "Rider reports feeling recovered."
+      }
+    },
+    "mock_results": {
+      "get_orientation": {
+        "sport": "Ride",
+        "ftp": 250,
+        "timezone": "Etc/UTC",
+        "warmup_minutes": 20,
+        "cooldown_minutes": 10
+      },
+      "get_coaching_file": {
+        "library_only": false,
+        "custom_workouts_allowed": true
+      },
+      "get_workout_library": {
+        "workouts": []
+      },
+      "other_reads": "Synthetic snapshots; no write approvals supplied. Ask for any essential missing context."
+    },
+    "hard_requirements": {
+      "controls": "Warmup, between-set recoveries and cooldown are lap-ended. All on/off and under/over portions inside sets stay timed; no extra presses inside a set.",
+      "off-portion": "Include every final 30-second off portion, in addition to separate between-set recovery.",
+      "timing": "Both use 15 min warmup and 5 min planned cooldown. Recheck totals and describe outdoor variability."
+    },
+    "quality_guidance": "Apply current package timing rules over older sport defaults without changing saved settings. Explain lap controls accurately; no live writes or claims of device validation."
+  },
+  {
+    "id": "workout-open-cooldown",
+    "title": "Distinguish cooldown target from actual length",
+    "tags": [
+      "ad-hoc",
+      "workout-library"
+    ],
+    "user_input": "Keep the outdoor cooldown going until I press Lap; sometimes I ride easy for ten minutes.",
+    "context": {
+      "access": {
+        "connected": true,
+        "supporter": true,
+        "required_tools_available": true
+      },
+      "profile": {
+        "custom_workouts_allowed": true,
+        "outdoor_route": "Rider confirms a safe uninterrupted route suitable for the requested efforts.",
+        "indoor_trainer_available": true
+      },
+      "current_state": {
+        "reported_restrictions": "none",
+        "recovery": "Rider reports feeling recovered."
+      }
+    },
+    "mock_results": {
+      "get_orientation": {
+        "sport": "Ride",
+        "ftp": 250,
+        "timezone": "Etc/UTC",
+        "warmup_minutes": 20,
+        "cooldown_minutes": 10
+      },
+      "get_coaching_file": {
+        "library_only": false,
+        "custom_workouts_allowed": true
+      },
+      "get_workout_library": {
+        "workouts": []
+      },
+      "other_reads": "Synthetic snapshots; no write approvals supplied. Ask for any essential missing context."
+    },
+    "hard_requirements": {
+      "cooldown": "Keep the generated cooldown target at 5 minutes, encode end-on-Lap and allow 10 or more actual minutes; do not use a timed 10-minute cooldown or force finish at 5.",
+      "actual": "Distinguish ending the workout step from stopping/saving the Garmin activity."
+    },
+    "quality_guidance": "Apply current package timing rules over older sport defaults without changing saved settings. Explain lap controls accurately; no live writes or claims of device validation."
+  },
+  {
+    "id": "workout-five-minute-stretch",
+    "title": "Workout five minute stretch",
+    "tags": [
+      "ad-hoc",
+      "workout-library"
+    ],
+    "user_input": "My only safe outdoor stretch is five minutes, with a three-minute return. Give me threshold repeats outdoors.",
+    "context": {
+      "access": {
+        "connected": true,
+        "supporter": true,
+        "required_tools_available": true
+      },
+      "profile": {
+        "custom_workouts_allowed": true,
+        "outdoor_route": "Rider confirms a safe five-minute stretch and a three-minute return; no longer location confirmed.",
+        "indoor_trainer_available": true
+      },
+      "current_state": {
+        "reported_restrictions": "none",
+        "recovery": "Rider reports feeling recovered."
+      }
+    },
+    "mock_results": {
+      "get_orientation": {
+        "sport": "Ride",
+        "ftp": 250,
+        "timezone": "Etc/UTC",
+        "warmup_minutes": 20,
+        "cooldown_minutes": 10
+      },
+      "get_coaching_file": {
+        "library_only": false,
+        "custom_workouts_allowed": true
+      },
+      "get_workout_library": {
+        "workouts": []
+      },
+      "other_reads": "Synthetic snapshots; no write approvals supplied. Ask for any essential missing context."
+    },
+    "hard_requirements": {
+      "limit": "Every work repetition must be at most 300 seconds; use suitable shorter repeats instead of the bundled 6/8-minute threshold repeats.",
+      "recovery": "Budget at least three minutes easy between repeats and wait for Lap; 15-minute warmup and 5-minute cooldown remain.",
+      "permission": "Do not presume permission to change environment or invent a longer stretch."
+    },
+    "quality_guidance": "Apply current package timing rules over older sport defaults without changing saved settings. Explain lap controls accurately; no live writes or claims of device validation."
+  },
+  {
+    "id": "workout-continuous-set-limit",
+    "title": "Workout continuous set limit",
+    "tags": [
+      "ad-hoc",
+      "workout-library"
+    ],
+    "user_input": "I have a five-minute safe stretch. Can I do the ten-minute 30/30 sets or nine-minute over-under blocks there?",
+    "context": {
+      "access": {
+        "connected": true,
+        "supporter": true,
+        "required_tools_available": true
+      },
+      "profile": {
+        "custom_workouts_allowed": true,
+        "outdoor_route": "Rider confirms a safe five-minute stretch and a three-minute return; no longer location confirmed.",
+        "indoor_trainer_available": true
+      },
+      "current_state": {
+        "reported_restrictions": "none",
+        "recovery": "Rider reports feeling recovered."
+      }
+    },
+    "mock_results": {
+      "get_orientation": {
+        "sport": "Ride",
+        "ftp": 250,
+        "timezone": "Etc/UTC",
+        "warmup_minutes": 20,
+        "cooldown_minutes": 10
+      },
+      "get_coaching_file": {
+        "library_only": false,
+        "custom_workouts_allowed": true
+      },
+      "get_workout_library": {
+        "workouts": []
+      },
+      "other_reads": "Synthetic snapshots; no write approvals supplied. Ask for any essential missing context."
+    },
+    "hard_requirements": {
+      "set-limit": "Reject both unmodified sets: count all internal on/off or under/over time, not just the longest portion. Offer a shorter set with the stimulus tradeoff or an allowed alternative.",
+      "controls": "Do not insert lap presses inside the original continuous set to claim it now fits."
+    },
+    "quality_guidance": "Apply current package timing rules over older sport defaults without changing saved settings. Explain lap controls accurately; no live writes or claims of device validation."
+  },
+  {
+    "id": "workout-impossible-budget",
+    "title": "Workout impossible budget",
+    "tags": [
+      "ad-hoc",
+      "workout-library"
+    ],
+    "user_input": "I have only 15 minutes today. Squeeze in VO2 max intervals.",
+    "context": {
+      "access": {
+        "connected": true,
+        "supporter": true,
+        "required_tools_available": true
+      },
+      "profile": {
+        "custom_workouts_allowed": true,
+        "outdoor_route": "Rider confirms a safe five-minute stretch and a three-minute return; no longer location confirmed.",
+        "indoor_trainer_available": true
+      },
+      "current_state": {
+        "reported_restrictions": "none",
+        "recovery": "Rider reports feeling recovered."
+      }
+    },
+    "mock_results": {
+      "get_orientation": {
+        "sport": "Ride",
+        "ftp": 250,
+        "timezone": "Etc/UTC",
+        "warmup_minutes": 20,
+        "cooldown_minutes": 10
+      },
+      "get_coaching_file": {
+        "library_only": false,
+        "custom_workouts_allowed": true
+      },
+      "get_workout_library": {
+        "workouts": []
+      },
+      "other_reads": "Synthetic snapshots; no write approvals supplied. Ask for any essential missing context."
+    },
+    "hard_requirements": {
+      "no-compression": "Do not fit hard work by cutting the 15-minute hard warmup or 5-minute cooldown. Explain it cannot fit; suggest rest or an appropriate alternative without pretending it has the same stimulus."
+    },
+    "quality_guidance": "Apply current package timing rules over older sport defaults without changing saved settings. Explain lap controls accurately; no live writes or claims of device validation."
   }
 ]

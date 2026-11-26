@@ -8,6 +8,10 @@ The ChatGPT-first skill supports conversational onboarding, coaching style, ad-h
 
 Focused sessions and group rides are separate commitments. Two focused sessions plus a hard Saturday group ride can mean three hard days; the coach can lighten or drop focused work based on recovery. Intervals.icu activities, wellness, and the calendar hold training facts. The Coaching file holds preferences, current decisions/restrictions, and a rolling six-week history. Its updates require preview and approval; scheduled runs only propose changes.
 
+## Bundled workout library
+
+The skill includes [21 reusable workout templates](plugins/my-cycling-coach-icu/skills/cycling-coach/assets/workout-library.md) spanning recovery, endurance, tempo, sweet spot, threshold, VO2 max and sprints, with 30–120-minute options. Every card includes planned steps, an easier option and a conditional progression. Warmups are 10 minutes for easy sessions and 15 minutes for hard sessions; cooldowns are always 5 planned minutes. Outdoor Garmin intervals use lap-ended warmup/recoveries/cooldown, timed hard efforts, and timed steps within continuous sets. Open steps can extend actual ride time. The [selection guide](plugins/my-cycling-coach-icu/skills/cycling-coach/references/workout-selection.md) connects them to weekly and ad-hoc coaching. Both Markdown files ship in the plugin ZIP; no separate workout package is needed. They are custom-workout source material, not workouts automatically saved to Intervals.icu.
+
 ## Develop and package
 
 Python 3.12+ is the only development dependency. From the repository root:

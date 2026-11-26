@@ -9,6 +9,8 @@ import re
 import sys
 from urllib.parse import unquote, urlsplit
 
+from workouts import validate_workouts
+
 ROOT = Path(__file__).resolve().parents[1]
 PLUGIN_PATH = Path('plugins/my-cycling-coach-icu')
 SKILL_PATH = Path('skills/cycling-coach/SKILL.md')
@@ -103,6 +105,7 @@ def validate(root: Path = ROOT) -> dict:
     require(f'  version: "{manifest["version"]}"' in header, 'Skill/manifest version mismatch')
     require(bool(parts[2].strip()) and len(body.splitlines()) < 500, 'Skill body size')
     require(all(ord(c) >= 32 or c in '\n\t' for c in body), 'Control characters in skill')
+    validate_workouts((skill.parent / 'assets/workout-library.md').read_text())
     # Check runtime and repository documentation references at their actual file locations.
     for doc in sorted(root.rglob('*.md')):
         if any(p in ('.git', 'dist', '__pycache__', 'results') for p in doc.relative_to(root).parts):
