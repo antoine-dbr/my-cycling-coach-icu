@@ -17,3 +17,5 @@ For authorized calendar changes, re-read affected entries, match IDs, show exact
 ## Rider reports
 
 When the rider reports how they feel, clarify only consequential ambiguity. Offer or perform authorized logging with supported wellness scales and the rider's wording. Do not translate “legs heavy” into a medical diagnosis or fabricate a numerical scale without explaining the mapping. Never overwrite device-derived wellness through subjective logging. New illness/injury concerns route through the illness workflow before another hard prescription.
+
+For custom structured workouts, read the [selection guide](workout-selection.md) and [bundled catalog](../assets/workout-library.md). Check the real athlete library first; bundled templates do not satisfy a library-only preference. Recalculate complete duration after any adaptation.

@@ -26,3 +26,5 @@ Lead with the main judgment. Then deliver these in order:
 No calendar workouts, targets, phases, wellness, or coaching notes are written by the scheduled run. Do not present an approval token as if it were user approval. On reply, re-read relevant records, reconcile new rides/availability, preview changes, and honor connector confirmation. A missed workout does not create a debt to catch up.
 
 Reruns use the same local week key, update the same proposed history entry, and compare against existing calendar IDs before any later approved create. If the athlete rode after the cutoff, incorporate that new evidence when revising; the old draft is not authoritative.
+
+For custom structured workouts, read the [selection guide](workout-selection.md) and [bundled catalog](../assets/workout-library.md). Check the real athlete library first; bundled templates do not satisfy a library-only preference. Recalculate complete duration after any adaptation.

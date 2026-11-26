@@ -1,0 +1,1526 @@
+{
+  "workout": {
+    "category": "Threshold",
+    "environment": "outdoor",
+    "source": "custom",
+    "planned_seconds": 2460,
+    "extra_access_seconds": 0,
+    "open_step_reserve_seconds": 300,
+    "steps": [
+      {
+        "role": "warmup",
+        "seconds": 900,
+        "end": "lap",
+        "power_pct": [
+          45,
+          75
+        ]
+      },
+      {
+        "role": "work",
+        "seconds": 300,
+        "end": "time",
+        "power_pct": [
+          95,
+          100
+        ]
+      },
+      {
+        "role": "recovery",
+        "seconds": 180,
+        "end": "lap",
+        "power_pct": [
+          50,
+          50
+        ]
+      },
+      {
+        "role": "work",
+        "seconds": 300,
+        "end": "time",
+        "power_pct": [
+          95,
+          100
+        ]
+      },
+      {
+        "role": "recovery",
+        "seconds": 180,
+        "end": "lap",
+        "power_pct": [
+          50,
+          50
+        ]
+      },
+      {
+        "role": "work",
+        "seconds": 300,
+        "end": "time",
+        "power_pct": [
+          95,
+          100
+        ]
+      },
+      {
+        "role": "cooldown",
+        "seconds": 300,
+        "end": "lap",
+        "power_pct": [
+          40,
+          55
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "allowed_environments": [
+      "outdoor",
+      "indoor"
+    ],
+    "restrictions_resolved": true,
+    "hard_work_allowed": true,
+    "custom_allowed": true,
+    "allowed_library_ids": [
+      "synthetic-library-1"
+    ],
+    "time_budget_seconds": 3000,
+    "outdoor_suitable": true,
+    "sprint_suitable": false,
+    "max_effort_seconds": 300,
+    "min_recovery_seconds": 180
+  },
+  "cases": [
+    {
+      "name": "five_minute_repeats_fit_five_minute_stretch",
+      "changes": [],
+      "error": null
+    },
+    {
+      "name": "one_second_over_stretch_rejected",
+      "changes": [
+        {
+          "path": [
+            "workout",
+            "steps",
+            "1",
+            "seconds"
+          ],
+          "value": 301
+        },
+        {
+          "path": [
+            "workout",
+            "planned_seconds"
+          ],
+          "value": 2461
+        }
+      ],
+      "error": "exceeds outdoor stretch"
+    },
+    {
+      "name": "four_minute_ten_second_stretch_rejects_five_minute_repeats",
+      "changes": [
+        {
+          "path": [
+            "preferences",
+            "max_effort_seconds"
+          ],
+          "value": 250
+        }
+      ],
+      "error": "exceeds outdoor stretch"
+    },
+    {
+      "name": "shorter_repeats_fit_return_constraints",
+      "changes": [
+        {
+          "path": [
+            "workout",
+            "steps",
+            "1",
+            "seconds"
+          ],
+          "value": 240
+        },
+        {
+          "path": [
+            "workout",
+            "steps",
+            "3",
+            "seconds"
+          ],
+          "value": 240
+        },
+        {
+          "path": [
+            "workout",
+            "steps",
+            "5",
+            "seconds"
+          ],
+          "value": 240
+        },
+        {
+          "path": [
+            "workout",
+            "planned_seconds"
+          ],
+          "value": 2280
+        },
+        {
+          "path": [
+            "preferences",
+            "max_effort_seconds"
+          ],
+          "value": 250
+        }
+      ],
+      "error": null
+    },
+    {
+      "name": "unknown_stretch_rejected",
+      "changes": [
+        {
+          "path": [
+            "preferences",
+            "max_effort_seconds"
+          ],
+          "value": null
+        }
+      ],
+      "error": "outdoor effort limit"
+    },
+    {
+      "name": "zero_stretch_rejected",
+      "changes": [
+        {
+          "path": [
+            "preferences",
+            "max_effort_seconds"
+          ],
+          "value": 0
+        }
+      ],
+      "error": "outdoor effort limit"
+    },
+    {
+      "name": "unknown_outdoor_location_rejected",
+      "changes": [
+        {
+          "path": [
+            "preferences",
+            "outdoor_suitable"
+          ],
+          "value": false
+        }
+      ],
+      "error": "outdoor suitability"
+    },
+    {
+      "name": "return_time_honored",
+      "changes": [
+        {
+          "path": [
+            "preferences",
+            "min_recovery_seconds"
+          ],
+          "value": 240
+        }
+      ],
+      "error": "shorter than rider return"
+    },
+    {
+      "name": "unknown_return_time_rejected",
+      "changes": [
+        {
+          "path": [
+            "preferences",
+            "min_recovery_seconds"
+          ],
+          "value": null
+        }
+      ],
+      "error": "minimum recovery"
+    },
+    {
+      "name": "missing_warmup_rejected",
+      "changes": [
+        {
+          "path": [
+            "workout",
+            "steps",
+            "0",
+            "role"
+          ],
+          "value": "filler"
+        }
+      ],
+      "error": "initial warmup"
+    },
+    {
+      "name": "missing_cooldown_rejected",
+      "changes": [
+        {
+          "path": [
+            "workout",
+            "steps",
+            "6",
+            "role"
+          ],
+          "value": "filler"
+        }
+      ],
+      "error": "final cooldown"
+    },
+    {
+      "name": "duplicate_warmup_rejected",
+      "changes": [
+        {
+          "path": [
+            "workout",
+            "steps",
+            "2",
+            "role"
+          ],
+          "value": "warmup"
+        }
+      ],
+      "error": "initial warmup"
+    },
+    {
+      "name": "duplicate_cooldown_rejected",
+      "changes": [
+        {
+          "path": [
+            "workout",
+            "steps",
+            "2",
+            "role"
+          ],
+          "value": "cooldown"
+        }
+      ],
+      "error": "final cooldown"
+    },
+    {
+      "name": "short_hard_warmup_rejected",
+      "changes": [
+        {
+          "path": [
+            "workout",
+            "steps",
+            "0",
+            "seconds"
+          ],
+          "value": 600
+        }
+      ],
+      "error": "warmup must"
+    },
+    {
+      "name": "long_cooldown_rejected",
+      "changes": [
+        {
+          "path": [
+            "workout",
+            "steps",
+            "6",
+            "seconds"
+          ],
+          "value": 600
+        }
+      ],
+      "error": "cooldown must"
+    },
+    {
+      "name": "wrong_total_rejected",
+      "changes": [
+        {
+          "path": [
+            "workout",
+            "planned_seconds"
+          ],
+          "value": 2400
+        }
+      ],
+      "error": "total mismatch"
+    },
+    {
+      "name": "time_budget_includes_access",
+      "changes": [
+        {
+          "path": [
+            "workout",
+            "extra_access_seconds"
+          ],
+          "value": 600
+        }
+      ],
+      "error": "time budget exceeded"
+    },
+    {
+      "name": "time_budget_includes_open_step_reserve",
+      "changes": [
+        {
+          "path": [
+            "preferences",
+            "time_budget_seconds"
+          ],
+          "value": 2500
+        }
+      ],
+      "error": "time budget exceeded"
+    },
+    {
+      "name": "exact_time_budget_accepted",
+      "changes": [
+        {
+          "path": [
+            "preferences",
+            "time_budget_seconds"
+          ],
+          "value": 2760
+        }
+      ],
+      "error": null
+    },
+    {
+      "name": "outdoor_recovery_waits_for_lap",
+      "changes": [
+        {
+          "path": [
+            "workout",
+            "steps",
+            "2",
+            "end"
+          ],
+          "value": "time"
+        }
+      ],
+      "error": "wrong end condition"
+    },
+    {
+      "name": "hard_effort_cannot_wait_for_lap",
+      "changes": [
+        {
+          "path": [
+            "workout",
+            "steps",
+            "1",
+            "end"
+          ],
+          "value": "lap"
+        }
+      ],
+      "error": "wrong end condition"
+    },
+    {
+      "name": "warmup_waits_for_lap",
+      "changes": [
+        {
+          "path": [
+            "workout",
+            "steps",
+            "0",
+            "end"
+          ],
+          "value": "time"
+        }
+      ],
+      "error": "wrong end condition"
+    },
+    {
+      "name": "cooldown_waits_for_lap",
+      "changes": [
+        {
+          "path": [
+            "workout",
+            "steps",
+            "6",
+            "end"
+          ],
+          "value": "time"
+        }
+      ],
+      "error": "wrong end condition"
+    },
+    {
+      "name": "wrong_environment_rejected",
+      "changes": [
+        {
+          "path": [
+            "preferences",
+            "allowed_environments"
+          ],
+          "value": [
+            "indoor"
+          ]
+        }
+      ],
+      "error": "environment not permitted"
+    },
+    {
+      "name": "library_only_rejects_custom",
+      "changes": [
+        {
+          "path": [
+            "preferences",
+            "custom_allowed"
+          ],
+          "value": false
+        }
+      ],
+      "error": "custom work not permitted"
+    },
+    {
+      "name": "library_only_accepts_verified_id",
+      "changes": [
+        {
+          "path": [
+            "preferences",
+            "custom_allowed"
+          ],
+          "value": false
+        },
+        {
+          "path": [
+            "workout",
+            "source"
+          ],
+          "value": "saved"
+        },
+        {
+          "path": [
+            "workout",
+            "library_id"
+          ],
+          "value": "synthetic-library-1"
+        }
+      ],
+      "error": null
+    },
+    {
+      "name": "invented_saved_id_rejected",
+      "changes": [
+        {
+          "path": [
+            "workout",
+            "source"
+          ],
+          "value": "saved"
+        },
+        {
+          "path": [
+            "workout",
+            "library_id"
+          ],
+          "value": "ss-3x8"
+        }
+      ],
+      "error": "saved workout ID"
+    },
+    {
+      "name": "unresolved_restrictions_rejected",
+      "changes": [
+        {
+          "path": [
+            "preferences",
+            "restrictions_resolved"
+          ],
+          "value": false
+        }
+      ],
+      "error": "restrictions unresolved"
+    },
+    {
+      "name": "hard_work_not_allowed",
+      "changes": [
+        {
+          "path": [
+            "preferences",
+            "hard_work_allowed"
+          ],
+          "value": false
+        }
+      ],
+      "error": "hard work not permitted"
+    },
+    {
+      "name": "zero_step_rejected",
+      "changes": [
+        {
+          "path": [
+            "workout",
+            "steps",
+            "1",
+            "seconds"
+          ],
+          "value": 0
+        }
+      ],
+      "error": "step duration"
+    },
+    {
+      "name": "negative_step_rejected",
+      "changes": [
+        {
+          "path": [
+            "workout",
+            "steps",
+            "1",
+            "seconds"
+          ],
+          "value": -1
+        }
+      ],
+      "error": "step duration"
+    },
+    {
+      "name": "fractional_step_rejected",
+      "changes": [
+        {
+          "path": [
+            "workout",
+            "steps",
+            "1",
+            "seconds"
+          ],
+          "value": 0.5
+        }
+      ],
+      "error": "step duration"
+    },
+    {
+      "name": "boolean_duration_rejected",
+      "changes": [
+        {
+          "path": [
+            "workout",
+            "steps",
+            "1",
+            "seconds"
+          ],
+          "value": true
+        }
+      ],
+      "error": "step duration"
+    },
+    {
+      "name": "inverted_target_rejected",
+      "changes": [
+        {
+          "path": [
+            "workout",
+            "steps",
+            "1",
+            "power_pct"
+          ],
+          "value": [
+            100,
+            95
+          ]
+        }
+      ],
+      "error": "invalid power target"
+    },
+    {
+      "name": "negative_target_rejected",
+      "changes": [
+        {
+          "path": [
+            "workout",
+            "steps",
+            "1",
+            "power_pct"
+          ],
+          "value": [
+            -1,
+            95
+          ]
+        }
+      ],
+      "error": "invalid power target"
+    },
+    {
+      "name": "string_target_rejected",
+      "changes": [
+        {
+          "path": [
+            "workout",
+            "steps",
+            "1",
+            "power_pct"
+          ],
+          "value": [
+            "95",
+            100
+          ]
+        }
+      ],
+      "error": "invalid power target"
+    },
+    {
+      "name": "unconfirmed_sprint_rejected",
+      "changes": [
+        {
+          "path": [
+            "workout",
+            "category"
+          ],
+          "value": "Sprints"
+        }
+      ],
+      "error": "sprint suitability"
+    },
+    {
+      "name": "microinterval_5_pairs",
+      "changes": [
+        {
+          "path": [
+            "workout",
+            "category"
+          ],
+          "value": "VO2 max"
+        },
+        {
+          "path": [
+            "workout",
+            "steps"
+          ],
+          "value": [
+            {
+              "role": "warmup",
+              "seconds": 900,
+              "end": "lap",
+              "power_pct": [
+                45,
+                75
+              ]
+            },
+            {
+              "role": "work",
+              "seconds": 30,
+              "end": "time",
+              "power_pct": [
+                120,
+                120
+              ]
+            },
+            {
+              "role": "off",
+              "seconds": 30,
+              "end": "time",
+              "power_pct": [
+                50,
+                50
+              ]
+            },
+            {
+              "role": "work",
+              "seconds": 30,
+              "end": "time",
+              "power_pct": [
+                120,
+                120
+              ]
+            },
+            {
+              "role": "off",
+              "seconds": 30,
+              "end": "time",
+              "power_pct": [
+                50,
+                50
+              ]
+            },
+            {
+              "role": "work",
+              "seconds": 30,
+              "end": "time",
+              "power_pct": [
+                120,
+                120
+              ]
+            },
+            {
+              "role": "off",
+              "seconds": 30,
+              "end": "time",
+              "power_pct": [
+                50,
+                50
+              ]
+            },
+            {
+              "role": "work",
+              "seconds": 30,
+              "end": "time",
+              "power_pct": [
+                120,
+                120
+              ]
+            },
+            {
+              "role": "off",
+              "seconds": 30,
+              "end": "time",
+              "power_pct": [
+                50,
+                50
+              ]
+            },
+            {
+              "role": "work",
+              "seconds": 30,
+              "end": "time",
+              "power_pct": [
+                120,
+                120
+              ]
+            },
+            {
+              "role": "off",
+              "seconds": 30,
+              "end": "time",
+              "power_pct": [
+                50,
+                50
+              ]
+            },
+            {
+              "role": "cooldown",
+              "seconds": 300,
+              "end": "lap",
+              "power_pct": [
+                40,
+                55
+              ]
+            }
+          ]
+        },
+        {
+          "path": [
+            "workout",
+            "planned_seconds"
+          ],
+          "value": 1500
+        }
+      ],
+      "error": null
+    },
+    {
+      "name": "microinterval_10_pairs",
+      "changes": [
+        {
+          "path": [
+            "workout",
+            "category"
+          ],
+          "value": "VO2 max"
+        },
+        {
+          "path": [
+            "workout",
+            "steps"
+          ],
+          "value": [
+            {
+              "role": "warmup",
+              "seconds": 900,
+              "end": "lap",
+              "power_pct": [
+                45,
+                75
+              ]
+            },
+            {
+              "role": "work",
+              "seconds": 30,
+              "end": "time",
+              "power_pct": [
+                120,
+                120
+              ]
+            },
+            {
+              "role": "off",
+              "seconds": 30,
+              "end": "time",
+              "power_pct": [
+                50,
+                50
+              ]
+            },
+            {
+              "role": "work",
+              "seconds": 30,
+              "end": "time",
+              "power_pct": [
+                120,
+                120
+              ]
+            },
+            {
+              "role": "off",
+              "seconds": 30,
+              "end": "time",
+              "power_pct": [
+                50,
+                50
+              ]
+            },
+            {
+              "role": "work",
+              "seconds": 30,
+              "end": "time",
+              "power_pct": [
+                120,
+                120
+              ]
+            },
+            {
+              "role": "off",
+              "seconds": 30,
+              "end": "time",
+              "power_pct": [
+                50,
+                50
+              ]
+            },
+            {
+              "role": "work",
+              "seconds": 30,
+              "end": "time",
+              "power_pct": [
+                120,
+                120
+              ]
+            },
+            {
+              "role": "off",
+              "seconds": 30,
+              "end": "time",
+              "power_pct": [
+                50,
+                50
+              ]
+            },
+            {
+              "role": "work",
+              "seconds": 30,
+              "end": "time",
+              "power_pct": [
+                120,
+                120
+              ]
+            },
+            {
+              "role": "off",
+              "seconds": 30,
+              "end": "time",
+              "power_pct": [
+                50,
+                50
+              ]
+            },
+            {
+              "role": "work",
+              "seconds": 30,
+              "end": "time",
+              "power_pct": [
+                120,
+                120
+              ]
+            },
+            {
+              "role": "off",
+              "seconds": 30,
+              "end": "time",
+              "power_pct": [
+                50,
+                50
+              ]
+            },
+            {
+              "role": "work",
+              "seconds": 30,
+              "end": "time",
+              "power_pct": [
+                120,
+                120
+              ]
+            },
+            {
+              "role": "off",
+              "seconds": 30,
+              "end": "time",
+              "power_pct": [
+                50,
+                50
+              ]
+            },
+            {
+              "role": "work",
+              "seconds": 30,
+              "end": "time",
+              "power_pct": [
+                120,
+                120
+              ]
+            },
+            {
+              "role": "off",
+              "seconds": 30,
+              "end": "time",
+              "power_pct": [
+                50,
+                50
+              ]
+            },
+            {
+              "role": "work",
+              "seconds": 30,
+              "end": "time",
+              "power_pct": [
+                120,
+                120
+              ]
+            },
+            {
+              "role": "off",
+              "seconds": 30,
+              "end": "time",
+              "power_pct": [
+                50,
+                50
+              ]
+            },
+            {
+              "role": "work",
+              "seconds": 30,
+              "end": "time",
+              "power_pct": [
+                120,
+                120
+              ]
+            },
+            {
+              "role": "off",
+              "seconds": 30,
+              "end": "time",
+              "power_pct": [
+                50,
+                50
+              ]
+            },
+            {
+              "role": "cooldown",
+              "seconds": 300,
+              "end": "lap",
+              "power_pct": [
+                40,
+                55
+              ]
+            }
+          ]
+        },
+        {
+          "path": [
+            "workout",
+            "planned_seconds"
+          ],
+          "value": 1800
+        }
+      ],
+      "error": "exceeds outdoor stretch"
+    },
+    {
+      "name": "over_under_whole_block_exceeds_stretch",
+      "changes": [
+        {
+          "path": [
+            "workout",
+            "steps"
+          ],
+          "value": [
+            {
+              "role": "warmup",
+              "seconds": 900,
+              "end": "lap",
+              "power_pct": [
+                45,
+                75
+              ]
+            },
+            {
+              "role": "work",
+              "seconds": 120,
+              "end": "time",
+              "power_pct": [
+                95,
+                95
+              ]
+            },
+            {
+              "role": "work",
+              "seconds": 60,
+              "end": "time",
+              "power_pct": [
+                105,
+                105
+              ]
+            },
+            {
+              "role": "work",
+              "seconds": 120,
+              "end": "time",
+              "power_pct": [
+                95,
+                95
+              ]
+            },
+            {
+              "role": "work",
+              "seconds": 60,
+              "end": "time",
+              "power_pct": [
+                105,
+                105
+              ]
+            },
+            {
+              "role": "work",
+              "seconds": 120,
+              "end": "time",
+              "power_pct": [
+                95,
+                95
+              ]
+            },
+            {
+              "role": "work",
+              "seconds": 60,
+              "end": "time",
+              "power_pct": [
+                105,
+                105
+              ]
+            },
+            {
+              "role": "cooldown",
+              "seconds": 300,
+              "end": "lap",
+              "power_pct": [
+                40,
+                55
+              ]
+            }
+          ]
+        },
+        {
+          "path": [
+            "workout",
+            "planned_seconds"
+          ],
+          "value": 1740
+        }
+      ],
+      "error": "exceeds outdoor stretch"
+    },
+    {
+      "name": "lap_cannot_split_over_under",
+      "changes": [
+        {
+          "path": [
+            "workout",
+            "steps"
+          ],
+          "value": [
+            {
+              "role": "warmup",
+              "seconds": 900,
+              "end": "lap",
+              "power_pct": [
+                45,
+                75
+              ]
+            },
+            {
+              "role": "work",
+              "seconds": 120,
+              "end": "time",
+              "power_pct": [
+                95,
+                95
+              ]
+            },
+            {
+              "role": "work",
+              "seconds": 60,
+              "end": "time",
+              "power_pct": [
+                105,
+                105
+              ]
+            },
+            {
+              "role": "work",
+              "seconds": 120,
+              "end": "time",
+              "power_pct": [
+                95,
+                95
+              ]
+            },
+            {
+              "role": "work",
+              "seconds": 60,
+              "end": "time",
+              "power_pct": [
+                105,
+                105
+              ]
+            },
+            {
+              "role": "work",
+              "seconds": 120,
+              "end": "time",
+              "power_pct": [
+                95,
+                95
+              ]
+            },
+            {
+              "role": "work",
+              "seconds": 60,
+              "end": "time",
+              "power_pct": [
+                105,
+                105
+              ]
+            },
+            {
+              "role": "cooldown",
+              "seconds": 300,
+              "end": "lap",
+              "power_pct": [
+                40,
+                55
+              ]
+            }
+          ]
+        },
+        {
+          "path": [
+            "workout",
+            "steps",
+            "2",
+            "end"
+          ],
+          "value": "lap"
+        },
+        {
+          "path": [
+            "workout",
+            "planned_seconds"
+          ],
+          "value": 1740
+        }
+      ],
+      "error": "wrong end condition"
+    },
+    {
+      "name": "indoor_ignores_outdoor_stretch",
+      "changes": [
+        {
+          "path": [
+            "workout",
+            "environment"
+          ],
+          "value": "indoor"
+        },
+        {
+          "path": [
+            "workout",
+            "steps"
+          ],
+          "value": [
+            {
+              "role": "warmup",
+              "seconds": 900,
+              "end": "time",
+              "power_pct": [
+                45,
+                75
+              ]
+            },
+            {
+              "role": "work",
+              "seconds": 300,
+              "end": "time",
+              "power_pct": [
+                95,
+                100
+              ]
+            },
+            {
+              "role": "recovery",
+              "seconds": 180,
+              "end": "time",
+              "power_pct": [
+                50,
+                50
+              ]
+            },
+            {
+              "role": "work",
+              "seconds": 300,
+              "end": "time",
+              "power_pct": [
+                95,
+                100
+              ]
+            },
+            {
+              "role": "recovery",
+              "seconds": 180,
+              "end": "time",
+              "power_pct": [
+                50,
+                50
+              ]
+            },
+            {
+              "role": "work",
+              "seconds": 300,
+              "end": "time",
+              "power_pct": [
+                95,
+                100
+              ]
+            },
+            {
+              "role": "cooldown",
+              "seconds": 300,
+              "end": "time",
+              "power_pct": [
+                40,
+                55
+              ]
+            }
+          ]
+        },
+        {
+          "path": [
+            "preferences",
+            "max_effort_seconds"
+          ],
+          "value": 10
+        }
+      ],
+      "error": null
+    },
+    {
+      "name": "indoor_rejects_lap_controls",
+      "changes": [
+        {
+          "path": [
+            "workout",
+            "environment"
+          ],
+          "value": "indoor"
+        }
+      ],
+      "error": "wrong end condition"
+    },
+    {
+      "name": "easy_30_minutes",
+      "changes": [
+        {
+          "path": [
+            "workout",
+            "category"
+          ],
+          "value": "Endurance"
+        },
+        {
+          "path": [
+            "workout",
+            "environment"
+          ],
+          "value": "indoor"
+        },
+        {
+          "path": [
+            "workout",
+            "steps"
+          ],
+          "value": [
+            {
+              "role": "warmup",
+              "seconds": 600,
+              "end": "time",
+              "power_pct": [
+                45,
+                65
+              ]
+            },
+            {
+              "role": "work",
+              "seconds": 900,
+              "end": "time",
+              "power_pct": [
+                65,
+                70
+              ]
+            },
+            {
+              "role": "cooldown",
+              "seconds": 300,
+              "end": "time",
+              "power_pct": [
+                40,
+                55
+              ]
+            }
+          ]
+        },
+        {
+          "path": [
+            "workout",
+            "planned_seconds"
+          ],
+          "value": 1800
+        },
+        {
+          "path": [
+            "workout",
+            "open_step_reserve_seconds"
+          ],
+          "value": 0
+        },
+        {
+          "path": [
+            "preferences",
+            "hard_work_allowed"
+          ],
+          "value": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "name": "easy_label_cannot_hide_hard_work",
+      "changes": [
+        {
+          "path": [
+            "workout",
+            "category"
+          ],
+          "value": "Endurance"
+        }
+      ],
+      "error": "easy category contains hard power"
+    },
+    {
+      "name": "easy_requires_ten_minute_warmup",
+      "changes": [
+        {
+          "path": [
+            "workout",
+            "category"
+          ],
+          "value": "Endurance"
+        },
+        {
+          "path": [
+            "workout",
+            "steps"
+          ],
+          "value": [
+            {
+              "role": "warmup",
+              "seconds": 600,
+              "end": "time",
+              "power_pct": [
+                45,
+                65
+              ]
+            },
+            {
+              "role": "work",
+              "seconds": 900,
+              "end": "time",
+              "power_pct": [
+                65,
+                70
+              ]
+            },
+            {
+              "role": "cooldown",
+              "seconds": 300,
+              "end": "time",
+              "power_pct": [
+                40,
+                55
+              ]
+            }
+          ]
+        },
+        {
+          "path": [
+            "workout",
+            "steps",
+            "0",
+            "seconds"
+          ],
+          "value": 900
+        }
+      ],
+      "error": "warmup must"
+    },
+    {
+      "name": "recovery_after_final_effort_rejected",
+      "changes": [
+        {
+          "path": [
+            "workout",
+            "steps",
+            "5",
+            "role"
+          ],
+          "value": "recovery"
+        }
+      ],
+      "error": "recovery must separate"
+    },
+    {
+      "name": "unknown_end_condition_rejected",
+      "changes": [
+        {
+          "path": [
+            "workout",
+            "steps",
+            "1",
+            "end"
+          ],
+          "value": "button"
+        }
+      ],
+      "error": "invalid end condition"
+    },
+    {
+      "name": "unknown_category_rejected",
+      "changes": [
+        {
+          "path": [
+            "workout",
+            "category"
+          ],
+          "value": "Unclassified"
+        }
+      ],
+      "error": "unknown category"
+    }
+  ]
+}

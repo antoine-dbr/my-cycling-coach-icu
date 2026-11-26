@@ -24,4 +24,8 @@ Lead with judgment, supporting evidence and next action. Use prescribed intent a
 
 Compare matched workouts or similar rides considering device, conditions, fatigue and changed FTP settings. Best-effort power is observed performance; eFTP is an estimate; neither proves a VO₂max increase. Explain inconclusive comparisons and the repeat that would help. No invented percentage gains, readiness, or aggregate values.
 
+For custom structured workouts, read the [selection guide](workout-selection.md) and [bundled catalog](../assets/workout-library.md). Check the real athlete library first; bundled templates do not satisfy a library-only preference. Recalculate complete duration after any adaptation.
+
+Every generated or adapted session uses 10 minutes of warmup for easy recovery/endurance or 15 minutes for tempo-or-harder work, and 5 minutes of planned cooldown. Verify this and the complete duration before proposing/exporting. For outdoor intervals follow the [Garmin execution rules](outdoor-workouts.md): open warmup/recoveries/cooldown ended by Lap; timed efforts and timed inner portions within continuous sets. Planned open-step durations are targets, not enforced limits.
+
 For a weekend or other subset of completed training, quote a connector total for that exact period and sport, or cite the individual rides. Reserve duration arithmetic for budgeting proposed workouts.
