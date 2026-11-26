@@ -12,7 +12,7 @@ Tool namespace prefixes are discovered, never hardcoded into coaching logic. The
 
 ## Weekly setup
 
-Only set up a schedule when the rider requests it. Reuse an existing coach automation when present rather than creating duplicates. Confirm the rider's IANA timezone from their settings/current statement; never use the execution machine timezone. Delivery: Sunday 18:00, exact schedule, DST-aware. An illustrative recurrence is:
+During onboarding, proactively invite the rider to enable the combined weekly review/week-ahead task, explain its regular coaching value, and offer a clear skip option. Accepting that offer is a scheduling request. Only set up a schedule after the rider accepts or independently requests it; skipping must not create a task or reminder or prevent completed profile onboarding. Reuse an existing coach automation when present rather than creating duplicates. Confirm the rider's IANA timezone from their settings/current statement; never use the execution machine timezone. Default delivery: Sunday 18:00, exact schedule, DST-aware; honor a different rider-selected cadence/time. An illustrative default recurrence is:
 
 ```text
 BEGIN:VEVENT
@@ -27,4 +27,4 @@ Before claiming weekly coaching works, demonstrate a real scheduled read can loa
 
 Use the bundled weekly prompt as the automation instruction; scheduling details go in the schedule, not stale dates in the prompt. Make it explicit that the run must load the installed skill and its references. Project uploads and chat history are not guaranteed available to scheduled runs. If skill resources cannot load, stop and report setup failure. Do not embed a stale athlete profile as a substitute.
 
-Task creation is separate from saving the profile's preferred delivery time. Verify created/updated schedule, timezone and task ID, then report them. Stop/pause via real host tools on rider request. No task is created just by installing the plugin or saving a preference.
+Task creation is separate from saving the profile's preferred delivery time or accepted/skipped choice. Verify created/updated schedule, timezone and task ID, then report them; distinguish a created task from verified scheduled execution. If tools or scheduled-read validation are unavailable/pending, explain the concrete next step and actual state without blocking profile completion. Stop/pause via real host tools on rider request. No task is created just by installing the plugin or saving a preference. Do not keep re-offering after a saved skip, or create a second task for an existing verified setup.

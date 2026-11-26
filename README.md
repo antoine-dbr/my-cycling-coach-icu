@@ -4,7 +4,7 @@ My Cycling Coach ICU is an independent cycling coach built around Intervals.icu.
 
 ## Development status
 
-The ChatGPT-first skill supports conversational onboarding, coaching style, ad-hoc ride feedback and workout changes, illness/injury recovery, bounded coaching memory, and one combined weekly review/week-ahead automation template. There is no custom backend or fixed plan end date.
+The ChatGPT-first skill supports conversational onboarding, coaching style, ad-hoc ride feedback and workout changes, illness/injury recovery, bounded coaching memory, and one combined weekly review/week-ahead automation template. Onboarding explicitly invites the rider to enable the weekly check-in, choose another delivery time, or skip and use coaching on demand. There is no custom backend or fixed plan end date.
 
 Focused sessions and group rides are separate commitments. Two focused sessions plus a hard Saturday group ride can mean three hard days; the coach can lighten or drop focused work based on recovery. Intervals.icu activities, wellness, and the calendar hold training facts. The Coaching file holds preferences, current decisions/restrictions, and a rolling six-week history. Its updates require preview and approval; scheduled runs only propose changes.
 
@@ -20,7 +20,7 @@ python3 scripts/evals.py list
 python3 scripts/evals.py prepare --case partial-onboarding --output /tmp/coach-eval
 ```
 
-The build writes `dist/my-cycling-coach-icu-0.1.0.zip` plus a SHA-256 checksum. Only the plugin manifest and skill resources ship. Evals, development tools, athlete data, and credentials are excluded.
+The build writes `dist/my-cycling-coach-icu-0.1.1.zip` plus a SHA-256 checksum. Only the plugin manifest and skill resources ship. Evals, development tools, athlete data, and credentials are excluded.
 
 See [ChatGPT setup](docs/chatgpt-setup.md), [testing](docs/testing.md), and [architecture](docs/architecture.md). A repository marketplace supports desktop development clients. Building a ZIP does not publish a directory listing or establish cloud/mobile/scheduled support.
 

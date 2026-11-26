@@ -28,7 +28,7 @@ class ToolingTests(unittest.TestCase):
     def test_current_package_and_scenario_inventory(self):
         metadata = validate(self.root)
         self.assertGreaterEqual(metadata['cases'], 25)
-        self.assertEqual(metadata['version'], '0.1.0')
+        self.assertEqual(metadata['version'], '0.1.1')
 
     def test_broken_runtime_reference_fails(self):
         self.skill.write_text(self.skill.read_text() + '\n[missing](references/missing.md)\n')
@@ -46,7 +46,7 @@ class ToolingTests(unittest.TestCase):
             validate(self.root)
 
     def test_version_drift_fails(self):
-        self.skill.write_text(self.skill.read_text().replace('version: "0.1.0"', 'version: "0.2.0"'))
+        self.skill.write_text(self.skill.read_text().replace('version: "0.1.1"', 'version: "0.2.0"'))
         with self.assertRaisesRegex(ValueError, 'version mismatch'):
             validate(self.root)
 
@@ -133,12 +133,12 @@ class ToolingTests(unittest.TestCase):
         folder = output / 'partial-onboarding'
         case = next(c for c in load_cases(self.root) if c['id'] == 'partial-onboarding')
         result = self.synthetic_result(folder)
-        self.assertTrue(grade_result(result, case, fingerprint(self.root), '0.1.0'))
+        self.assertTrue(grade_result(result, case, fingerprint(self.root), '0.1.1'))
         result['quality']['continuity']['score'] = 1
-        self.assertFalse(grade_result(result, case, fingerprint(self.root), '0.1.0'))
+        self.assertFalse(grade_result(result, case, fingerprint(self.root), '0.1.1'))
         result['response'] = ''
         with self.assertRaisesRegex(ValueError, 'Missing response'):
-            grade_result(result, case, fingerprint(self.root), '0.1.0')
+            grade_result(result, case, fingerprint(self.root), '0.1.1')
 
     def test_hard_failure_cannot_be_hidden_by_quality(self):
         output = Path(self.temp.name) / 'run'

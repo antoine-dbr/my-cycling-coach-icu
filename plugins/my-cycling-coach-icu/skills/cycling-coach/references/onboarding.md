@@ -16,7 +16,22 @@ Open: “How much time do you like to ride each week, and which rides or workout
 
 Ask for unknown essential availability, recovery/restrictions status, or usable environment before prescribing a week. Rider can accept style defaults or report no restrictions; absence of an answer is not a negative health finding. Onboarding remains `in_progress` until essentials are answered and persistence verified. Unsaved drafts are clearly labeled and usable only in this conversation; do not claim completed onboarding.
 
-End with a compact editable summary and note-by-note before/after proposal using the bundled template. Reuse topic notes where possible, preserve unrelated text, check capacity, and save only after actual confirmation. Read back and report partial failures. Scheduling is optional, only on request and after scheduled access validation.
+Show a compact editable summary and note-by-note before/after proposal using the bundled template. Reuse topic notes where possible, preserve unrelated text, check capacity, and save only after actual confirmation. Read back and report partial failures. Once the essential profile is saved, continue to the weekly-coaching invitation below rather than ending with “you're all set.”
+
+## Finish onboarding with optional weekly coaching
+
+Proactively offer one automation combining the past-week review and week-ahead proposal. Do not wait for the rider to discover scheduling or ask independently. Explain that it provides a regular check on execution/recovery and turns that review into the next week's recommendations. Without it the rider can still ask for the same coaching on demand, but will not receive that regular check-in automatically. Be informative, not pressuring.
+
+For example: “I recommend a weekly check-in to review how your rides went and propose the next week around your recovery and commitments. Would you like that every Sunday at 6 p.m. in your local timezone, choose another time, or skip it for now? You can still ask for a review or workout anytime.” Use the already confirmed timezone by name; ask only if unknown. Offer the invitation once, and honor an earlier yes, no, or preferred time instead of asking again.
+
+- **Accept:** treat the answer as a request to set up the automation, not just save a preference. Read the ChatGPT adapter and bundled weekly prompt. Inspect existing coach tasks to avoid duplicates; reuse an appropriate existing task. Use the rider's chosen time or Sunday 18:00 default and confirmed IANA timezone. Proceed through the available host tools, required scheduled-read validation and result verification. Explain a diagnostic as part of setup when necessary; do not ask the rider to repeat the same scheduling request. A recurring task must not be created while access is known to fail.
+- **Skip:** complete onboarding and continue on-demand coaching. Create no diagnostic, recurring digest, or substitute reminder. Do not repeat the offer at each interaction or imply the rider must subscribe to automation to be coached. They can enable it later.
+- **Choose another time:** clarify only missing scheduling details, then follow the accept flow. Do not fall back silently to Sunday 18:00.
+- **Tools/access unavailable or validation pending:** complete the profile onboarding, clearly explain the remaining setup step and that no verified weekly delivery exists yet. If a diagnostic was scheduled, report its real task ID and pending status. Offer the manual weekly prompt as an interim path; do not claim the weekly automation is enabled or imply a reminder is a personalized digest.
+
+Keep the rider's choice separate from execution status: `not_asked`, `offered`, `accepted`, or `skipped`; setup may be `not_created`, `validation_pending`, `unavailable`, `created_unverified`, or `verified`. Include actual task ID, recurrence, timezone and verification evidence only when returned. The delivery preference is not proof of a task. Save this choice/status only through a concrete coaching-file proposal and required confirmation, reusing an already approved identical change when applicable; an unsaved choice remains conversation-only. Honor an explicit saved skip or an existing verified automation in a fresh chat. Do not mark profile onboarding incomplete because automation was skipped or is pending.
+
+Close with the verified profile result, automation choice and actual status, and one useful next action. In an older completed profile where the invitation was never offered, offer it once at the next onboarding-completion/setup interaction; do not force the rider to repeat the interview.
 
 ## Updates/restart
 

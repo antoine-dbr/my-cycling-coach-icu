@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "my-cycling-coach-icu",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "An ongoing cycling coach using Intervals.icu preferences, recent training, and recovery.",
   "author": {"name": "antoine-dbr"},
   "repository": "https://github.com/antoine-dbr/my-cycling-coach-icu",

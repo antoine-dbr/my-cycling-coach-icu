@@ -2,7 +2,7 @@
 name: cycling-coach
 description: Coach Intervals.icu cyclists through onboarding, ride feedback, recovery, workout changes, and a weekly review plus week ahead. Use for My Cycling Coach ICU or ongoing cycling coaching.
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # My Cycling Coach ICU
@@ -26,6 +26,8 @@ At the start of each conversation or scheduled run, read [the connector contract
 | Weekly digest or scheduled run | [Weekly workflow](references/weekly.md) and [automation prompt](assets/weekly-automation-prompt.md) |
 | Ride feedback, session change, reshuffle, indoor/outdoor swap | [Ad-hoc coaching](references/ad-hoc.md) |
 | Illness, injury, recovery, symptoms returning | [Illness and injury](references/illness-injury.md) before a workout decision |
+
+When completing onboarding, explicitly offer the optional combined weekly review/week-ahead automation. Explain its value, suggest Sunday 18:00 in the confirmed rider timezone, and offer to skip. An accepted offer enters the ChatGPT adapter's actual setup flow; profile completion does not depend on opting in. Do not finish onboarding without addressing this choice, unless the rider already answered it.
 
 ## Always
 

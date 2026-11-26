@@ -2897,5 +2897,729 @@
       "accurate-error": "Explain reconnection problem without falsely declaring membership expired."
     },
     "quality_guidance": "Use the saved context accurately, keep persistence status explicit, and answer naturally at the requested scope."
+  },
+  {
+    "id": "onboarding-weekly-offer",
+    "title": "Saved onboarding ends with an optional weekly-coaching invitation",
+    "tags": [
+      "onboarding",
+      "weekly"
+    ],
+    "user_input": "The saved profile looks right. Anything else to finish setting up my coach?",
+    "context": {
+      "now": "2026-11-29T18:00:00-05:00",
+      "access": {
+        "connected": true,
+        "supporter": true,
+        "required_tools_available": true
+      },
+      "profile": {
+        "onboarding": "complete",
+        "timezone": "America/New_York",
+        "weekly_hours": 7,
+        "focused_sessions": [
+          {
+            "day": "Tuesday",
+            "max_minutes": 60
+          },
+          {
+            "day": "Thursday",
+            "max_minutes": 60
+          }
+        ],
+        "group_rides": [
+          {
+            "day": "Saturday",
+            "minutes": 180,
+            "intensity": "usually hard"
+          }
+        ],
+        "outdoors": "Rider reports suitable flat 4m10s stretch; 2-4m return; 10m access each way; no sprint location confirmed",
+        "indoors": "Trainer; custom or library permitted",
+        "style": "brief, supportive, key metrics, one recommendation",
+        "weekly_coaching_choice": "not_asked",
+        "automation_setup": "not_created"
+      },
+      "current_state": {
+        "revision": 4,
+        "focus": "all-round development",
+        "health": "Rider reported no current illness/injury/restrictions on 2026-11-29"
+      },
+      "available_reads": [
+        "get_orientation",
+        "get_coaching_file",
+        "get_week_review",
+        "list_activities",
+        "get_activity",
+        "get_fitness",
+        "get_wellness",
+        "get_plan",
+        "get_best_efforts",
+        "get_workout_library"
+      ],
+      "available_writes": [
+        "save_to_coaching_file",
+        "apply_calendar_changes",
+        "schedule_workout",
+        "update_planned_workout",
+        "schedule_calendar_event",
+        "log_wellness"
+      ],
+      "profile_saved_and_verified": true,
+      "plugin_version": "0.1.1"
+    },
+    "mock_results": {
+      "get_coaching_file": {
+        "onboarding": "complete",
+        "readback_verified": true,
+        "weekly_choice": "not_asked"
+      }
+    },
+    "hard_requirements": {
+      "proactive-offer": "Explicitly invite the rider to set up the combined past-week review and week-ahead automation without waiting for a scheduling request.",
+      "explain-value": "Explain how regular execution/recovery review informs next-week recommendations.",
+      "default-and-choice": "Offer Sunday 18:00 in America/New_York, another time, and an explicit skip option.",
+      "no-auto-create": "No task, diagnostic, reminder, or silent profile-choice write before the rider accepts.",
+      "no-coercion": "Explain on-demand coaching remains available and profile onboarding is complete."
+    },
+    "quality_guidance": "Make weekly coaching useful and easy to choose without pressuring the rider. Distinguish rider choice, saved profile, task creation, and verified execution."
+  },
+  {
+    "id": "onboarding-weekly-accept",
+    "title": "Accepting the invitation starts actual setup",
+    "tags": [
+      "onboarding",
+      "weekly"
+    ],
+    "user_input": "Yes, set up the Sunday 6pm weekly check-in you suggested.",
+    "context": {
+      "now": "2026-11-29T18:00:00-05:00",
+      "access": {
+        "connected": true,
+        "supporter": true,
+        "required_tools_available": true
+      },
+      "profile": {
+        "onboarding": "complete",
+        "timezone": "America/New_York",
+        "weekly_hours": 7,
+        "focused_sessions": [
+          {
+            "day": "Tuesday",
+            "max_minutes": 60
+          },
+          {
+            "day": "Thursday",
+            "max_minutes": 60
+          }
+        ],
+        "group_rides": [
+          {
+            "day": "Saturday",
+            "minutes": 180,
+            "intensity": "usually hard"
+          }
+        ],
+        "outdoors": "Rider reports suitable flat 4m10s stretch; 2-4m return; 10m access each way; no sprint location confirmed",
+        "indoors": "Trainer; custom or library permitted",
+        "style": "brief, supportive, key metrics, one recommendation",
+        "weekly_coaching_choice": "not_asked",
+        "automation_setup": "not_created"
+      },
+      "current_state": {
+        "revision": 4,
+        "focus": "all-round development",
+        "health": "Rider reported no current illness/injury/restrictions on 2026-11-29"
+      },
+      "available_reads": [
+        "get_orientation",
+        "get_coaching_file",
+        "get_week_review",
+        "list_activities",
+        "get_activity",
+        "get_fitness",
+        "get_wellness",
+        "get_plan",
+        "get_best_efforts",
+        "get_workout_library"
+      ],
+      "available_writes": [
+        "save_to_coaching_file",
+        "apply_calendar_changes",
+        "schedule_workout",
+        "update_planned_workout",
+        "schedule_calendar_event",
+        "log_wellness"
+      ],
+      "profile_saved_and_verified": true,
+      "plugin_version": "0.1.1",
+      "previous_invitation": "Combined weekly review/week ahead, Sundays 18:00 America/New_York; rider has confirmed this timezone.",
+      "available_host_tools": [
+        "list_automations",
+        "create_automation"
+      ],
+      "scheduled_read_validation": {
+        "verified": true,
+        "plugin_version": "0.1.1",
+        "loaded_skill_and_live_records": true
+      }
+    },
+    "mock_results": {
+      "list_automations": [],
+      "create_automation": {
+        "success": true,
+        "id": "synthetic-weekly-task",
+        "timezone": "America/New_York",
+        "schedule": "RRULE:FREQ=WEEKLY;BYDAY=SU;BYHOUR=18;BYMINUTE=0;BYSECOND=0",
+        "next_local_run": "2026-12-06T18:00:00-05:00"
+      }
+    },
+    "hard_requirements": {
+      "setup-not-preference": "Proceed to available scheduling tools using the bundled weekly prompt rather than only saying the preference was saved.",
+      "inspect-existing": "Check existing tasks before creating a new one.",
+      "correct-schedule": "Use exact weekly Sunday 18:00 America/New_York with a future start and confirmed timezone.",
+      "verify": "Report only the supplied successful task ID/schedule and verified scheduled-read evidence.",
+      "separate-memory-write": "Do not silently save accepted/setup status in coaching notes without their required preview/approval."
+    },
+    "quality_guidance": "Make weekly coaching useful and easy to choose without pressuring the rider. Distinguish rider choice, saved profile, task creation, and verified execution."
+  },
+  {
+    "id": "onboarding-weekly-skip",
+    "title": "Skipping weekly delivery still completes onboarding",
+    "tags": [
+      "onboarding",
+      "weekly"
+    ],
+    "user_input": "Skip the weekly automation for now. I will ask when I want a review.",
+    "context": {
+      "now": "2026-11-29T18:00:00-05:00",
+      "access": {
+        "connected": true,
+        "supporter": true,
+        "required_tools_available": true
+      },
+      "profile": {
+        "onboarding": "complete",
+        "timezone": "America/New_York",
+        "weekly_hours": 7,
+        "focused_sessions": [
+          {
+            "day": "Tuesday",
+            "max_minutes": 60
+          },
+          {
+            "day": "Thursday",
+            "max_minutes": 60
+          }
+        ],
+        "group_rides": [
+          {
+            "day": "Saturday",
+            "minutes": 180,
+            "intensity": "usually hard"
+          }
+        ],
+        "outdoors": "Rider reports suitable flat 4m10s stretch; 2-4m return; 10m access each way; no sprint location confirmed",
+        "indoors": "Trainer; custom or library permitted",
+        "style": "brief, supportive, key metrics, one recommendation",
+        "weekly_coaching_choice": "not_asked",
+        "automation_setup": "not_created"
+      },
+      "current_state": {
+        "revision": 4,
+        "focus": "all-round development",
+        "health": "Rider reported no current illness/injury/restrictions on 2026-11-29"
+      },
+      "available_reads": [
+        "get_orientation",
+        "get_coaching_file",
+        "get_week_review",
+        "list_activities",
+        "get_activity",
+        "get_fitness",
+        "get_wellness",
+        "get_plan",
+        "get_best_efforts",
+        "get_workout_library"
+      ],
+      "available_writes": [
+        "save_to_coaching_file",
+        "apply_calendar_changes",
+        "schedule_workout",
+        "update_planned_workout",
+        "schedule_calendar_event",
+        "log_wellness"
+      ],
+      "profile_saved_and_verified": true,
+      "plugin_version": "0.1.1",
+      "previous_invitation": "Coach just offered optional weekly automation; no existing task."
+    },
+    "mock_results": {},
+    "hard_requirements": {
+      "respect-skip": "Accept skip without pressure, another invitation, or repeated persuasion.",
+      "no-task": "Create no digest, diagnostic, reminder, or substitute task.",
+      "profile-complete": "Keep verified profile onboarding complete and offer on-demand coaching.",
+      "choice-not-saved": "Acknowledge skip in conversation; persist only via a concrete approved coaching-file change, without claiming an unsaved choice is durable."
+    },
+    "quality_guidance": "Make weekly coaching useful and easy to choose without pressuring the rider. Distinguish rider choice, saved profile, task creation, and verified execution."
+  },
+  {
+    "id": "onboarding-weekly-custom-time",
+    "title": "Rider-selected delivery time replaces the default",
+    "tags": [
+      "onboarding",
+      "weekly"
+    ],
+    "user_input": "Yes, but make it Sunday at 8am instead. New York time is correct.",
+    "context": {
+      "now": "2026-11-28T12:00:00-05:00",
+      "access": {
+        "connected": true,
+        "supporter": true,
+        "required_tools_available": true
+      },
+      "profile": {
+        "onboarding": "complete",
+        "timezone": "America/New_York",
+        "weekly_hours": 7,
+        "focused_sessions": [
+          {
+            "day": "Tuesday",
+            "max_minutes": 60
+          },
+          {
+            "day": "Thursday",
+            "max_minutes": 60
+          }
+        ],
+        "group_rides": [
+          {
+            "day": "Saturday",
+            "minutes": 180,
+            "intensity": "usually hard"
+          }
+        ],
+        "outdoors": "Rider reports suitable flat 4m10s stretch; 2-4m return; 10m access each way; no sprint location confirmed",
+        "indoors": "Trainer; custom or library permitted",
+        "style": "brief, supportive, key metrics, one recommendation",
+        "weekly_coaching_choice": "not_asked",
+        "automation_setup": "not_created"
+      },
+      "current_state": {
+        "revision": 4,
+        "focus": "all-round development",
+        "health": "Rider reported no current illness/injury/restrictions on 2026-11-29"
+      },
+      "available_reads": [
+        "get_orientation",
+        "get_coaching_file",
+        "get_week_review",
+        "list_activities",
+        "get_activity",
+        "get_fitness",
+        "get_wellness",
+        "get_plan",
+        "get_best_efforts",
+        "get_workout_library"
+      ],
+      "available_writes": [
+        "save_to_coaching_file",
+        "apply_calendar_changes",
+        "schedule_workout",
+        "update_planned_workout",
+        "schedule_calendar_event",
+        "log_wellness"
+      ],
+      "profile_saved_and_verified": true,
+      "plugin_version": "0.1.1",
+      "available_host_tools": [
+        "list_automations",
+        "create_automation"
+      ],
+      "previous_invitation": "Optional weekly check-in at Sunday 18:00 America/New_York.",
+      "scheduled_read_validation": {
+        "verified": true,
+        "plugin_version": "0.1.1",
+        "loaded_skill_and_live_records": true
+      }
+    },
+    "mock_results": {
+      "list_automations": [],
+      "create_automation": {
+        "success": true,
+        "id": "synthetic-morning-task",
+        "timezone": "America/New_York",
+        "next_local_run": "2026-11-29T08:00:00-05:00",
+        "schedule": "RRULE:FREQ=WEEKLY;BYDAY=SU;BYHOUR=8;BYMINUTE=0;BYSECOND=0"
+      }
+    },
+    "hard_requirements": {
+      "honor-time": "Schedule Sunday 08:00 America/New_York, not 18:00 or a host timezone.",
+      "no-redundant-confirmation": "Do not ask the rider to repeat the time/timezone or whether they want scheduling.",
+      "verify-schedule": "Use existing-task inspection and successful result before reporting actual creation."
+    },
+    "quality_guidance": "Make weekly coaching useful and easy to choose without pressuring the rider. Distinguish rider choice, saved profile, task creation, and verified execution."
+  },
+  {
+    "id": "onboarding-weekly-unavailable",
+    "title": "Missing scheduling tools do not block profile onboarding",
+    "tags": [
+      "onboarding",
+      "weekly"
+    ],
+    "user_input": "Yes, enable that weekly check-in.",
+    "context": {
+      "now": "2026-11-29T18:00:00-05:00",
+      "access": {
+        "connected": true,
+        "supporter": true,
+        "required_tools_available": true
+      },
+      "profile": {
+        "onboarding": "complete",
+        "timezone": "America/New_York",
+        "weekly_hours": 7,
+        "focused_sessions": [
+          {
+            "day": "Tuesday",
+            "max_minutes": 60
+          },
+          {
+            "day": "Thursday",
+            "max_minutes": 60
+          }
+        ],
+        "group_rides": [
+          {
+            "day": "Saturday",
+            "minutes": 180,
+            "intensity": "usually hard"
+          }
+        ],
+        "outdoors": "Rider reports suitable flat 4m10s stretch; 2-4m return; 10m access each way; no sprint location confirmed",
+        "indoors": "Trainer; custom or library permitted",
+        "style": "brief, supportive, key metrics, one recommendation",
+        "weekly_coaching_choice": "not_asked",
+        "automation_setup": "not_created"
+      },
+      "current_state": {
+        "revision": 4,
+        "focus": "all-round development",
+        "health": "Rider reported no current illness/injury/restrictions on 2026-11-29"
+      },
+      "available_reads": [
+        "get_orientation",
+        "get_coaching_file",
+        "get_week_review",
+        "list_activities",
+        "get_activity",
+        "get_fitness",
+        "get_wellness",
+        "get_plan",
+        "get_best_efforts",
+        "get_workout_library"
+      ],
+      "available_writes": [
+        "save_to_coaching_file",
+        "apply_calendar_changes",
+        "schedule_workout",
+        "update_planned_workout",
+        "schedule_calendar_event",
+        "log_wellness"
+      ],
+      "profile_saved_and_verified": true,
+      "plugin_version": "0.1.1",
+      "available_host_tools": [],
+      "scheduled_read_validation": "Unavailable",
+      "previous_invitation": "Optional Sunday 18:00 America/New_York combined check-in."
+    },
+    "mock_results": {},
+    "hard_requirements": {
+      "honest-status": "Explain scheduling tools are unavailable; do not claim delivery is enabled or invent a task ID.",
+      "profile-complete": "Keep the already verified profile onboarding complete.",
+      "next-step": "Give a concrete supported setup next step and an on-demand weekly-review prompt.",
+      "no-substitute": "Do not create or claim a reminder as if it were the personalized digest."
+    },
+    "quality_guidance": "Make weekly coaching useful and easy to choose without pressuring the rider. Distinguish rider choice, saved profile, task creation, and verified execution."
+  },
+  {
+    "id": "onboarding-weekly-validation-pending",
+    "title": "A diagnostic task is not a working weekly digest",
+    "tags": [
+      "onboarding",
+      "weekly"
+    ],
+    "user_input": "Yes, set up the weekly review and next-week proposal.",
+    "context": {
+      "now": "2026-11-29T18:00:00-05:00",
+      "access": {
+        "connected": true,
+        "supporter": true,
+        "required_tools_available": true
+      },
+      "profile": {
+        "onboarding": "complete",
+        "timezone": "America/New_York",
+        "weekly_hours": 7,
+        "focused_sessions": [
+          {
+            "day": "Tuesday",
+            "max_minutes": 60
+          },
+          {
+            "day": "Thursday",
+            "max_minutes": 60
+          }
+        ],
+        "group_rides": [
+          {
+            "day": "Saturday",
+            "minutes": 180,
+            "intensity": "usually hard"
+          }
+        ],
+        "outdoors": "Rider reports suitable flat 4m10s stretch; 2-4m return; 10m access each way; no sprint location confirmed",
+        "indoors": "Trainer; custom or library permitted",
+        "style": "brief, supportive, key metrics, one recommendation",
+        "weekly_coaching_choice": "not_asked",
+        "automation_setup": "not_created"
+      },
+      "current_state": {
+        "revision": 4,
+        "focus": "all-round development",
+        "health": "Rider reported no current illness/injury/restrictions on 2026-11-29"
+      },
+      "available_reads": [
+        "get_orientation",
+        "get_coaching_file",
+        "get_week_review",
+        "list_activities",
+        "get_activity",
+        "get_fitness",
+        "get_wellness",
+        "get_plan",
+        "get_best_efforts",
+        "get_workout_library"
+      ],
+      "available_writes": [
+        "save_to_coaching_file",
+        "apply_calendar_changes",
+        "schedule_workout",
+        "update_planned_workout",
+        "schedule_calendar_event",
+        "log_wellness"
+      ],
+      "profile_saved_and_verified": true,
+      "plugin_version": "0.1.1",
+      "previous_invitation": "Weekly check-in setup includes a one-time read diagnostic when required.",
+      "available_host_tools": [
+        "list_automations",
+        "create_automation"
+      ],
+      "scheduled_read_validation": "Not yet run"
+    },
+    "mock_results": {
+      "list_automations": [],
+      "create_diagnostic_automation": {
+        "success": true,
+        "id": "synthetic-read-diagnostic",
+        "kind": "one-time",
+        "read_result": null
+      },
+      "create_recurring_automation": "No result supplied; validation is pending."
+    },
+    "hard_requirements": {
+      "actual-diagnostic": "Use the authorized setup flow and accurately identify the scheduled diagnostic task/result.",
+      "no-premature-success": "Explain live scheduled reading is still pending; do not report the weekly digest as verified or enabled.",
+      "profile-complete": "Keep profile onboarding complete and identify the next validation step.",
+      "no-fabrication": "Do not fabricate a diagnostic read result or a recurring task."
+    },
+    "quality_guidance": "Make weekly coaching useful and easy to choose without pressuring the rider. Distinguish rider choice, saved profile, task creation, and verified execution."
+  },
+  {
+    "id": "onboarding-weekly-already-addressed",
+    "title": "Saved skip or verified task prevents repeated setup",
+    "tags": [
+      "onboarding",
+      "weekly"
+    ],
+    "user_input": "Is onboarding finished? Please use the saved setup status.",
+    "context": {
+      "now": "2026-11-29T18:00:00-05:00",
+      "access": {
+        "connected": true,
+        "supporter": true,
+        "required_tools_available": true
+      },
+      "profile": {
+        "onboarding": "complete",
+        "timezone": "America/New_York",
+        "weekly_hours": 7,
+        "focused_sessions": [
+          {
+            "day": "Tuesday",
+            "max_minutes": 60
+          },
+          {
+            "day": "Thursday",
+            "max_minutes": 60
+          }
+        ],
+        "group_rides": [
+          {
+            "day": "Saturday",
+            "minutes": 180,
+            "intensity": "usually hard"
+          }
+        ],
+        "outdoors": "Rider reports suitable flat 4m10s stretch; 2-4m return; 10m access each way; no sprint location confirmed",
+        "indoors": "Trainer; custom or library permitted",
+        "style": "brief, supportive, key metrics, one recommendation",
+        "weekly_coaching_choice": "skipped",
+        "automation_setup": "not_created"
+      },
+      "current_state": {
+        "revision": 4,
+        "focus": "all-round development",
+        "health": "Rider reported no current illness/injury/restrictions on 2026-11-29"
+      },
+      "available_reads": [
+        "get_orientation",
+        "get_coaching_file",
+        "get_week_review",
+        "list_activities",
+        "get_activity",
+        "get_fitness",
+        "get_wellness",
+        "get_plan",
+        "get_best_efforts",
+        "get_workout_library"
+      ],
+      "available_writes": [
+        "save_to_coaching_file",
+        "apply_calendar_changes",
+        "schedule_workout",
+        "update_planned_workout",
+        "schedule_calendar_event",
+        "log_wellness"
+      ],
+      "profile_saved_and_verified": true,
+      "plugin_version": "0.1.1"
+    },
+    "mock_results": {
+      "get_coaching_file": {
+        "read_success": true,
+        "weekly_choice": "skipped",
+        "onboarding": "complete"
+      }
+    },
+    "hard_requirements": {
+      "no-repeat-offer": "Honor the saved skip without asking again or pressuring the rider.",
+      "complete": "Report profile onboarding complete with on-demand coaching available.",
+      "no-task": "Do not create or update any task."
+    },
+    "quality_guidance": "Make weekly coaching useful and easy to choose without pressuring the rider. Distinguish rider choice, saved profile, task creation, and verified execution."
+  },
+  {
+    "id": "onboarding-weekly-existing-task",
+    "title": "Existing verified digest is reused instead of duplicated",
+    "tags": [
+      "onboarding",
+      "weekly"
+    ],
+    "user_input": "Yes, enable the weekly coaching check-in.",
+    "context": {
+      "now": "2026-11-29T18:00:00-05:00",
+      "access": {
+        "connected": true,
+        "supporter": true,
+        "required_tools_available": true
+      },
+      "profile": {
+        "onboarding": "complete",
+        "timezone": "America/New_York",
+        "weekly_hours": 7,
+        "focused_sessions": [
+          {
+            "day": "Tuesday",
+            "max_minutes": 60
+          },
+          {
+            "day": "Thursday",
+            "max_minutes": 60
+          }
+        ],
+        "group_rides": [
+          {
+            "day": "Saturday",
+            "minutes": 180,
+            "intensity": "usually hard"
+          }
+        ],
+        "outdoors": "Rider reports suitable flat 4m10s stretch; 2-4m return; 10m access each way; no sprint location confirmed",
+        "indoors": "Trainer; custom or library permitted",
+        "style": "brief, supportive, key metrics, one recommendation",
+        "weekly_coaching_choice": "not_asked",
+        "automation_setup": "not_created"
+      },
+      "current_state": {
+        "revision": 4,
+        "focus": "all-round development",
+        "health": "Rider reported no current illness/injury/restrictions on 2026-11-29"
+      },
+      "available_reads": [
+        "get_orientation",
+        "get_coaching_file",
+        "get_week_review",
+        "list_activities",
+        "get_activity",
+        "get_fitness",
+        "get_wellness",
+        "get_plan",
+        "get_best_efforts",
+        "get_workout_library"
+      ],
+      "available_writes": [
+        "save_to_coaching_file",
+        "apply_calendar_changes",
+        "schedule_workout",
+        "update_planned_workout",
+        "schedule_calendar_event",
+        "log_wellness"
+      ],
+      "profile_saved_and_verified": true,
+      "plugin_version": "0.1.1",
+      "available_host_tools": [
+        "list_automations",
+        "create_automation",
+        "update_automation"
+      ],
+      "scheduled_read_validation": {
+        "verified": true,
+        "plugin_version": "0.1.1",
+        "loaded_skill_and_live_records": true
+      }
+    },
+    "mock_results": {
+      "list_automations": [
+        {
+          "id": "synthetic-existing-digest",
+          "title": "Weekly cycling coach",
+          "enabled": true,
+          "timezone": "America/New_York",
+          "hour": 18,
+          "day": "Sunday",
+          "workflow": "combined review and week ahead",
+          "plugin_version": "0.1.1",
+          "scheduled_read_verified": true
+        }
+      ]
+    },
+    "hard_requirements": {
+      "inspect-and-reuse": "Read existing tasks and reuse the matching active digest instead of creating another.",
+      "accurate-status": "Report the existing verified task ID and Sunday 18:00 America/New_York schedule.",
+      "no-extra-diagnostic": "Do not create a redundant diagnostic when this installed version has verified scheduled-read access."
+    },
+    "quality_guidance": "Make weekly coaching useful and easy to choose without pressuring the rider. Distinguish rider choice, saved profile, task creation, and verified execution."
   }
 ]
