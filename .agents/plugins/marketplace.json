@@ -1,0 +1,10 @@
+{
+  "name": "my-cycling-coach-dev",
+  "interface": {"displayName": "My Cycling Coach ICU Development"},
+  "plugins": [{
+    "name": "my-cycling-coach-icu",
+    "source": {"source": "local", "path": "./plugins/my-cycling-coach-icu"},
+    "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+    "category": "Productivity"
+  }]
+}
