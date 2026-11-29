@@ -1,0 +1,23 @@
+# Rehearse the cycling coach
+
+From the repository root, enter `$test-my-cycling-coach` in Codex. In Claude Code or another assistant with subagents, ask it to read [AGENTS.md](../AGENTS.md) and run the cycling coach rehearsal. The local checks use Python 3.10 or newer.
+
+1. **Answer the onboarding questions.** Answer one highlighted question at a time using the offered choices or your own details. Select any cross-training you do, or None. Read the full brief, see its character count and the checks for all six sections, then correct or approve it. If you opt into the daily check-in, try a simulated missing-RPE survey before reviewing the weeks.
+2. **Review six weeks.** After approval, one subagent per fixture uses the weekly automation prompt to produce a complete digest and seven-day plan. Compare the reported totals with the supplied reference totals and check that the plan respects your brief.
+3. **Give your verdict.** Accept the weeks that make sense or request a revision for a specific case. Finish or cancel when you’re done.
+
+The rehearsal works from repository fixtures. It never needs Intervals.icu or a scheduler. For enforced separation, use a session with those integrations disabled. The only temporary note is deleted immediately after local read-back. Reports stay in the conversation for review; the assistant’s chat history and subagent transcripts follow the host’s retention settings. Use the host’s delete-chat controls if you also want to remove that history.
+
+## What the rider fixtures contain
+
+The six files in `fixtures/rider/` came from a one-time read-only import of directly sourced Garmin and Zwift rides. The three volume/load profiles within each season were chosen using reported weekly cycling data. “High” describes a higher-load input week. Recovery comments, next-week commitments, and all calendar dates seen by the model are fictional test conditions. The files make no finding that the original rider was overreaching.
+
+| Fixture | In-season rides | Off-season rides |
+| --- | ---: | ---: |
+| Easy | 6 | 3 |
+| Typical | 6 | 6 |
+| High | 8 | 8 |
+
+Each ride retains a weekday number, duration and available mean power (W), speed (m/s) and heart rate (bpm). The 20 in-season rides also have time-binned recordings for available channels, including elevation relative to the first available elevation sample. The 17 off-season rides have summaries only because the connector reached its daily recording allowance. Missing channels are omitted or null. Each week agent receives the ride means and all available time bins for its case. Time-averaged bins cannot establish precise interval boundaries.
+
+The reference totals for both weeks are the provider’s cycling ride count, minutes, distance (m), elevation gain (m) and cycling load. Cycling load is distinct from power-based TSS. The digest is checked against the reference totals directly, avoiding discrepancies from integrating downsampled streams. The fixture validator allows only the documented numeric telemetry and fixed schema labels. No original calendar dates, account or activity IDs, coordinates, route or device names, absolute elevations, or original file names are retained. Real telemetry can still have recognizable patterns.

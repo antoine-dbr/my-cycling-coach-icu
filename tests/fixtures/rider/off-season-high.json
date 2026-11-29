@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "season": "off-season",
+  "provenance": "scrubbed_rider",
+  "summary": {
+    "rides": 8,
+    "ride_minutes": 655,
+    "distance_m": 276945,
+    "elevation_gain_m": 2411,
+    "cycling_load": 610
+  },
+  "prior": {
+    "rides": 11,
+    "ride_minutes": 614,
+    "distance_m": 285153,
+    "elevation_gain_m": 2375,
+    "cycling_load": 514
+  },
+  "rides": [
+    {"weekday":2,"minutes":83,"means":{"power_w":169,"speed_m_s":7.45,"hr_bpm":118}},
+    {"weekday":2,"minutes":30,"means":{"power_w":152,"speed_m_s":6.31,"hr_bpm":116}},
+    {"weekday":3,"minutes":14,"means":{"power_w":30,"speed_m_s":3.51}},
+    {"weekday":4,"minutes":67,"means":{"power_w":156,"speed_m_s":7.55,"hr_bpm":118}},
+    {"weekday":4,"minutes":32,"means":{"power_w":124,"speed_m_s":5.92,"hr_bpm":105}},
+    {"weekday":5,"minutes":77,"means":{"power_w":177,"speed_m_s":7.89,"hr_bpm":125}},
+    {"weekday":5,"minutes":35,"means":{"power_w":129,"speed_m_s":5.53,"hr_bpm":110}},
+    {"weekday":7,"minutes":317,"means":{"power_w":183,"speed_m_s":7.12,"hr_bpm":139}}
+  ]
+}
