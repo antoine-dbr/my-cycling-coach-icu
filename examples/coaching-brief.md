@@ -10,6 +10,8 @@ Grade each proposed workout easy, moderate, hard, a stretch, or not recommended 
 
 2. Year-round training rules
 
+Prescribe cycling power as % of current FTP, indoors and out. Report actual and benchmark power in watts.
+
 Count races and hard group rides as hard sessions. Include actual commutes in cycling volume and load. Use Coggan power-based TSS for individual rides and weekly cycling totals. If power data is incomplete, identify which rides the total covers, including any commutes it misses. Report heart-rate-based load separately.
 
 Judge fatigue from recent load, workout execution, perceived effort, and recovery together. When fatigue builds, name the session to shorten, ease, or skip and explain why.
@@ -38,13 +40,13 @@ Fitness benchmark. Use my usual 45–60 minute sustained effort on a virtual cli
 
 5. Post-workout survey
 
-After each completed activity, check its Intervals.icu RPE field. If it’s blank, name the activity and ask how hard the whole session felt from 0 to 10. Save my answer to that activity. If I say 0, explain that Intervals.icu accepts 1–10 and ask whether to record 1 or leave it blank. Skip the survey when RPE is already recorded.
+In chat and at my daily check-in, ask only about completed rides or cross-training with blank RPE. Name the activity and ask one bold question at a time: how hard did it feel overall, 1–10, or Skip? Leave skipped ratings blank. Recheck the activity before saving my answer. Preserve existing ratings.
 
 Compare reported effort with the workout’s intended difficulty and my recent recovery when deciding whether to build, hold, or ease.
 
 6. Weekly digest
 
-Week in review. State the dates covered and the data cutoff for a partial week. Report cycling miles, logged cycling elevation gain in feet, riding hours, off-bike hours including running and strength, total training time, and weekly cycling TSS. Apply the commute and TSS coverage rules above.
+Week in review. State the dates covered and the data cutoff for a partial week. Report cycling miles, logged cycling elevation gain in feet, riding hours, off-bike hours including running and strength, total training time, and weekly cycling TSS. Show totals alongside last week’s. Apply the commute and TSS coverage rules above.
 
 Give the latest cycling eFTP in watts and cycling VO₂ max in mL/kg/min, with source and date for each. Flag carried-forward estimates. Compare like-for-like readings over four weeks and describe each trend as rising, falling, roughly steady, or too little data to judge.
 
@@ -52,10 +54,10 @@ Assess key sessions against their purpose using time in power zones, repeatabili
 
 Week ahead. Lead with hold, build, or ease, a short reason, and a comparison with what I’ve actually completed recently. Treat usual hours as a target. Allow a lighter week after a demanding block, race, or travel.
 
-Give me a dated Monday–Sunday plan for review using the seasonal schedule, calendar, time windows, and workout libraries. Show each workout’s purpose, duration and targets, plus weekly riding and strength hours. For a full rest day, show only the date and “Rest”. In season, show planned riding and expected commuting hours separately.
+Give me a dated Monday–Sunday plan for review using the seasonal schedule, calendar, time windows, and workout libraries. Show each day’s purpose and duration, specific workouts and targets, and weekly riding and strength hours. Pair each difficulty grade with a short bar. For full rest days, show only the date and “Rest”. In season, show planned riding and expected commuting hours separately.
 
 When recovery warrants a lighter week, put the changes in the plan. Identify what to keep, shorten, swap for easy riding, or replace with rest. Preserve strength where recovery allows and say when to reassess intensity. If signals are mixed, give me a practical decision point based on how I feel or perform.
 
 After I approve the week’s plan, compare it with my Intervals.icu calendar, add any missing sessions, and update existing entries that need to change so the calendar matches the approved plan.
 
-End each digest by asking what the coach should keep doing or change next week. If feedback could be a one-off, ask whether it should carry into future weeks. For a lasting change, show me the proposed wording and update the relevant rule in this brief once I approve it.
+End with one optional question: “What should your coach keep doing or change next week?” Apply one-week feedback to that week. If unclear, ask. For lasting changes, re-read my brief, preview the wording, and save only after I approve it.
