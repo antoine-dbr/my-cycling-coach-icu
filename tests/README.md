@@ -2,7 +2,7 @@
 
 From the repository root, enter `$test-my-cycling-coach` in Codex. In Claude Code or another assistant with subagents, ask it to read [AGENTS.md](../AGENTS.md) and run the cycling coach rehearsal. The local checks use Python 3.10 or newer.
 
-1. **Answer the onboarding questions.** Answer one highlighted question at a time using the offered choices or your own details. Select any cross-training you do, or None. Read the full brief, see its character count and the checks for all six sections, then correct or approve it. If you opt into the daily check-in, try a simulated missing-RPE survey before reviewing the weeks.
+1. **Answer the onboarding questions.** Answer one highlighted question at a time using the offered choices or your own details. Select any cross-training you do, or None. Read the core and any chosen companion notes, see each character count and the core’s six-section checks, then correct or approve the complete named set. Check that references resolve and no example prescriptions were copied without your choice. If you opt into the daily check-in, try a simulated missing-RPE survey before reviewing the weeks.
 2. **Review six weeks.** After approval, one subagent per fixture uses the weekly automation prompt to produce a complete digest and seven-day plan. Compare the reported totals with the supplied reference totals and check that the plan respects your brief.
 3. **Give your verdict.** Accept the weeks that make sense or request a revision for a specific case. Finish or cancel when you’re done.
 

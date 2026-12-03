@@ -3,7 +3,9 @@
 In an assistant that can schedule recurring tasks **and access Intervals.icu during a scheduled run**, create a task named **Weekly Cycling Coach**. Choose a day, local time and timezone, for example Sunday at 6 pm in your timezone. Use the block below as the recurring instructions. If you already have a weekly coaching task, update it. If your assistant only supports the connector in a chat, set a weekly reminder and paste the same block into your coach chat.
 
 ```text
-Read my current Intervals.icu coaching brief, this week’s activities, wellness and upcoming calendar. Review the week in my local timezone. State the dates and the data cutoff, especially if today’s riding might still be missing.
+Read my current Intervals.icu coaching brief and its referenced companion notes in full, this week’s activities, wellness and upcoming calendar. Review the week in my local timezone. State the dates and the data cutoff, especially if today’s riding might still be missing.
+
+If a referenced note is missing or inaccessible, identify it and avoid recommendations that depend on its contents. If notes conflict, ask which rule applies before relying on it.
 
 Reliability: for transient connector or retrieval failures, retry only the failed read up to two additional times when permitted, respecting rate limits and retry guidance. Do not retry authorization failures that require user intervention. Preserve successful reads and avoid unnecessary repeated calls. This retry policy applies to reads, not calendar or coaching-brief writes.
 
@@ -19,7 +21,7 @@ Apply adaptive training when I report or the data confirms skipped, shortened, c
 
 Present the plan for review. When I approve it, re-read the calendar, match existing entries, then preview the necessary additions and updates together. Apply the changes through the connector’s confirmation flow. For calendar or brief writes with an uncertain result, re-read the affected records before considering another write; do not blindly retry or claim success without verification. Tell me what was actually saved.
 
-Close the digest with one optional question in bold: “What should your coach keep doing or change next week?” Use one-off feedback for the week it concerns. If I describe a lasting preference, re-read my current brief and show the exact wording you propose adding or replacing in the relevant section. If the scope is unclear, ask whether I mean this week only or future weeks too. Keep the full note under 6,000 characters. Once I approve the wording, save the edited brief through the connector and read it back to confirm. Approval of the weekly plan covers calendar changes only.
+Close the digest with one optional question in bold: “What should your coach keep doing or change next week?” Use one-off feedback for the week it concerns. If I describe a lasting preference, re-read my current brief and relevant companion notes, and show the exact wording you propose adding or replacing in the note that owns that rule. Update cross-references if needed and avoid contradictory copies. If the scope is unclear, ask whether I mean this week only or future weeks too. Keep each note at most 5,999 characters and the set at most 10 notes. Once I approve the wording, save only the approved note changes through the connector and read each back to confirm. Approval of the weekly plan covers calendar changes only.
 ```
 
 Run the task once from the scheduler. Check that the digest names the right week and a recent ride you recognize. If the scheduled run can’t see your data, check its connector access or use the chat reminder option. To review or approve the plan in a separate chat, bring the dated proposal with you.
