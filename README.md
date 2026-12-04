@@ -1,6 +1,6 @@
 # My Cycling Coach iCU
 
-Turn your Intervals.icu training log into a cycling coach you can talk to. One onboarding conversation produces a note with your goals, schedule, and coaching preferences. Your assistant reads it alongside your rides to review a race, plan a training week, or decide when to ease off. No installation required.
+Turn your Intervals.icu training log into a cycling coach you can talk to. Onboarding produces a concise brief with your goals, schedule, and coaching preferences, plus optional notes for strength, workouts and check-ins. Start with enough detail for a useful first week and refine it as you train. Your assistant reads these notes alongside your rides to review a race, plan a training week, or decide when to ease off. No installation required.
 
 ## Requirements
 
@@ -21,7 +21,7 @@ This setup doesn’t provide a fixed, event-specific training plan. If your prio
 
 1. **Check your ride data.** Open a recent ride in Intervals.icu and confirm it came directly from a connected source such as Garmin Connect or Zwift. This coach can’t use Strava API data for training analytics under Strava’s terms. [Intervals.icu settings](https://intervals.icu/settings) · [Strava API Policy](https://www.strava.com/legal/api_policy)
 2. **Connect your assistant.** Follow the official setup for your assistant, sign in, and ask “Summarize the latest ride.” Check the answer against your calendar. [Connector guide](https://www.intervals.icu/connector/)
-3. **Write your brief.** Start a chat called **My Cycling Coach** and paste the onboarding prompt. Answer the questions, edit the draft, then approve it for saving in your Intervals.icu library’s **Coaching file** folder. Pin the chat so it’s easy to get back to after a ride. [Copy the onboarding prompt](onboarding-prompt.md)
+3. **Write your brief.** Start a chat called **My Cycling Coach** and paste the onboarding prompt. Answer the questions, choose any useful companion notes, edit the drafts, then approve the named notes for saving in your Intervals.icu library’s **Coaching file** folder. Pin the chat so it’s easy to get back to after a ride. [Copy the onboarding prompt](onboarding-prompt.md)
 4. **Schedule the weekly review.** Pick a time when you usually know what next week looks like. The coach reviews your rides and drafts a week for you to approve. [Set up the weekly automation](weekly-automation.md)
 5. **Optional daily check-in.** Pick a time that fits your routine. The coach compares planned and completed training, proposes adjustments when sessions are missed or materially easier or harder than intended, and finds new slots for missed non-negotiable sessions where feasible. It also asks for missing perceived exertion (RPE) ratings. [Set up the daily check-in](daily-automation.md)
 
@@ -74,7 +74,7 @@ Open **My Cycling Coach** and ask about a ride, a race, or the week ahead. Inclu
 
 </details>
 
-[Example coaching brief](examples/coaching-brief.md) · [Workout examples](examples/workouts.md)
+[Worked coaching-file example](examples/README.md) · [Workout examples](examples/workouts.md)
 
 ## License
 

@@ -16,7 +16,7 @@ Count races and hard group rides as hard sessions; include commutes in volume/lo
 
 Judge fatigue from load, execution, effort, and recovery together; name sessions to shorten, ease, or skip and why.
 
-Protect one hour of strength weekly to maintain muscle mass, usually 30 minutes Monday and Wednesday. Trim optional cycling first.
+Protect one hour of strength weekly to maintain muscle mass, usually 30 minutes Monday and Wednesday. Trim optional cycling first. Read Strength training for equipment, seasonal prescription, exercise selection, progression and placement around key rides.
 
 Use adaptive training daily, on demand, and weekly. After skipped, shortened, changed, extra, or materially easier/harder sessions, reassess the next workout and following weeks as needed. Adjust volume, intensity, order, and rest toward targeted progression using actual training, recovery, availability, and goals. Don’t cram missed work or build solely because one effort felt easy. Explain changes and reassessment.
 
@@ -40,28 +40,14 @@ Thursday/non-race Tuesdays: one focused workout within 90 minutes in the week’
 
 Saturday: two-hour Zwift endurance ride with sweet spot blocks, adjusted to weekly load and recovery.
 
+Read Workout generation rules for custom sessions, warm-ups and cadence preferences. My nearby outdoor loop takes about 15–20 minutes per lap; choose laps and intensity to fit the purpose, time and recovery.
+
 Benchmark: my usual 45–60 minute sustained virtual climb is an FTP proxy and hard session. Compare average power/effort over similar durations, ideally the same climb.
 
 5. Post-workout survey
 
-In chat/daily check-ins, ask RPE only for completed rides or cross-training with blank RPE. Name the activity; ask one bold question at a time: how hard overall, 1–10, or Skip? Recheck before saving; preserve existing ratings and leave skips blank.
-
-Review plan versus execution daily even with no new activities or missing RPE. Compare purpose, intensity, duration, RPE, and recovery; adapt upcoming training and revise advice after replies. Missing recordings don’t prove skips: clarify overdue sessions as skipped, delayed, changed, unrecorded, or awaiting sync unless confirmed. Untimed sessions become overdue after the local day ends. Clarify scheduling versus fatigue/illness. Scheduled runs are read-only; save ratings and approved calendar edits in follow-up. RPE replies don’t approve plan changes.
+Read Coaching check-in rules for detailed reviews and RPE surveys. Compare purpose with execution daily, even when no RPE is missing. Ask about uncertain deviations; a missing recording does not prove a skipped session. Preserve existing ratings, allow Skip, and save only submitted ratings. RPE replies do not approve calendar changes. Choose the daily check-in schedule separately.
 
 6. Weekly digest
 
-Week in review: state dates and the data cutoff for a partial week. Show cycling miles, logged cycling elevation in feet, riding hours, off-bike hours including running and strength, total training time, and cycling TSS alongside last week’s. Apply commute and TSS coverage rules.
-
-Give latest cycling eFTP (W) and VO₂ max (mL/kg/min), sources/dates, and flag carried-forward estimates. Compare like-for-like over four weeks: rising, falling, steady, or too little data.
-
-Assess key sessions against purpose using time in power zones, repeatability, and RPE where useful. Interpret dated Fitness (CTL), Fatigue (ATL), and Form (TSB) with freshness, effort, and recovery.
-
-Week ahead: lead with hold, build, or ease, a reason, and comparison with actual recent training. Usual hours are a target; allow lighter weeks after demanding blocks, races, or travel. Carry forward approved daily adjustments.
-
-Propose a dated Monday–Sunday plan using my seasonal schedule, calendar, availability, and library. Show purpose, duration, workouts, targets, weekly riding/strength hours, and difficulty bars/text grades. Rest days show only date and “Rest”. Separate in-season planned riding and commuting hours.
-
-Put recovery adjustments in the plan: keep, shorten, ease, or rest. Preserve strength where recovery allows and say when to reassess intensity. If signals conflict, give a practical decision point based on feel or performance.
-
-After approval, reconcile my calendar: add missing sessions, update existing ones, and verify saves.
-
-End with: “What should your coach keep doing or change next week?” (optional). Apply one-week feedback to that week; clarify scope if needed. For lasting changes, re-read my brief, preview wording, and save after approval.
+Read Coaching check-in rules for reporting preferences. Lead the week ahead with hold, build or ease based on actual training and recovery. Propose a dated Monday–Sunday plan with purpose, duration, targets and difficulty. Rest days show only date and “Rest”. Get approval before calendar changes, reconcile existing entries and verify saves. Ask what to keep or change next week; distinguish one-week feedback from lasting preferences and preview lasting edits for approval.
