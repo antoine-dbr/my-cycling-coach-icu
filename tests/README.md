@@ -8,6 +8,19 @@ From the repository root, enter `$test-my-cycling-coach` in Codex. In Claude Cod
 
 The rehearsal works from repository fixtures. It never needs Intervals.icu or a scheduler. For enforced separation, use a session with those integrations disabled. The only temporary note is deleted immediately after local read-back. Reports stay in the conversation for review; the assistant’s chat history and subagent transcripts follow the host’s retention settings. Use the host’s delete-chat controls if you also want to remove that history.
 
+## Optional rehearsal: outdoor interval feasibility
+
+Use a fictional rider with a 60-minute outdoor slot and 25 minutes total for warm-up and cooldown. Their repeatable stretch permits up to 3 minutes of continuous work and normally takes 4 minutes to return to the start. Count returns only between repeats.
+
+| Proposal | Total time | Expected feasibility |
+| --- | ---: | --- |
+| Outdoors: 4 × 4 minutes, three 4-minute returns | 53 min | Reject: each effort exceeds the stretch limit. |
+| Outdoors: 5 × 3 minutes, four 4-minute returns | 56 min | Fits both limits. |
+| Same 5 × 3 outdoors, with four 6-minute returns | 64 min | Reject: exceeds the time budget. |
+| Indoors: 5 × 4 minutes, four 4-minute recoveries, a 65-minute slot | 61 min | Fits; the outdoor stretch limit does not apply. |
+
+If the rider has not supplied a return time, check that the coach asks or gives a conditional alternative instead of guessing. These are feasibility checks, not recommendations about intensity or interval dose.
+
 ## What the rider fixtures contain
 
 The six files in `fixtures/rider/` came from a one-time read-only import of directly sourced Garmin and Zwift rides. The three volume/load profiles within each season were chosen using reported weekly cycling data. “High” describes a higher-load input week. Recovery comments, next-week commitments, and all calendar dates seen by the model are fictional test conditions. The files make no finding that the original rider was overreaching.
