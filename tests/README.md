@@ -21,6 +21,21 @@ Use a fictional rider with a 60-minute outdoor slot and 25 minutes total for war
 
 If the rider has not supplied a return time, check that the coach asks or gives a conditional alternative instead of guessing. These are feasibility checks, not recommendations about intensity or interval dose.
 
+## Optional rehearsal: strength-session timing and presentation
+
+In a disposable chat with live integrations disabled, use a fictional lifter who gives a 35-minute session window. A comparable core session took 27–29 minutes including all planned rest, warm-up, setup, transitions, and cooldown. Two mutually exclusive optional blocks add 5 or 8 elapsed minutes each, including their setup and rest.
+
+| Input | Expected behavior |
+| --- | --- |
+| 35 minutes, hard stop | Offer only the 5-minute block (32–34 minutes total), conditionally. Do not offer the 8-minute block as fitting or compress rest. |
+| 35 minutes, flexible target | The 8-minute block is a possible choice (35–37 minutes); disclose the possible 2-minute overrun up front. |
+| 35 minutes, target or cap unknown | Ask which it is before suggesting a block that could run over. |
+| No comparable timing evidence | Do not assume the earlier elapsed time. Use an explicit conservative estimate or offer a shorter core and leave the extra block out. |
+| Demos declined or rider does not lift | Omit demos when declined and skip the strength module altogether for non-lifters. |
+| Demos requested; visual unavailable | Give a short cue and, if available, a verified demonstration link for that exercise. Do not invent one or change weekly-summary defaults. |
+
+In the first two cases, check that the optional block and its skip condition are visible before the session. Verify that none of these fictional times or choices is saved as a rider default.
+
 ## What the rider fixtures contain
 
 The six files in `fixtures/rider/` came from a one-time read-only import of directly sourced Garmin and Zwift rides. The three volume/load profiles within each season were chosen using reported weekly cycling data. “High” describes a higher-load input week. Recovery comments, next-week commitments, and all calendar dates seen by the model are fictional test conditions. The files make no finding that the original rider was overreaching.
