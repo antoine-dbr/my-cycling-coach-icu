@@ -2,6 +2,12 @@
 
 Turn your Intervals.icu training log into a cycling coach you can talk to. Your assistant reads your rides and coaching notes to review a race, plan a training week or decide when to ease off. No installation required.
 
+## Try the coach in three minutes
+
+[Download the offline demo](demo.html) using **Download raw file**, then open it in a browser. Change the rests between climbs and watch the decision change. The nine fictional cases include scripted answers and a copy button to try each ride with your own assistant. No Intervals.icu account is needed for the demo.
+
+[Presenter guide](demo/README.md) · [Working athlete assessment](methodology/assessment.md) · [Training science and its limits](science/README.md)
+
 ## Your training stays out of GitHub
 
 **You can use and update the coach without uploading any personal data to GitHub.** GitHub supplies the shared coaching instructions. Your rides, coaching notes and calendar live in Intervals.icu. The AI assistant you connect reads the data you authorize through the official connector. This project runs no server that collects your training data.
@@ -115,7 +121,7 @@ Open **My Cycling Coach** and ask about a ride, a race, or the week ahead. Inclu
 
 ## License
 
-Feedback and contributions are welcome. Use fictional examples for reported issues. For a shared change, edit `engine.md` or the plain-text methodology files, bump all three version headings and the engine’s compatibility check together, keep each body within 5,999 characters, refresh `engine.txt` and `copy-engine.html` with `python3 tools/export_engine.py` and run the [offline checks and replay](tests/README.md). Keep personal details out of the shared file.
+Feedback and contributions are welcome. Use fictional examples for reported issues. For a shared change, edit `engine.md` or the plain-text methodology files, bump all three version headings and the engine’s compatibility check together, keep each body within 5,999 characters, refresh `engine.txt` and `copy-engine.html` with `python3 tools/export_engine.py`, rebuild `demo.html` with `python3 tools/export_demo.py` and run the [offline checks and replay](tests/README.md). Keep personal details out of the shared file.
 
 You’re welcome to use, copy, fork, adapt, and share this repo. Keep the copyright and license notice with copies or substantial portions you redistribute. [MIT License](LICENSE)
 

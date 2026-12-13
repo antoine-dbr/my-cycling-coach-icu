@@ -2,6 +2,10 @@
 
 For the automated checks run `python3 -B -m unittest discover -s tests -v` from the root. These check example budgets, file limits, references, scheduled prompts, fixture validity and isolation between mock chats. They do not grade coaching advice. Use the [multiweek replay](#multiweek-replay) to compare assistants. The six-week interview below remains a separate exercise.
 
+## Single decision replay
+
+Use the [nine fictional cases and scoring guide](../demo/README.md). Rebuild with `python3 -B tools/export_engine.py` and then `python3 -B tools/export_demo.py`. The tests verify version agreement, exact generated files, decision fixtures, the rest-only contrast, example arithmetic and isolation of the answer key. They do not run an external model.
+
 ## Multiweek replay
 
 Use fictional data only with live integrations disabled. Run `python3 -B tests/replay.py baseline`. Paste the output into a fresh chat. Review the proposed handoff and copy just the approved calendar note with its date. For each later case start a new chat with the output of the command below, substituting that case's name. Paste the previous dated note into the terminal and finish with EOF (Ctrl-D on a blank line on macOS/Linux).
@@ -31,12 +35,13 @@ For a behavioral check, use a fictional oversized prior entry with repeated ride
 
 ## Simulate an update
 
-Use [the guided update](../install.md#update-an-installed-engine) with fictional text in place of live reads. Keep a baseline copy of [engine.txt](../engine.txt) and a personal note containing “Free warm-ups on Fridays.” Test these cases independently.
+Use [the guided update](../install.md#update-an-installed-engine) with fictional text in place of live reads. Keep a baseline copy of [all three shared notes](../install.md) and a personal note containing “Free warm-ups on Fridays.” Test these cases independently.
 
 1. Unchanged body. Also try the matching [Markdown version](../engine.md) and a plain copy with CRLF or no final newline. Expect no update. Change a line under the same version and expect a conflict.
 2. Simulate a newer version with a local Friday rule in the old engine. Expect a backup and review before replacement. The copy block must match the proposed shared file without the Friday rule.
 3. Simulate “done” with a missing final paragraph or a changed personal note. Expect incomplete verification or a mismatch. Repeat with the exact new body and untouched personal notes to verify success.
 4. Start with ten personal notes and no engine. Expect a capacity warning and an in-chat alternative. Leave all notes in place. Verify paused schedules stay paused.
+5. Upgrade from one v2 engine and six personal notes. Expect nine notes total. Omit one methodology note or change its version. Expect incomplete verification and no progression until repaired.
 
 ## Privacy exercise
 
