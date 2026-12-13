@@ -8,7 +8,7 @@ The coach limits the body to **2,000 characters** including spaces and line brea
 
 > Jan 4–31 · Sustain a steady cadence late in long climbs. Hold the current work duration this week.
 >
-> On Jan 9 cadence fell across three equal climbs. On Jan 16 it held steadier at similar power and effort, with longer rests. Recovery time could explain the difference.
+> On Jan 9 cadence fell across three equal climbs. On Jan 16 it held steadier at similar power and effort, with longer rests. Repeatability remains the suspected limiter. Confidence is low because recovery time could explain the difference.
 >
 > Jan 23 · If fresh, repeat the original rests under similar conditions. Compare the last climb with the first and ask about effort. If the fade returns, keep working on repeatability. If the ride changes, leave the question open.
 >
