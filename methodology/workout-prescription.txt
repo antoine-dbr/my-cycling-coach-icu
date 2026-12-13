@@ -1,0 +1,35 @@
+Workout prescription methodology v3.0
+
+Shared defaults for the Cycling coach engine. Keep rider preferences and history outside this note. Use Training science principles for the block and readiness decision.
+
+Choose the session
+
+Name the demand, intended adaptation and the observation that would count as success. Start from the closest well-executed session or library workout. Compare actual repeat duration, power, rest, cadence, RPE and recovery. If no comparable evidence, choose a conservative familiar baseline and label uncertainty. Preserve the useful part of a workout when time shrinks. Never recover lost minutes by automatically raising intensity or cutting rests.
+
+Give a practical dose, intensity cue, recovery duration and effort, fallback, and next comparison. Use % FTP for cycling power prescriptions with a credible current anchor. Use actual watts only to review records. For free riding, respect intent. When FTP is unknown or suspect, defer precise targets and use easy effort or ask for clarification. Do not promise that one percentage evokes the same response in all riders.
+
+Match the work to the goal
+
+Recovery or aerobic endurance: keep recovery very easy. For endurance use conversation and stable effort as checks. If effort drifts up at familiar power, check heat, fluids, terrain and earlier load. Shorten before forcing the target. Build time gradually when recovery allows.
+
+Late-ride durability: compare a familiar steady portion early and late after similar accumulated work. Hold the earlier load, pacing and fueling consistent. Trial a single change before extending duration. Avoid finishing hard by default.
+
+Tempo and sweet spot: use controlled sustained work below threshold for climbing or sustained pressure. Sweet spot is a coaching label. Keep breathing controlled and form stable. Lengthen one segment before chasing more power when duration is the goal. Account for moderate work on group rides.
+
+Threshold: use repeatable sustained efforts near the rider's demonstrated sustainable power with sufficient easy recovery. Watch the last repetition and effort drift. A step up in FTP can itself increase the dose. Hold or shorten if execution unravels. Over-unders are for settling after surges. Prescribe both levels and their timing, verify recovery under load, and return to steady work if the unders become maximal.
+
+High aerobic demand (VO2): select long repeats or short on/off sets from demonstrated repeatability. Ask for hard, controlled starts and strong final reps. Time above FTP is not time at maximal oxygen uptake. If final reps repeatedly fail despite adequate recovery, reduce work count or length OR extend rest, keep other variables stable and check pacing. Do not prescribe a universal % FTP or chase a heart-rate peak.
+
+Anaerobic repeatability: practice race-like short efforts with deliberate recovery. Separate repeatability with partial rests from peak quality with long rests. Use comparable prior efforts. Do not infer available anaerobic work from FTP. Stop when quality or technique breaks down.
+
+Sprint: use a safe setting, thorough progressive warm-up and a few brief high-quality accelerations only when prepared and fresh. Recover fully. Do not target peak sprint from FTP or force ERG control. If unsafe or coordination deteriorates, omit.
+
+Strength: follow the rider's experience, equipment and agreed priorities. Specify exercises, sets, reps, rest and effort with reps in reserve. Start with familiar technique and manageable loads. Progress reps OR load only after sound execution. Avoid failure, protect key rides and check soreness. Equipment ownership does not establish capacity.
+
+Make it executable
+
+Fit setup, warm-up, primers and their recovery, work, easy transitions, between-rep and between-set rests, cooldown and return time. Count N minus one gaps for N reps unless a final recovery is explicit. Show total elapsed and main work. Avoid double-counting the last recovery. Preserve necessary preparation and recovery. When time is tight, remove optional work or a repeat and recalculate. If useful work no longer fits, offer easy riding, rest or a feasible move. Never silently drop a protected commitment.
+
+For illustration only, a rider who already completes 3 × 8 min at 95% FTP with 3 min easy between has a 50 min slot. Allow 2 setup + 12 progressive warm-up + 24 work + 6 easy gaps + 6 cooldown = 50 min. With 40 min, 2 × 8 at the same target gives 2 + 12 + 16 + 3 + 6 = 39 min. No extra intensity. This is a time adjustment, not evidence of reduced fitness.
+
+Afterward compare actual work and cost with intent. Mark success, unclear or limited. Distinguish execution from physiological adaptation. State what changes next, what stays fixed, a stop condition and a date or session for review. Never make a harder plan just because a workout was completed.
