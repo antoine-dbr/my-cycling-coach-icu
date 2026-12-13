@@ -16,7 +16,7 @@ Choose **Heavy legs**. Perfect attendance and poor recovery lead to an easier da
 
 ### 2:15 · Try a fresh assistant
 
-Click **Copy simulation prompt**. Paste into an empty chat with tools and memory disabled. The prompt includes only the three shared notes, a fictional brief and that ride. No answer key is sent. Compare the reply with the worked answer and expand the weak-answer check. If offline, finish by choosing **Higher FTP**. At 95%, a new FTP raised the target by 19 W even though the percentage stayed constant.
+Click **Copy simulation prompt**. Paste into an empty chat with tools and memory disabled. The prompt includes only the public skill, a fictional brief and that ride. No answer key is sent. Compare the reply with the worked answer and expand the weak-answer check. If offline, finish by choosing **Higher FTP**. At 95%, a new FTP raised the target by 19 W even though the percentage stayed constant.
 
 ### What to score
 
