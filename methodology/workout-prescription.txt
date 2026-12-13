@@ -1,4 +1,4 @@
-Workout prescription methodology v4.0
+Workout prescription methodology v4.1
 
 Shared defaults for the Cycling coach engine. Keep rider preferences and history outside this skill. Use Training science principles for the block and readiness decision.
 
@@ -12,7 +12,7 @@ Match the work to the goal
 
 Recovery or aerobic endurance: keep recovery very easy. For endurance use conversation and stable effort as checks. If effort drifts up at familiar power, check heat, fluids, terrain and earlier load. Shorten before forcing the target. Build time gradually when recovery allows.
 
-Late-ride durability: compare a familiar steady portion early and late after similar accumulated work. Hold the earlier load, pacing and fueling consistent. Trial a single change before extending duration. Avoid finishing hard by default.
+Late-ride durability. Compare equal-duration steady segments early and late on similar terrain at the same intended effort. Record work done before each (kJ, or time and intensity if unavailable), mean watts, mean pedaling cadence and perceived effort. Report power retained as 100 × late / early mean watts when early power is positive, and cadence change as late minus early rpm. Use the same coasting rule each time. In ERG mode, holding target watts can mask fatigue, so check cadence, effort and completion. Compare across rides at similar prior work, pacing, rest, gearing, fueling and temperature. Mark missing signals unknown. Use the next matched ride to check a fade before extending duration.
 
 Tempo and sweet spot: use controlled sustained work below threshold for climbing or sustained pressure. Sweet spot is a coaching label. Keep breathing controlled and form stable. Lengthen one segment before chasing more power when duration is the goal. Account for moderate work on group rides.
 
@@ -24,7 +24,7 @@ Anaerobic repeatability: practice race-like short efforts with deliberate recove
 
 Sprint: use a safe setting, thorough progressive warm-up and a few brief high-quality accelerations only when prepared and fresh. Recover fully. Do not target peak sprint from FTP or force ERG control. If unsafe or coordination deteriorates, omit.
 
-Strength: follow the rider's experience, equipment and agreed priorities. Specify exercises, sets, reps, rest and effort with reps in reserve. Start with familiar technique and manageable loads. Progress reps OR load only after sound execution. Avoid failure, protect key rides and check soreness. Equipment ownership does not establish capacity.
+Strength. Start each lift from the last comparable completed session. Prescribe the variation, resistance, sets, rep range, rest and reps in reserve. Afterward read the actual sets or ask for missing results. Track by date and variation: load and units (per hand or total, band and setup, or bodyweight), completed reps per set and side or seconds held, reserve, form and next-ride soreness. Keep planned and actual values distinct. If no history, establish a familiar baseline. Add a rep at the same load while form, reserve and recovery hold. Once all sets repeatedly reach the top of the range with good recovery, use the smallest suitable load increase and return to the low end. Hold on uncertain execution, ease for form loss or soreness affecting rides. Carry the active lift comparison and next dose into the weekly journal.
 
 Make it executable
 
