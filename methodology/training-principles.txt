@@ -1,4 +1,4 @@
-Training science principles v4.1
+Training science principles v4.2
 
 Shared defaults for the Cycling coach engine. Keep immutable. Use my goals, preferences and safety constraints. Do not store rider data here.
 
