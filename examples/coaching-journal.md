@@ -19,3 +19,14 @@ On Jan 24, the rider reports that a group ride replaced the comparison.
 > Keep the cadence question open. The group ride had long descents, so it didn't test how you handle short rests. Protect the easier week. Use the next comparable climb after recovery instead of adding a test tomorrow.
 
 If the rider instead repeated the baseline and again faded despite good recovery, investigate pacing or gearing before adding work. A steady repeat with much higher perceived effort would still leave the result uncertain.
+
+## Which corrections should carry forward?
+
+| Rider feedback | Immediate response | What persists after approval |
+| --- | --- | --- |
+| “This Friday I have to finish by seven.” | Shorten Friday's proposal. | Only that calendar change. |
+| “My commute always includes a ferry.” | Check uninterrupted riding time before prescribing intervals. | A route-specific preference in the rider's brief. |
+| “I keep finishing early.” | Ask which sessions and whether rests were included. | A journal question to compare elapsed times before changing a default. |
+| “Your workout says 60 minutes but the steps add up to 68.” | Correct the budget and check similar proposals. | No athlete rule. A maintainer can test the error with fictional steps. |
+
+At the next review, close an answered question with its outcome. For example, “Jan 31 · The second comparable climb held steady at similar effort. End the cadence check and revisit only if the fade returns.” Omit the closed question from the next handoff.
