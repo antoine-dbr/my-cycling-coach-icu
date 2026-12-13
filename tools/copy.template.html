@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>Copy your cycling coach · @VERSION@</title>
+<style>
+*{box-sizing:border-box}body{background:#f2f6f3;color:#18372f;margin:0;font:16px/1.5 system-ui,sans-serif}
+main{max-width:700px;margin:5vh auto;padding:0 20px}header{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:650}
+svg{width:42px;color:#007052}h1{font-size:clamp(26px,5vw,36px);line-height:1.15;letter-spacing:-.035em;margin:24px 0 12px}
+section{background:white;padding:clamp(16px,4vw,28px);border:1px solid #d9e5de;border-radius:18px;margin:18px 0;box-shadow:0 4px 10px #1b4a3310}
+label{display:block;font-size:14px;font-weight:650;margin-bottom:6px}input,textarea{width:100%;font:inherit;border:1px solid #b8cbc1;border-radius:9px;color:inherit;background:#fbfcfb;padding:11px}
+textarea{height:clamp(145px,29vh,300px);resize:vertical;font-size:15px;display:block}
+button{font:inherit;font-weight:650;border:0;border-radius:9px;cursor:pointer;padding:11px 15px;background:#d9eee5;color:#00513f}
+.row{display:flex;gap:8px;margin-bottom:20px}input{min-width:0}.row button{flex-shrink:0}
+.copy{width:100%;background:#00644a;color:white;margin-top:12px;min-height:50px}button:hover{filter:brightness(.95)}
+.result{color:#00553d;font-weight:600;font-size:14px;margin-top:8px}small{color:#536b60}
+@media(max-width:420px){main{margin-top:20px;padding:0 12px}.row button{padding:8px;font-size:14px}input{padding:8px}}
+</style>
+<main>
+<header><svg viewBox="0 0 44 30" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="20" r="8"/><circle cx="34" cy="20" r="8"/><path d="M10 20l7-12h12l-7 12H10M22 20L15 5h4M34 20L27 3h6"/></svg>My Cycling Coach · @VERSION@</header>
+<h1>Three notes, one coach</h1>
+<p>In <strong>Library → Coaching file</strong>, check that the complete set fits within 10 notes. Back up existing text privately. Keep personal notes untouched.</p>
+<p>Review each body, then paste into its matching note. Create only missing notes. Save the engine last. Skip identical copies.</p>
+@FIELDS@
+<p>Reply <strong>done</strong> in your setup chat for a full read-back. Wait for verification before coaching.</p>
+<small>Works offline. This page cannot read or change your Intervals.icu account.</small>
+</main>
+<script>
+for (const button of document.querySelectorAll('button')) {
+  const section = button.closest('section');
+  const field = section.querySelector(button.dataset.field);
+  const status = section.querySelector('.result');
+  button.onclick = async () => {
+    try {
+      await navigator.clipboard.writeText(field.value);
+      status.textContent = field.labels[0].textContent + ' copied.';
+    } catch {
+      field.focus();
+      field.select();
+      field.setSelectionRange(0, field.value.length);
+      status.textContent = 'Text selected. Use Copy on your device or press Ctrl+C or ⌘C.';
+    }
+  };
+}
+</script></html>
