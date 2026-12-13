@@ -1,0 +1,26 @@
+# What should change the next ride?
+
+A targeted evidence review for adult club cyclists. This is the rationale behind the portable notes. It stays in the repository. Coaching never needs a network lookup or a rider upload.
+
+**Review status · December 2026** — Provisional synthesis of selected published literature. Live database access was unavailable in the build environment. No exhaustive search, fresh abstract verification or independent full-text appraisal is claimed. Check the [source ledger](references.md) before relying on individual findings. Run `python3 tools/check_sources.py` with access to Europe PMC for a metadata check and abstracts. Only public DOIs leave the machine. A matching citation still requires reading the study.
+
+### How to use this review
+
+Prefer systematic reviews for general tendencies, cyclist trials for specific comparisons and physiology reviews for interpretation. Favor measured performance over surrogate changes. Check training status, sex representation, duration, comparison dose, sport and outcome before transferring a result. Short interventions in trained men have limited reach. Do not generalize them to return from illness, youth development or rehabilitation.
+
+**Established** describes a broadly supported principle. **Conditional** means the effect depends on context or evidence is limited. **Heuristic** marks a coaching choice to test with the rider. These are editorial judgments, not formal evidence grades. Neither a study protocol nor a group average determines an individual's workout.
+
+| Decision | Evidence and limitation | Coach behavior and disconfirming signal |
+| --- | --- | --- |
+| 1 · Physiology | **Established** [A, B](references.md#physiology). Aerobic capacity, sustainable fraction and economy contribute to endurance. Agreement of average threshold estimates can hide individual differences. | Use dated FTP to scale targets. If it rises while repetitions deteriorate, compare absolute work, rest and calibration. A changed test may explain a tougher workout. |
+| 2 · Intensity distribution | **Conditional** [C, D](references.md#distribution). Polarized training beat a threshold-heavy comparison on some outcomes. That comparison does not decide between polarized and pyramidal training for every rider. | Choose a pattern for the goal, available time and tolerance. Count hard exposures including races. If easy days feel hard, review load before chasing a percentage. |
+| 3 · Intervals | **Conditional** [E](references.md#intervals). In a cyclist trial, an intermediate interval duration yielded strong group improvements. Duration, achieved intensity and accumulated work interacted. | Match repeat length to the demand. Repeated last-rep failure calls for a smaller repeatable dose. Check pacing and recovery first. Minutes over FTP cannot measure oxygen uptake. |
+| 4 · Progression | **Heuristic** [E, F](references.md#progression). Similar adaptations across different interval sequences leave room for individual progression. Neither trial establishes a universal increment. | Require repeated comparable execution and normal recovery. Change one variable and specify a reversal condition. Longer rests weaken a claim of adaptation even if cadence improves. |
+| 5 · Periodization | **Conditional** [F, G](references.md#progression). Some evidence favors concentrated training, with small heterogeneous studies and different comparators. Changing interval order is a different intervention from concentrating sessions. | Default to familiar spacing. Reserve concentrated work for demonstrated tolerance. Use 4–6 weeks as a review window, never a biological deadline. Ease ahead of priority events according to rider history. |
+| 6 · Recovery | **Established** [H](references.md#recovery). Self-report can respond to load when common objective measures do not. This does not validate a diagnostic cutoff. | Persistent fatigue outweighs completed boxes or a green score. Ease and check again. An isolated noisy metric with good execution merits context before a major change. |
+| 7 · Durability | **Conditional** [I](references.md#durability). Performance capacity can change after accumulated work. There is no single field test that identifies why. | Match prior work, terrain, conditions and fueling before comparing fresh and late efforts. If fresh work holds and only late work fades, investigate durability before increasing fresh targets. |
+| 8 · Strength | **Conditional** [J, K](references.md#strength). Strength work can support cycling performance. Concurrent work can attenuate explosive gains in some settings. | Preserve agreed strength, place it away from priority work when fatigue carries over, and start conservatively. Check soreness and next-ride quality. No universal lift load or compulsory gym schedule. |
+
+### Maintenance
+
+For each revision, search cycling or endurance training with the domain and outcome, including null and adverse findings. Check the newest syntheses against direct comparisons. Record design, population, comparator, outcomes, limitations, review date and what would change a rule. Resolve discrepancies before raising confidence. Update the relevant note, its version and at least one fictional decision case together. Keep private athlete history outside the review.
