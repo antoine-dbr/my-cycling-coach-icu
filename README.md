@@ -4,7 +4,7 @@
 
 My Cycling Coach uses your private Intervals.icu records and one versioned coaching skill from GitHub. It’s built for club riders balancing group rides, indoor races, strength work and long days in the hills. You can use it in chat or schedule check-ins. There’s no code to run or coaching engine to paste into Intervals.icu.
 
-**Coach v4.1 is available.** A scheduled ChatGPT task successfully retrieved the earlier v4.0 skill from GitHub. That test covered the public file only. We’re still evaluating how reliably scheduled check-ins read training data and follow up over time.
+**Coach v4.2 can offer updates during an ordinary coaching chat.** A scheduled ChatGPT task successfully retrieved the earlier v4.0 skill from GitHub. That test covered the public file only. We’re still evaluating how reliably scheduled check-ins read training data and follow up over time.
 
 [Set up your coach](#set-up-your-coach) · [How privacy works](#your-training-stays-out-of-github) · [Try a fictional ride](#try-the-coach-in-three-minutes)
 
@@ -35,16 +35,16 @@ Keep personal details in an **Athlete profile** note in Intervals.icu. For examp
 3. **Paste this prompt into a chat** called **My Cycling Coach**. Use the same prompt for your first session and whenever you start a new chat.
 
 ```text
-Load My Cycling Coach v4.1 from this exact GitHub commit before reading private data.
-https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/5b0a727a0b7646ecaecde5537f029898c88f3125/skills/cycling-coach/SKILL.md
-Use the GitHub file connector or the exact raw URL. Require all three v4.1 sections in order, end markers 4d6500b1f07b, e54c55878157, 54b905310129 and the final line “End cycling-coach v4.1”. If the file is incomplete, mismatched or unavailable, explain why and stop. Never send my data to GitHub or save the skill to Intervals.icu.
+Load My Cycling Coach v4.2 from this exact GitHub commit before reading private data.
+https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/7166cfd6c3a1fe3b5b50656fa71c6a14e0740b58/skills/cycling-coach/SKILL.md
+Use the GitHub file connector or the exact raw URL. Require all three v4.2 sections in order, end markers 3f90aaca4324, 109d24cc17c2, 45c02ccfa2c7 and the final line “End cycling-coach v4.2”. If the file is incomplete, mismatched or unavailable, explain why and stop. Never send my data to GitHub or save the skill to Intervals.icu.
 
 Keep this check read-only. Read my Intervals.icu Coaching file in full, resolving Athlete profile first if present. Keep personal details in Athlete profile and use neutral keys in other notes. If I have a brief, resume my block from the latest applicable Coaching journal and recent training. Tell me what to do next, why and when to reassess. Otherwise ask one question at a time about my goals, availability and commitments, then draft my personal notes for review.
 ```
 
 **New rider?** Review the draft in the same chat. When you’re ready, approve the specific notes you want saved in your Intervals.icu library’s **Coaching file** folder. The [longer interview](onboarding-prompt.md) is optional. You can add [starter workouts](examples/workouts.md) to your library later.
 
-**Returning rider?** Check the coach’s next recommendation against your calendar. If there’s no journal yet, the coach can suggest a provisional next step from recent training.
+**Returning rider?** On your first review and once a week after that, the coach checks for a newer release. If it finds one, it explains the change and asks whether to update this chat and your existing daily or weekly check-ins. You can say “yes”, choose just the chat, or say “later”. Chats on v4.1 or earlier need the [one-time update message](install.md#update-an-installed-engine) to get this behavior. Check the coach’s next recommendation against your calendar. If there’s no journal yet, the coach can suggest a provisional next step from recent training.
 
 **Upgrading from v2 or v3?** Leave your existing notes in place. [Migrate without copying files](install.md#migrate-from-v2-or-v3) · [Upgrade or roll back](install.md#update-an-installed-engine)
 
