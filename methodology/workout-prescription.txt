@@ -1,6 +1,6 @@
-Workout prescription methodology v3.0
+Workout prescription methodology v4.0
 
-Shared defaults for the Cycling coach engine. Keep rider preferences and history outside this note. Use Training science principles for the block and readiness decision.
+Shared defaults for the Cycling coach engine. Keep rider preferences and history outside this skill. Use Training science principles for the block and readiness decision.
 
 Choose the session
 

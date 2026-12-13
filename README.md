@@ -1,6 +1,6 @@
 # My Cycling Coach iCU
 
-Turn your Intervals.icu training log into a cycling coach you can talk to. Your assistant reads your rides and coaching notes to review a race, plan a training week or decide when to ease off. No installation required.
+Turn your Intervals.icu training log into a cycling coach you can talk to. Your assistant reads one versioned coaching skill from GitHub and uses your private training records to review a race, plan a week or decide when to ease off. No code or shared Intervals notes required.
 
 ## Try the coach in three minutes
 
@@ -21,6 +21,7 @@ Keep personal details in an **Athlete profile** note in Intervals.icu. For examp
 - An **Intervals.icu Supporter account**.
 - A **cycling power meter** (or a smart trainer that measures power) and a current cycling FTP in Intervals.icu. Cycling power targets use **% of FTP**.
 - An **AI assistant that supports the official Intervals.icu MCP connector**, such as Claude, ChatGPT, or Gemini. [Connect your assistant](https://www.intervals.icu/connector/)
+- **Access to a complete GitHub file** in your assistant via the GitHub connector or raw HTTPS. Scheduled runs need their own [access test](install.md#test-a-scheduler).
 - **Optional:** Save a few workouts in your Intervals.icu library so the coach can prescribe them as written or adapt them to your goals and available time. [Starter workouts](examples/workouts.md)
 
 ## Who it’s for
@@ -33,38 +34,31 @@ This setup doesn’t provide a fixed, event-specific training plan. If your prio
 
 ## Set up your coach
 
-**Quick start** · Connect [Intervals.icu](https://www.intervals.icu/connector/) and paste this into your assistant. If it can't open GitHub links, [copy the setup prompt directly](install.md).
+Connect [Intervals.icu](https://www.intervals.icu/connector/) and send this to your assistant. Keep this prompt for new chats. It selects one reviewed revision, even when the project changes later.
 
 ```text
-Help me set up My Cycling Coach from https://github.com/antoine-dbr/my-cycling-coach-icu/blob/main/install.md. Use the first setup block. Start with my existing Intervals.icu notes, ask only for missing preferences and show me what would change. Keep personal details in Athlete profile and use neutral keys in my rules. Never send my notes or training data to GitHub. Leave my calendar and schedules alone.
+Use My Cycling Coach v4.0 at https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/b00b322cfe5ed16289ecc2337fa9b31e89cf726b/skills/cycling-coach/SKILL.md with my private Intervals.icu notes. Use GitHub file access or the exact raw URL before private reads. Require all three v4.0 sections, end markers 907589e7770c, f8f56f4a5d05, b18701732688 and the final line “End cycling-coach v4.0”. Stop if incomplete or unavailable. Never send my data to GitHub or save the skill to Intervals. Resume my block or onboard me if needed. Keep this read-only.
 ```
 
-Already installed? Paste this into your connected coach.
-
-```text
-Guide me through the read-only update block in https://github.com/antoine-dbr/my-cycling-coach-icu/blob/main/install.md. Compare all three shared notes at one commit before I paste anything. Protect my personal notes, check capacity, show differences and verify everything after I reply done. Never send my data to GitHub. Leave my calendar and schedules alone. If retrieval fails ask me to paste the update block and three sources.
-```
-
-**Upgrading from v2** takes two additional note slots. [Download the offline helper](copy-engine.html) with **Download raw file** and open locally. Copy each changed plain-text note into **Library → Coaching file**. Save the engine last. [Setup, verification and rollback](install.md#update-an-installed-engine)
+**Already using v2 or v3?** Leave your existing notes alone. [Migrate without copying files](install.md#migrate-from-v2-or-v3) · [Verify access](install.md#test-a-scheduler) · [Upgrade or roll back](install.md#update-an-installed-engine)
 
 ## What moves with you
 
 | Where | What belongs there | When it changes |
 | --- | --- | --- |
-| [Cycling coach engine](engine.md) in the Coaching file | Shared method for checking data, planning a block and reviewing sessions | When you adopt a reviewed version |
-| [Training science principles](methodology/training-principles.txt) and [Workout prescription methodology](methodology/workout-prescription.txt) | Working assessment, progression decisions and session design | Together with the matching engine |
+| [Public skill](skills/cycling-coach/SKILL.md) on GitHub | Coaching method, assessment, workout design | When you approve a new commit |
 | Athlete profile in Intervals.icu | Private values such as club name, schedule and route limits | When your circumstances change |
 | Personal brief and optional companion notes | Goals, coaching rules, preferred feedback and references to profile keys | When you approve a lasting change |
 | [Coaching journal](examples/coaching-journal.md) on the calendar | One entry per week, up to 2,000 characters. The coach reads the latest relevant entry from the past six weeks. | When you approve a weekly handoff |
 | Assistant's scheduler | Daily and weekly prompts, timezone and timing | When you change tasks or move to another assistant |
 
-Once installed, coaching works from Intervals.icu without GitHub access. Install the updated task prompts once if you used the earlier templates. They read the installed engine on each run. If a release changes a task prompt itself, update that task separately. To try another assistant, [resume from the calendar](install.md#switch-assistants).
+Switch assistants by connecting Intervals and reusing the pinned prompt. GitHub receives only a public file request. The assistant uses your private records separately. On failure the coach reports the gap and stops. It never installs a backup in Intervals. [How the release works](docs/distribution.md)
 
 ## Detailed setup and optional schedules
 
 1. **Check your ride data.** Open a recent ride in Intervals.icu and confirm it came directly from a connected source such as Garmin Connect or Zwift. This coach can’t use Strava API data for training analytics under Strava’s terms. [Intervals.icu settings](https://intervals.icu/settings) · [Strava API Policy](https://www.strava.com/legal/api_policy)
 2. **Connect your assistant.** Follow the official setup for your assistant, sign in, and ask “Summarize the latest ride.” Check the answer against your calendar. [Connector guide](https://www.intervals.icu/connector/)
-3. **Write your brief.** Start a chat called **My Cycling Coach** and paste the onboarding prompt. Answer the questions, choose any useful companion notes, edit the drafts, then approve the named notes for saving in your Intervals.icu library’s **Coaching file** folder. Pin the chat so it’s easy to get back to after a ride. [Copy the onboarding prompt](onboarding-prompt.md)
+3. **For new riders, write your brief.** Start a chat called **My Cycling Coach** and paste the onboarding prompt. Answer the questions, choose any useful companion notes, edit the drafts, then approve the named notes for saving in your Intervals.icu library’s **Coaching file** folder. Pin the chat so it’s easy to get back to after a ride. [Copy the onboarding prompt](onboarding-prompt.md)
 4. **Schedule the weekly review.** Pick a time when you usually know what next week looks like. The coach reviews your rides and drafts a week for you to approve. [Set up the weekly automation](weekly-automation.md)
 5. **Optional daily check-in.** Pick a time that fits your routine. The coach compares planned and completed training, proposes adjustments when sessions are missed or materially easier or harder than intended, and finds new slots for missed non-negotiable sessions where feasible. It also asks for missing perceived exertion (RPE) ratings. [Set up the daily check-in](daily-automation.md)
 
@@ -121,7 +115,7 @@ Open **My Cycling Coach** and ask about a ride, a race, or the week ahead. Inclu
 
 ## License
 
-Feedback and contributions are welcome. Use fictional examples for reported issues. For a shared change, edit `engine.md` or the plain-text methodology files, bump all three version headings and the engine’s compatibility check together, keep each body within 5,999 characters, refresh `engine.txt` and `copy-engine.html` with `python3 tools/export_engine.py`, rebuild `demo.html` with `python3 tools/export_demo.py` and run the [offline checks and replay](tests/README.md). Keep personal details out of the shared file.
+Feedback and contributions are welcome. Use fictional examples for reported issues. For a shared change, follow the [release instructions](docs/distribution.md#publish-a-reviewable-release) and run the [offline checks](tests/README.md). Keep personal details out of the skill.
 
 You’re welcome to use, copy, fork, adapt, and share this repo. Keep the copyright and license notice with copies or substantial portions you redistribute. [MIT License](LICENSE)
 

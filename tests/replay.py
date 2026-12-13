@@ -49,11 +49,11 @@ def packet(case, journal=""):
     date, mode, evidence = CASES[case]
     if case == "baseline" and journal.strip():
         raise ValueError("The first chat starts without a journal.")
-    engine = "\n".join((ROOT / name).read_text(encoding="utf-8") for name in (
-        "engine.txt", "methodology/training-principles.txt", "methodology/workout-prescription.txt"
-    ))
+    engine = (ROOT / "skills/cycling-coach/SKILL.md").read_text(encoding="utf-8")
     template = (ROOT / f"{mode}-automation.md").read_text(encoding="utf-8")
     prompt = template.split("```text\n", 1)[1].split("\n```", 1)[0]
+    # Omit only the public retrieval step. The verified fixture is supplied below.
+    prompt = prompt.split("\n\n", 1)[1]
     return f"""Offline simulation. No tools, writes or earlier chat context.
 Use only the supplied records. Unreported figures are unavailable.
 Local date {date}. Scheduled {mode} review.

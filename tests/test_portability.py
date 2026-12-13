@@ -1,12 +1,11 @@
 """Validate shipped notes and offline inputs without an assistant or network."""
-from html import unescape
 import re
 import unittest
 
 from fixtures import CASES, SEASONS, load_case
 from rehearsal import JOURNAL_LIMIT, check_brief, check_journal
 from replay import BRIEF, ROOT, packet
-from tools.export_engine import copy_page, notes as shared_notes, plain_text, validate
+from tools.export_engine import SKILL, notes as shared_notes, skill_text, validate
 
 
 class Portability(unittest.TestCase):
@@ -23,26 +22,27 @@ class Portability(unittest.TestCase):
         sample = example.split("## How a new chat", 1)[0]
         body = "\n".join(line[1:].lstrip() for line in sample.splitlines() if line.startswith(">"))
         check_journal(body)
-        for filename in ("engine.txt", "weekly-automation.md"):
+        for filename in (SKILL, "weekly-automation.md"):
             self.assertIn(f"{JOURNAL_LIMIT:,} characters", (ROOT / filename).read_text(encoding="utf-8"))
 
-    def test_offline_copy_page(self):
-        page = (ROOT / "copy-engine.html").read_text(encoding="utf-8")
+    def test_skill_contains_only_release_sources(self):
         bundle = shared_notes()
-        self.assertEqual(page, copy_page(bundle))
-        fields = re.findall(r"<textarea[^>]*>(.*?)</textarea>", page, re.S)
-        self.assertEqual([unescape(field) for field in fields], list(bundle.values()))
-        for name, body in bundle.items():
-            self.assertIn(f'value="{name}"', page)
-            self.assertIn(f"{len(body)} characters", page)
-        bundle["Cycling coach engine"] += "</textarea> &"
-        self.assertIn("&lt;/textarea&gt; &amp;", copy_page(bundle))
+        published = SKILL.read_bytes()
+        self.assertEqual(published, skill_text(bundle).encode())
+        self.assertTrue(published.startswith(b"---\nname: cycling-coach\n"))
+        self.assertIn(published.decode(), packet("race"))
+        self.assertNotIn(b"https://", published)
+
+    def test_skill_is_not_a_library_note(self):
+        bundle = shared_notes()
+        bundle["Cycling coach engine"] += "x" * 6000
+        self.assertIn("x" * 6000, skill_text(bundle))
 
     def test_release_is_atomic(self):
         bundle = shared_notes()
         version = validate(bundle)
         for name, body in bundle.items():
-            for bad in ("", body.replace(version, "v0.0", 1), body + "x" * 6000):
+            for bad in ("", body.replace(version, "v0.0", 1), body.splitlines()[0] + "\n"):
                 with self.assertRaises(ValueError):
                     validate({**bundle, name: bad})
             with self.assertRaises(ValueError):
@@ -50,21 +50,10 @@ class Portability(unittest.TestCase):
             self.assertIn(name, packet("baseline"))
             self.assertIn(body, packet("race"))
 
-    def test_paste_ready_engine(self):
-        source = (ROOT / "engine.md").read_text(encoding="utf-8")
-        body = (ROOT / "engine.txt").read_text(encoding="utf-8")
-        self.assertEqual(body, plain_text(source), "Run python3 tools/export_engine.py")
-        self.assertLessEqual(len(body), 5999)
-        self.assertRegex(body, r"^Cycling coach engine v\d+\.\d+\n")
-        self.assertNotRegex(body, r"(?m)^\s*(?:#|`{3}|[-*] )|\*\*|\]\(")
-        for original, exported in zip(source.splitlines(), body.splitlines(), strict=True):
-            if original != exported:
-                self.assertIn(original, ("# " + exported, "## " + exported))
-
     def test_example_library(self):
         index = (ROOT / "examples/README.md").read_text(encoding="utf-8")
         entries = re.findall(r"^\| (.+?) \| \[.+?\]\((.+?)\) \|", index, re.M)
-        notes = shared_notes()
+        notes = {}
         for name, path in entries:
             self.assertNotIn(name, notes)
             notes[name] = (ROOT / "examples" / path).read_text(encoding="utf-8")
@@ -76,7 +65,7 @@ class Portability(unittest.TestCase):
                 self.assertTrue(body.strip())
                 self.assertLessEqual(len(body), 5999)
                 self.assertNotIn(".md", body)
-                if name != "Cycling coaching brief" and name not in shared_notes():
+                if name != "Cycling coaching brief":
                     self.assertIn(name, core)
         for target in re.findall(r"^.*?\bRead (.*?) for ", core, re.M):
             self.assertIn(target, notes)
@@ -90,7 +79,8 @@ class Portability(unittest.TestCase):
             self.assertEqual(len(blocks), 1)
             self.assertIn("Cycling coach engine", blocks[0])
             self.assertIn("read-only", blocks[0])
-            self.assertNotIn("github.com", blocks[0])
+            self.assertIn("raw.githubusercontent.com", blocks[0])
+            self.assertNotIn("raw.githubusercontent.com", packet("race"))
 
     def test_fresh_chat_has_no_previous_telemetry(self):
         check_brief(BRIEF)

@@ -1,0 +1,83 @@
+"""GitHub loader contract. Exercise failure cases without network or athlete data."""
+from hashlib import sha256
+from io import BytesIO
+import json
+import re
+import unittest
+from unittest.mock import patch
+
+from tools.check_release import ROOT, SKILL_PATH, check, fetch, release_url
+from tools.export_engine import FILES, notes, validate
+
+
+PIN = json.loads((ROOT / "release.json").read_text(encoding="utf-8"))
+RAW = (ROOT / SKILL_PATH).read_bytes()
+STAMPS = [sha256(body.encode()).hexdigest()[:12] for body in notes().values()]
+
+
+def prompts(name):
+    page = (ROOT / name).read_text(encoding="utf-8")
+    return re.findall(r"^```text\n(.*?)\n```", page, re.M | re.S)
+
+
+class Release(unittest.TestCase):
+    def test_pin_matches_generated_skill_and_markers(self):
+        body = check(RAW, PIN)
+        self.assertEqual(validate(notes()), PIN["version"])
+        self.assertEqual(re.findall(r"^# (.+) v\d+\.\d+$", body, re.M), list(FILES))
+        self.assertEqual(re.findall(r"^End section \d/3 · ([0-9a-f]+)$", body, re.M), STAMPS)
+
+    def test_no_floating_or_cross_host_pin(self):
+        for bad in ("main", "HEAD", "abc123", "a" * 40 + "?x", "https://example.org"):
+            with self.assertRaises(ValueError):
+                release_url({**PIN, "commit": bad})
+
+    def test_corruption_and_truncation(self):
+        for bad in (b"", RAW[:-1], RAW + b"\n", RAW.replace(b"v4.0", b"v3.0", 1),
+                    RAW.replace(b"FTP", b"ZZZ", 1), b"<html>Sign in</html>"):
+            with self.assertRaises(ValueError):
+                check(bad, PIN)
+        with self.assertRaises(ValueError):
+            check(RAW, {**PIN, "version": "v1.0"})
+
+    @patch("tools.check_release.build_opener")
+    def test_http_errors_do_not_trigger_other_releases(self, opener):
+        client = opener.return_value
+        for status in (200, 206, 301, 403, 404, 429, 503):
+            response = BytesIO(RAW)
+            response.status = status
+            client.open.return_value = response
+            if status == 200:
+                self.assertEqual(fetch(PIN), RAW.decode())
+            else:
+                with self.assertRaises(ValueError):
+                    fetch(PIN)
+            client.open.assert_called_once_with(release_url(PIN), timeout=20)
+            client.reset_mock()
+        client.open.side_effect = TimeoutError()
+        with self.assertRaises(TimeoutError):
+            fetch(PIN)
+
+    def test_prompts_use_identical_release_before_private_reads(self):
+        setup, probe, expected, update = prompts("install.md")
+        self.assertIn("release.json", update)
+        common = setup.split("\n\n")[0]
+        for filename in ("daily-automation.md", "weekly-automation.md"):
+            prompt, = prompts(filename)
+            self.assertEqual(prompt.split("\n\n")[0], common)
+            self.assertNotIn("If no engine is installed", prompt)
+            self.assertNotIn("v3.", prompt)
+            self.assertNotIn("# Cycling coach engine", prompt)
+            self.assertIn("read-only", prompt)
+        self.assertIn(PIN["sha256"], common)
+        self.assertIn("report it and stop", common)
+        self.assertIn("Never send personal data", common)
+        for text in (setup, prompts("README.md")[0], probe):
+            self.assertEqual(text.count(release_url(PIN)), 1)
+        for stamp in STAMPS:
+            self.assertIn(stamp, common)
+            self.assertIn(stamp, prompts("README.md")[0])
+            self.assertNotIn(stamp, probe)
+        self.assertEqual(expected.splitlines(), [
+            line for line in RAW.decode().splitlines() if line.startswith("End ")
+        ])
