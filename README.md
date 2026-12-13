@@ -4,7 +4,7 @@
 
 My Cycling Coach uses your private Intervals.icu records and one versioned coaching skill from GitHub. It’s built for club riders balancing group rides, indoor races, strength work and long days in the hills. You can use it in chat or schedule check-ins. There’s no code to run or coaching engine to paste into Intervals.icu.
 
-**Coach v4.0 is being piloted in daily training.** A scheduled ChatGPT task successfully retrieved the complete skill from GitHub. That test covered the public file only. We’re still evaluating how reliably scheduled check-ins read training data and follow up over time.
+**Coach v4.1 is available.** A scheduled ChatGPT task successfully retrieved the earlier v4.0 skill from GitHub. That test covered the public file only. We’re still evaluating how reliably scheduled check-ins read training data and follow up over time.
 
 [Set up your coach](#set-up-your-coach) · [How privacy works](#your-training-stays-out-of-github) · [Try a fictional ride](#try-the-coach-in-three-minutes)
 
@@ -35,9 +35,9 @@ Keep personal details in an **Athlete profile** note in Intervals.icu. For examp
 3. **Paste this prompt into a chat** called **My Cycling Coach**. Use the same prompt for your first session and whenever you start a new chat.
 
 ```text
-Load My Cycling Coach v4.0 from this exact GitHub commit before reading private data.
-https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/b00b322cfe5ed16289ecc2337fa9b31e89cf726b/skills/cycling-coach/SKILL.md
-Use the GitHub file connector or the exact raw URL. Require all three v4.0 sections in order, end markers 907589e7770c, f8f56f4a5d05, b18701732688 and the final line “End cycling-coach v4.0”. If the file is incomplete, mismatched or unavailable, explain why and stop. Never send my data to GitHub or save the skill to Intervals.icu.
+Load My Cycling Coach v4.1 from this exact GitHub commit before reading private data.
+https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/5b0a727a0b7646ecaecde5537f029898c88f3125/skills/cycling-coach/SKILL.md
+Use the GitHub file connector or the exact raw URL. Require all three v4.1 sections in order, end markers 4d6500b1f07b, e54c55878157, 54b905310129 and the final line “End cycling-coach v4.1”. If the file is incomplete, mismatched or unavailable, explain why and stop. Never send my data to GitHub or save the skill to Intervals.icu.
 
 Keep this check read-only. Read my Intervals.icu Coaching file in full, resolving Athlete profile first if present. Keep personal details in Athlete profile and use neutral keys in other notes. If I have a brief, resume my block from the latest applicable Coaching journal and recent training. Tell me what to do next, why and when to reassess. Otherwise ask one question at a time about my goals, availability and commitments, then draft my personal notes for review.
 ```

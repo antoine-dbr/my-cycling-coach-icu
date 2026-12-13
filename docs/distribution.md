@@ -21,9 +21,13 @@ These are design comparisons. They do not establish support for any particular s
 - On failure stop before private reads, report the failed step and skip advice. Never silently fall back to an older library copy, the current main branch or an unverified cache. A rider can explicitly choose a preverified host installation of the identical version. No engine text goes in the Coaching file.
 - Every scheduler needs its own [public-only access test](../install.md#test-a-scheduler). A successful probe establishes access for that run. It does not prove the assistant can see Intervals, will follow every instruction or will always reach GitHub.
 
+## Retrieval checks for v4.1
+
+Five HTTPS reads of the pinned skill matched the 19,408 bytes and SHA-256 in the [manifest](../release.json). The GitHub file connector also returned the same Git blob as the generated skill. Scheduled access to this revision is unverified.
+
 ## Retrieval checks for v4.0
 
-On December 13, 2026 the [pinned file](https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/b00b322cfe5ed16289ecc2337fa9b31e89cf726b/skills/cycling-coach/SKILL.md) measured 17,857 UTF-8 bytes. The [manifest](../release.json) records the SHA-256. These are short checks from a single environment. They do not measure uptime.
+On December 13, 2026 the [pinned file](https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/b00b322cfe5ed16289ecc2337fa9b31e89cf726b/skills/cycling-coach/SKILL.md) measured 17,857 UTF-8 bytes. The [v4.0 manifest](https://github.com/antoine-dbr/my-cycling-coach-icu/blob/d1435e18ba07df5ac8555a8bdcbab6241c6192a0/release.json) records its SHA-256. These are short checks from a single environment. They do not measure uptime.
 
 | Surface | Observation | Limit |
 | --- | --- | --- |

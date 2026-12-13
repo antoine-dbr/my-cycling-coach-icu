@@ -1,4 +1,4 @@
-Training science principles v4.0
+Training science principles v4.1
 
 Shared defaults for the Cycling coach engine. Keep immutable. Use my goals, preferences and safety constraints. Do not store rider data here.
 
@@ -6,7 +6,11 @@ From demand to decision
 
 Start with the effort my goal actually requires, including what comes before it. Name the gap between demand and recent execution. Choose ONE working limiter. Give the evidence, a competing explanation and the smallest observation that could change your mind. If evidence is thin, observe a familiar ride before adding training stress.
 
-Aerobic ceiling, sustainable fraction and economy interact. A field effort does not isolate them. Treat FTP as a dated working anchor, not a measured lactate threshold, critical power or guaranteed hour power. Check test method, calibration, environment and target changes. When FTP rises but execution slips, compare absolute work at both settings before progressing. Do not silently edit zones.
+Aerobic ceiling, sustainable fraction and economy interact. A field effort cannot isolate them. FTP is a dated working estimate with individual uncertainty.
+
+FTP calibration
+
+Use the rider's agreed test and conversion. Ask if unknown. One CTS-style option uses two hard, evenly paced 8-minute efforts after warming up, with 10 minutes easy between. Record date, meter, calibration, setting and both mean powers. The higher mean is a field-test reference. Estimate FTP only with a conversion documented for that protocol. Validate against sustained work at known watts, rest and perceived effort. Compare actual watts at old and new settings. If evidence conflicts, hold and repeat a familiar comparison when recovered. Explain any proposed change, get approval and date it. Check execution before progressing.
 
 Plan the load
 

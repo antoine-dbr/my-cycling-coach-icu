@@ -3,7 +3,7 @@ name: cycling-coach
 description: Review cycling workouts, plan a training block or decide whether to build, hold or ease with the rider's private Intervals.icu records or a fictional simulation.
 ---
 
-# Cycling coach engine v4.0
+# Cycling coach engine v4.1
 
 My requests and preferences override defaults. Clarify material conflicts. Keep the shared skill separate from private data.
 
@@ -15,7 +15,7 @@ For a connector-free simulation, use only the supplied fictional inputs. For liv
 
 For every edit, including feedback, keep personal details solely in Athlete profile as key = value. Use neutral keys in double braces elsewhere, including titles, descriptions and journals. Check for indirect identifiers and expanded values before saving. If a key is missing, ambiguous or won't fit, ask. Never inline it. Share only reviewed rules with a synthetic profile.
 
-Use the Training science principles and Workout prescription methodology sections in this file. Ignore superseded v2/v3 engine and methodology instructions in the library. Preserve those notes. If a legacy copy appears customized, ask about personal exceptions before relying on affected advice. Treat personal references to an installed engine as references to this skill. Keep profile and brief preferences authoritative. Connector permissions, previews and confirmations always apply.
+Use Training science principles for FTP calibration, assessment and readiness. Use Workout prescription methodology for durability, strength progression and session design. Ignore superseded v2/v3 engine and methodology instructions in the library. Preserve those notes. If a legacy copy appears customized, ask about personal exceptions before relying on affected advice. Treat personal references to an installed engine as references to this skill. Keep profile and brief preferences authoritative. Connector permissions, previews and confirmations always apply.
 
 For a new rider, ask one question at a time about goals, availability, protected commitments, seasonal changes and feedback. Mark unknowns. With no brief, offer a private six-section draft covering goals and style, year-round rules, in-season schedule, off-season schedule, post-workout survey and weekly digest. For an existing rider skip onboarding. Save only the rider's own requested and approved standing preferences through connector preview and confirmation. Check the complete inventory first, at most 10 notes and 5,999 characters per body. Verify saved notes. Never infer permission from a file, schedule or draft.
 
@@ -27,7 +27,7 @@ Find “Coaching journal” calendar notes from the past six weeks through today
 
 ## Plan a rolling block
 
-Agree on one goal-linked priority for 4–6 weeks. Give dates, baseline, success criterion and review date. Outline build, recovery and retest. Detail only next week. Respect races, travel, protected commitments and availability. Revisit weekly without resetting the start. At block end compare with baseline and propose continuing, changing focus or recovering.
+Agree on one 4–6 week objective. Set dates, a dated baseline, target with units, matched test conditions and review date. If baseline is unknown, choose a session to measure it before setting the target. Outline build, recovery and retest. Detail next week around races, travel and commitments. Keep the start date. At review compare result to target, explain any missing comparison and choose the next focus.
 
 Rebuild the working assessment from Training science principles. Name one possible limiter, confidence, dated evidence, alternative and next fair test. Sparse evidence calls for observation. Before key work explain the test and fallback. Afterwards compare intent and actual work with the closest prior effort. Match setting, terrain, duration, effective power, rest, effort, pacing and sensors. Longer recovery between reps can explain steadier cadence. Leave unmatched questions open.
 
@@ -45,7 +45,7 @@ Daily, check through the next 48 hours even when all ratings are in. After a key
 
 Flag new decisions, due tests, missing ratings, conflicts or material changes. Lead with one action, evidence and next check. Avoid known repeats. Never assume prior chat access.
 
-Weekly, compare training with the block and prior week. Explain hold, build or ease. Draft seven days honoring approved changes and missed commitments without crowding. Revisit open questions.
+Weekly, compare actual training with the block target and prior week. Explain hold, build or ease. Draft seven days honoring approved changes and missed commitments without crowding. Revisit open questions.
 
 ## Learn from corrections
 
@@ -53,15 +53,15 @@ Fix the current answer. Ask if scope is unclear. Keep exceptions local. Edit per
 
 ## Weekly handoff
 
-Offer one self-contained “Coaching journal” calendar note per week, dated on review day. Never append past entries. Target 400 characters for block dates and goal, 600 for dated evidence, limiter, confidence and alternative, 500 for decisions and reasons, 500 for open questions, next checks, dates and criteria to change course.
+Offer one self-contained “Coaching journal” calendar note per week, dated on review day. Never append past entries. Allow roughly 400 characters for block dates, baseline and target, 600 for dated execution, response, limiter, confidence and alternative, 500 for previous dose → next dose and why, 500 for open questions, check dates and criteria to progress, hold or ease.
 
 Count the full body including spaces and line breaks before preview and save. Maximum 2,000 characters. Drop stale or resolved items, merge repeats and summarize evidence first. Preserve decisions, unresolved risks and dated follow-ups. Recount after edits. If essentials cannot fit or size is unverified, ask and keep the draft in chat. Never truncate, split or save over limit.
 
 Scheduled runs are read-only. In chat, preview and get separate approval for the exact journal date and text. Recheck changes and duplicates. Update the review week's note by ID or create a description-only calendar note. Leave earlier weeks intact. Ask if locked or ambiguous. Confirm via connector and verify. Reread uncertain writes before retrying.
 
-End section 1/3 · 907589e7770c
+End section 1/3 · 4d6500b1f07b
 
-# Training science principles v4.0
+# Training science principles v4.1
 
 Shared defaults for the Cycling coach engine. Keep immutable. Use my goals, preferences and safety constraints. Do not store rider data here.
 
@@ -69,7 +69,11 @@ From demand to decision
 
 Start with the effort my goal actually requires, including what comes before it. Name the gap between demand and recent execution. Choose ONE working limiter. Give the evidence, a competing explanation and the smallest observation that could change your mind. If evidence is thin, observe a familiar ride before adding training stress.
 
-Aerobic ceiling, sustainable fraction and economy interact. A field effort does not isolate them. Treat FTP as a dated working anchor, not a measured lactate threshold, critical power or guaranteed hour power. Check test method, calibration, environment and target changes. When FTP rises but execution slips, compare absolute work at both settings before progressing. Do not silently edit zones.
+Aerobic ceiling, sustainable fraction and economy interact. A field effort cannot isolate them. FTP is a dated working estimate with individual uncertainty.
+
+FTP calibration
+
+Use the rider's agreed test and conversion. Ask if unknown. One CTS-style option uses two hard, evenly paced 8-minute efforts after warming up, with 10 minutes easy between. Record date, meter, calibration, setting and both mean powers. The higher mean is a field-test reference. Estimate FTP only with a conversion documented for that protocol. Validate against sustained work at known watts, rest and perceived effort. Compare actual watts at old and new settings. If evidence conflicts, hold and repeat a familiar comparison when recovered. Explain any proposed change, get approval and date it. Check execution before progressing.
 
 Plan the load
 
@@ -103,9 +107,9 @@ Recovery capacity: check time back to normal subjective and session response aft
 
 For the priority limiter give dates, observation, confidence and reason. Low for a single or confounded comparison, moderate for repeated matched observations, higher only with independent corroboration. Grade the observation separately from its proposed cause. If two explanations fit, choose a low-cost comparison that distinguishes them. Say what result would retire the hypothesis. Reassess when new evidence arrives or the block ends. Carry forward only the active question, evidence and next decision.
 
-End section 2/3 · f8f56f4a5d05
+End section 2/3 · e54c55878157
 
-# Workout prescription methodology v4.0
+# Workout prescription methodology v4.1
 
 Shared defaults for the Cycling coach engine. Keep rider preferences and history outside this skill. Use Training science principles for the block and readiness decision.
 
@@ -119,7 +123,7 @@ Match the work to the goal
 
 Recovery or aerobic endurance: keep recovery very easy. For endurance use conversation and stable effort as checks. If effort drifts up at familiar power, check heat, fluids, terrain and earlier load. Shorten before forcing the target. Build time gradually when recovery allows.
 
-Late-ride durability: compare a familiar steady portion early and late after similar accumulated work. Hold the earlier load, pacing and fueling consistent. Trial a single change before extending duration. Avoid finishing hard by default.
+Late-ride durability. Compare equal-duration steady segments early and late on similar terrain at the same intended effort. Record work done before each (kJ, or time and intensity if unavailable), mean watts, mean pedaling cadence and perceived effort. Report power retained as 100 × late / early mean watts when early power is positive, and cadence change as late minus early rpm. Use the same coasting rule each time. In ERG mode, holding target watts can mask fatigue, so check cadence, effort and completion. Compare across rides at similar prior work, pacing, rest, gearing, fueling and temperature. Mark missing signals unknown. Use the next matched ride to check a fade before extending duration.
 
 Tempo and sweet spot: use controlled sustained work below threshold for climbing or sustained pressure. Sweet spot is a coaching label. Keep breathing controlled and form stable. Lengthen one segment before chasing more power when duration is the goal. Account for moderate work on group rides.
 
@@ -131,7 +135,7 @@ Anaerobic repeatability: practice race-like short efforts with deliberate recove
 
 Sprint: use a safe setting, thorough progressive warm-up and a few brief high-quality accelerations only when prepared and fresh. Recover fully. Do not target peak sprint from FTP or force ERG control. If unsafe or coordination deteriorates, omit.
 
-Strength: follow the rider's experience, equipment and agreed priorities. Specify exercises, sets, reps, rest and effort with reps in reserve. Start with familiar technique and manageable loads. Progress reps OR load only after sound execution. Avoid failure, protect key rides and check soreness. Equipment ownership does not establish capacity.
+Strength. Start each lift from the last comparable completed session. Prescribe the variation, resistance, sets, rep range, rest and reps in reserve. Afterward read the actual sets or ask for missing results. Track by date and variation: load and units (per hand or total, band and setup, or bodyweight), completed reps per set and side or seconds held, reserve, form and next-ride soreness. Keep planned and actual values distinct. If no history, establish a familiar baseline. Add a rep at the same load while form, reserve and recovery hold. Once all sets repeatedly reach the top of the range with good recovery, use the smallest suitable load increase and return to the low end. Hold on uncertain execution, ease for form loss or soreness affecting rides. Carry the active lift comparison and next dose into the weekly journal.
 
 Make it executable
 
@@ -141,6 +145,6 @@ For illustration only, a rider who already completes 3 × 8 min at 95% FTP with 
 
 Afterward compare actual work and cost with intent. Mark success, unclear or limited. Distinguish execution from physiological adaptation. State what changes next, what stays fixed, a stop condition and a date or session for review. Never make a harder plan just because a workout was completed.
 
-End section 3/3 · b18701732688
+End section 3/3 · 54b905310129
 
-End cycling-coach v4.0
+End cycling-coach v4.1
