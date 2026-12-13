@@ -1,12 +1,24 @@
 # My Cycling Coach iCU
 
-Turn your Intervals.icu training log into a cycling coach you can talk to. Your assistant reads one versioned coaching skill from GitHub and uses your private training records to review a race, plan a week or decide when to ease off. No code or shared Intervals notes required.
+**Does tomorrow’s workout still make sense after today’s ride?** Ask your AI assistant to compare what you planned with what you did, check how you’re recovering and suggest what to keep or change.
 
-## Try the coach in three minutes
+My Cycling Coach uses your private Intervals.icu records and one versioned coaching skill from GitHub. It’s built for club riders balancing group rides, indoor races, strength work and long days in the hills. You can use it in chat or schedule check-ins. There’s no code to run or coaching engine to paste into Intervals.icu.
 
-[Download the offline demo](demo.html) using **Download raw file**, then open it in a browser. Change the rests between climbs and watch the decision change. The nine fictional cases include scripted answers and a copy button to try each ride with your own assistant. No Intervals.icu account is needed for the demo.
+**Coach v4.0 is being piloted in daily training.** A scheduled ChatGPT task successfully retrieved the complete skill from GitHub. That test covered the public file only. We’re still evaluating how reliably scheduled check-ins read training data and follow up over time.
 
-[Presenter guide](demo/README.md) · [Working athlete assessment](methodology/assessment.md) · [Training science and its limits](science/README.md)
+[Set up your coach](#set-up-your-coach) · [How privacy works](#your-training-stays-out-of-github) · [Try a fictional ride](#try-the-coach-in-three-minutes)
+
+## How the coach adjusts your training
+
+- **After a ride**, the coach compares your key efforts with the plan using power, cadence, perceived effort and recovery. If a recording is missing, it asks what happened before assuming you skipped a session.
+- **Between workouts**, the daily check-in looks 48 hours ahead. If a group ride was harder than expected, the coach can suggest an easier day, protect a strength session and say when to reassess.
+- **Each week**, the coach recommends whether to build, hold or ease off. It plans one week at a time within a four-to-six-week block. A short journal entry records what to check next so a new chat can pick up where you left off.
+
+For example, suppose your cadence held steadier on the last of three climbs, but you rested longer between efforts. Did your endurance improve? The longer rests could explain the difference. The coach would hold the workload steady and suggest repeating the original rests when fresh. If you can repeat the improvement and recover well, it might lengthen one climb while keeping power the same.
+
+[See the journal for this example](examples/coaching-journal.md) · [How the coach assesses a rider](methodology/assessment.md) · [Training science and its limits](science/README.md)
+
+The coach supports year-round training. If your main goal is to peak for a specific race, use a dedicated plan with a progression and taper timed to that event.
 
 ## Your training stays out of GitHub
 
@@ -16,31 +28,34 @@ Keep personal details in an **Athlete profile** note in Intervals.icu. For examp
 
 **Sharing is optional.** Keep your real profile, ride exports, journal and chat transcripts out of commits and GitHub issues. If you want to share your rules, [make a copy with a fictional profile](sharing.md) and check it for identifying details such as routes and schedules. [See a worked example](examples/shareable/README.md).
 
-## Requirements
-
-- An **Intervals.icu Supporter account**.
-- A **cycling power meter** (or a smart trainer that measures power) and a current cycling FTP in Intervals.icu. Cycling power targets use **% of FTP**.
-- An **AI assistant that supports the official Intervals.icu MCP connector**, such as Claude, ChatGPT, or Gemini. [Connect your assistant](https://www.intervals.icu/connector/)
-- **Access to a complete GitHub file** in your assistant via the GitHub connector or raw HTTPS. Scheduled runs need their own [access test](install.md#test-a-scheduler).
-- **Optional:** Save a few workouts in your Intervals.icu library so the coach can prescribe them as written or adapt them to your goals and available time. [Starter workouts](examples/workouts.md)
-
-## Who it’s for
-
-For all-round club riders who train for year-round fitness. You know the basics of interval training and have a routine that works. You want to stay with the fast group on Saturday, climb well late in a long ride, and fit in the occasional indoor race. The coach helps you decide what to keep or change as the week unfolds.
-
-## What it’s not
-
-This setup doesn’t provide a fixed, event-specific training plan. If your priority is arriving at one race on a precise date in peak form, look for a plan built backward from that event, with a progression and taper to match.
-
 ## Set up your coach
 
-Connect [Intervals.icu](https://www.intervals.icu/connector/) and send this to your assistant. Keep this prompt for new chats. It selects one reviewed revision, even when the project changes later.
+1. **Check your data.** You’ll need an Intervals.icu Supporter account, a power meter or smart trainer that measures power, and a current cycling functional threshold power (FTP) setting. The coach prescribes power as a percentage of FTP. Open a recent ride and check that it synced directly from a source such as Garmin Connect or Zwift. The coach can’t use Strava API data for training analytics under [Strava’s API policy](https://www.strava.com/legal/api_policy). [Check your sources](https://intervals.icu/settings).
+2. **Connect your assistant** using the [official Intervals.icu MCP connector](https://www.intervals.icu/connector/). Your assistant also needs to be able to read a complete file through the GitHub connector or a raw HTTPS link.
+3. **Paste this prompt into a chat** called **My Cycling Coach**. Use the same prompt for your first session and whenever you start a new chat.
 
 ```text
-Use My Cycling Coach v4.0 at https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/b00b322cfe5ed16289ecc2337fa9b31e89cf726b/skills/cycling-coach/SKILL.md with my private Intervals.icu notes. Use GitHub file access or the exact raw URL before private reads. Require all three v4.0 sections, end markers 907589e7770c, f8f56f4a5d05, b18701732688 and the final line “End cycling-coach v4.0”. Stop if incomplete or unavailable. Never send my data to GitHub or save the skill to Intervals. Resume my block or onboard me if needed. Keep this read-only.
+Load My Cycling Coach v4.0 from this exact GitHub commit before reading private data.
+https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/b00b322cfe5ed16289ecc2337fa9b31e89cf726b/skills/cycling-coach/SKILL.md
+Use the GitHub file connector or the exact raw URL. Require all three v4.0 sections in order, end markers 907589e7770c, f8f56f4a5d05, b18701732688 and the final line “End cycling-coach v4.0”. If the file is incomplete, mismatched or unavailable, explain why and stop. Never send my data to GitHub or save the skill to Intervals.icu.
+
+Keep this check read-only. Read my Intervals.icu Coaching file in full, resolving Athlete profile first if present. Keep personal details in Athlete profile and use neutral keys in other notes. If I have a brief, resume my block from the latest applicable Coaching journal and recent training. Tell me what to do next, why and when to reassess. Otherwise ask one question at a time about my goals, availability and commitments, then draft my personal notes for review.
 ```
 
-**Already using v2 or v3?** Leave your existing notes alone. [Migrate without copying files](install.md#migrate-from-v2-or-v3) · [Verify access](install.md#test-a-scheduler) · [Upgrade or roll back](install.md#update-an-installed-engine)
+**New rider?** Review the draft in the same chat. When you’re ready, approve the specific notes you want saved in your Intervals.icu library’s **Coaching file** folder. The [longer interview](onboarding-prompt.md) is optional. You can add [starter workouts](examples/workouts.md) to your library later.
+
+**Returning rider?** Check the coach’s next recommendation against your calendar. If there’s no journal yet, the coach can suggest a provisional next step from recent training.
+
+**Upgrading from v2 or v3?** Leave your existing notes in place. [Migrate without copying files](install.md#migrate-from-v2-or-v3) · [Upgrade or roll back](install.md#update-an-installed-engine)
+
+## Optional daily and weekly check-ins
+
+Start with the [one-time scheduler test](install.md#test-a-scheduler). Check the returned lines against the guide, then confirm the scheduler can read Intervals.icu separately. Access in chat doesn’t guarantee access in a scheduled task. If either check fails, keep using chat while you resolve it.
+
+- [Daily effort check-in](daily-automation.md) asks for missing effort ratings and flags changes that could affect your next workout. It can stay quiet when there’s nothing to act on.
+- [Weekly review](weekly-automation.md) compares this week with last week and drafts the next seven days around your availability, recovery and commitments.
+
+Scheduled reviews are read-only. Reply in chat to save ratings or approve changes. Approve the journal entry separately from the training plan. If you already have check-ins, update them in place to avoid duplicates.
 
 ## What moves with you
 
@@ -52,25 +67,11 @@ Use My Cycling Coach v4.0 at https://raw.githubusercontent.com/antoine-dbr/my-cy
 | [Coaching journal](examples/coaching-journal.md) on the calendar | One entry per week, up to 2,000 characters. The coach reads the latest relevant entry from the past six weeks. | When you approve a weekly handoff |
 | Assistant's scheduler | Daily and weekly prompts, timezone and timing | When you change tasks or move to another assistant |
 
-Switch assistants by connecting Intervals and reusing the pinned prompt. GitHub receives only a public file request. The assistant uses your private records separately. On failure the coach reports the gap and stops. It never installs a backup in Intervals. [How the release works](docs/distribution.md)
-
-## Detailed setup and optional schedules
-
-1. **Check your ride data.** Open a recent ride in Intervals.icu and confirm it came directly from a connected source such as Garmin Connect or Zwift. This coach can’t use Strava API data for training analytics under Strava’s terms. [Intervals.icu settings](https://intervals.icu/settings) · [Strava API Policy](https://www.strava.com/legal/api_policy)
-2. **Connect your assistant.** Follow the official setup for your assistant, sign in, and ask “Summarize the latest ride.” Check the answer against your calendar. [Connector guide](https://www.intervals.icu/connector/)
-3. **For new riders, write your brief.** Start a chat called **My Cycling Coach** and paste the onboarding prompt. Answer the questions, choose any useful companion notes, edit the drafts, then approve the named notes for saving in your Intervals.icu library’s **Coaching file** folder. Pin the chat so it’s easy to get back to after a ride. [Copy the onboarding prompt](onboarding-prompt.md)
-4. **Schedule the weekly review.** Pick a time when you usually know what next week looks like. The coach reviews your rides and drafts a week for you to approve. [Set up the weekly automation](weekly-automation.md)
-5. **Optional daily check-in.** Pick a time that fits your routine. The coach compares planned and completed training, proposes adjustments when sessions are missed or materially easier or harder than intended, and finds new slots for missed non-negotiable sessions where feasible. It also asks for missing perceived exertion (RPE) ratings. [Set up the daily check-in](daily-automation.md)
-
-## Ask your coach anytime
-
-Open **My Cycling Coach** whenever you want feedback. After a race, try “Compare the power on those three climbs.” When plans change, ask “Tuesday’s race is off. Could Monday work for intervals?” The weekly automation is optional.
-
-You can tune your coaching rules any time as your training evolves. Try “Keep Thursdays under an hour during race season” or “Lead each review with the one session worth changing.” The weekly digest also asks what worked and what could improve. You can make a one-week adjustment or approve a lasting change to your coaching brief.
+To switch assistants, connect Intervals.icu and reuse the start prompt. Set up schedules separately on the new assistant. The prompt selects a specific version, so a new GitHub release won’t change your coach until you choose to update. If the skill can’t load, the coach stops before reading your private records. [How the release works](docs/distribution.md)
 
 ## Examples
 
-Open **My Cycling Coach** and ask about a ride, a race, or the week ahead. Include the detail that matters for the decision, such as a tired pair of legs or a Saturday group ride you want to keep.
+In **My Cycling Coach**, tell the coach when a change is temporary (“I only have 40 minutes tomorrow”) or lasting (“Keep Thursdays under an hour during race season”). You can review and approve lasting changes to your brief.
 
 **Week in review** · “Compare this week with last week. Which ride tells us the most about whether to build or ease off?”
 
@@ -112,6 +113,12 @@ Open **My Cycling Coach** and ask about a ride, a race, or the week ahead. Inclu
 </details>
 
 [Worked coaching-file example](examples/README.md) · [Workout examples](examples/workouts.md)
+
+## Try the coach in three minutes
+
+[Download the offline demo](demo.html) using **Download raw file**, then open it in a browser. Change the rests between climbs and watch the decision change. The nine fictional cases include scripted answers and a copy button to try each ride with your own assistant. No Intervals.icu account is needed for the demo.
+
+[Presenter guide](demo/README.md)
 
 ## License
 
