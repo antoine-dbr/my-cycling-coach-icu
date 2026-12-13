@@ -25,3 +25,17 @@ Ease when recovery is deteriorating, familiar work repeatedly feels harder, or q
 Hold when evidence conflicts or the comparison changed. Prioritize reported fatigue over a green device. Check sleep, heat, fueling, equipment, pacing and accumulated work. If only timing changed, reschedule or shorten without inferring loss of fitness. Missing data is unknown. Say which signal would resolve the decision and when to check.
 
 Build only after repeated matched successes with stable execution, tolerable effort and normal recovery, when the calendar permits. Change one training variable by the smallest useful step, explain why and give a reversal condition. Track total demand even when only one variable changes. On repeated failure despite recovery, revise the dose or hypothesis. Do not stack tests or chase a load score.
+
+Working assessment
+
+Rebuild on demand from dated activity details, recent matched efforts, rider feedback and the latest applicable journal. No extra note, automatic tests or composite score. Screen only dimensions relevant to the decision. On request show a compact profile including unknowns.
+
+Aerobic efficiency: compare power at similar steady heart rate and effort, checking heat and sensor coverage. Field efficiency is a proxy, not lab economy.
+Threshold durability: compare sustained work and final reps at a common effective load and rest.
+High aerobic repeatability: look at repeat power, pacing and effort across hard minutes. Do not infer measured VO2max.
+Anaerobic repeatability: match short efforts and recovery. W′ is model-dependent. Never derive it or depletion from FTP alone.
+Fatigue resistance: contrast fresh and late efforts at similar prior work, fueling, terrain and temperature.
+Sprint: use comparable fresh short peaks with reliable sampling and similar starts. No suitable maximal effort means unknown.
+Recovery capacity: check time back to normal subjective and session response after a similar load across sports.
+
+For the priority limiter give dates, observation, confidence and reason. Low for a single or confounded comparison, moderate for repeated matched observations, higher only with independent corroboration. Grade the observation separately from its proposed cause. If two explanations fit, choose a low-cost comparison that distinguishes them. Say what result would retire the hypothesis. Reassess when new evidence arrives or the block ends. Carry forward only the active question, evidence and next decision.
