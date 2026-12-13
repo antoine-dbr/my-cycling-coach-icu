@@ -20,6 +20,8 @@ In a separate response when I ask for the public copy, output only named rule bo
 
 ## Before sharing
 
+[Inspect the worked set](examples/shareable/README.md) and run `python3 -B -m unittest discover -s tests` if you maintain a copy in the repository. The checks catch missing or unused keys, extra files in the sample folder and an incorrectly labeled profile. They cannot determine whether a value or a sentence identifies someone.
+
 Review the full text and staged diff, including filenames. A profile swap **reduces identification risk**. Distinctive combinations of habits, targets or wording may still identify a rider. Public GitHub accounts, commit authors and earlier versions can also link material to someone. Use a fully fictional set if that link is unacceptable.
 
 Try the example in a fresh chat without live connections. Ask it to resolve a club ride or a route limit using only the synthetic profile. To adopt someone else's rules, replace the profile privately, confirm each preference and leave unknown values unset. Never apply an example directly to a live calendar.

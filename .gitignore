@@ -1,0 +1,5 @@
+# Private athlete mappings belong in Intervals.icu.
+athlete-profile.md
+athlete-profile.private.*
+*.private.md
+private/

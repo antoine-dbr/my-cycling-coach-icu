@@ -1,5 +1,7 @@
 # A worked coaching file
 
+For rules you can reuse with different private values, see the [separate example with a synthetic athlete profile](shareable/README.md).
+
 This set is adapted from one rider’s coaching documents as of December 2026. Names, location and body-weight details are omitted. Training preferences are retained to show the level of specificity possible; the schedule and prescriptions remain personal examples.
 
 ## Saved notes
