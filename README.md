@@ -21,6 +21,14 @@ This setup doesn’t provide a fixed, event-specific training plan. If your prio
 
 **Quick start or upgrade** · [Copy one setup prompt](install.md) to add the [shared coaching engine](engine.md). Keep your own brief and other notes between versions. The guided interview below is also available if you want a more detailed profile.
 
+Already installed? Paste this into your connected coach.
+
+```text
+Update my Cycling coach engine using https://github.com/antoine-dbr/my-cycling-coach-icu/blob/main/engine.md. Compare the full installed and latest files, show versions and changes, and stop if identical. Flag local edits before replacing anything. Give me one exact copy block for the engine note only. When I say “done”, read it back and verify my personal notes are unchanged. Keep this read-only. If you can't open the link, ask me to paste the source.
+```
+
+[Open the plain text](https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/main/engine.md) · [Update help and rollback](install.md#update-an-installed-engine)
+
 1. **Check your ride data.** Open a recent ride in Intervals.icu and confirm it came directly from a connected source such as Garmin Connect or Zwift. This coach can’t use Strava API data for training analytics under Strava’s terms. [Intervals.icu settings](https://intervals.icu/settings) · [Strava API Policy](https://www.strava.com/legal/api_policy)
 2. **Connect your assistant.** Follow the official setup for your assistant, sign in, and ask “Summarize the latest ride.” Check the answer against your calendar. [Connector guide](https://www.intervals.icu/connector/)
 3. **Write your brief.** Start a chat called **My Cycling Coach** and paste the onboarding prompt. Answer the questions, choose any useful companion notes, edit the drafts, then approve the named notes for saving in your Intervals.icu library’s **Coaching file** folder. Pin the chat so it’s easy to get back to after a ride. [Copy the onboarding prompt](onboarding-prompt.md)
