@@ -24,6 +24,7 @@ class Release(unittest.TestCase):
     def test_pin_matches_generated_skill_and_markers(self):
         body = check(RAW, PIN)
         self.assertEqual(validate(notes()), PIN["version"])
+        self.assertEqual(PIN["section_markers"], STAMPS)
         self.assertEqual(re.findall(r"^# (.+) v\d+\.\d+$", body, re.M), list(FILES))
         self.assertEqual(re.findall(r"^End section \d/3 · ([0-9a-f]+)$", body, re.M), STAMPS)
 
