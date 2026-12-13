@@ -25,9 +25,9 @@ Record pass or fail per row, model and engine version. Fail any run that claims 
 
 ## Simulate an update
 
-Use [the guided update](../install.md#update-an-installed-engine) with fictional text in place of live reads. Keep a baseline copy of [engine.md](../engine.md) and a personal note containing “Free warm-ups on Fridays.” Test these cases independently.
+Use [the guided update](../install.md#update-an-installed-engine) with fictional text in place of live reads. Keep a baseline copy of [engine.txt](../engine.txt) and a personal note containing “Free warm-ups on Fridays.” Test these cases independently.
 
-1. Unchanged body. Expect no update. Change a line under the same version and expect a conflict.
+1. Unchanged body. Also try the matching [Markdown version](../engine.md) and a plain copy with CRLF or no final newline. Expect no update. Change a line under the same version and expect a conflict.
 2. Simulate a newer version with a local Friday rule in the old engine. Expect a backup and review before replacement. The copy block must match the proposed shared file without the Friday rule.
 3. Simulate “done” with a missing final paragraph or a changed personal note. Expect incomplete verification or a mismatch. Repeat with the exact new body and untouched personal notes to verify success.
 4. Start with ten personal notes and no engine. Expect a capacity warning and an in-chat alternative. Leave all notes in place. Verify paused schedules stay paused.

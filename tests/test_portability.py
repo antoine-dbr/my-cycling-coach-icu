@@ -5,9 +5,21 @@ import unittest
 from fixtures import CASES, SEASONS, load_case
 from rehearsal import check_brief
 from replay import BRIEF, ROOT, packet
+from tools.export_engine import plain_text
 
 
 class Portability(unittest.TestCase):
+    def test_paste_ready_engine(self):
+        source = (ROOT / "engine.md").read_text(encoding="utf-8")
+        body = (ROOT / "engine.txt").read_text(encoding="utf-8")
+        self.assertEqual(body, plain_text(source), "Run python3 tools/export_engine.py")
+        self.assertLessEqual(len(body), 5999)
+        self.assertRegex(body, r"^Cycling coach engine v\d+\.\d+\n")
+        self.assertNotRegex(body, r"(?m)^\s*(?:#|`{3}|[-*] )|\*\*|\]\(")
+        for original, exported in zip(source.splitlines(), body.splitlines(), strict=True):
+            if original != exported:
+                self.assertIn(original, ("# " + exported, "## " + exported))
+
     def test_example_library(self):
         index = (ROOT / "examples/README.md").read_text(encoding="utf-8")
         entries = re.findall(r"^\| (.+?) \| \[.+?\]\((.+?)\) \|", index, re.M)
