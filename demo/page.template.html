@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Ride review · My Cycling Coach</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.48 system-ui,sans-serif;background:#f4f4ee;color:#182c2c}
+main{max-width:1080px;margin:auto;padding:22px 26px 40px}
+header,.row,nav,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid #ccd4cd;padding-bottom:16px;font-weight:750}
+header span:last-child{margin-left:auto;font-size:13px;color:#476462}
+svg{width:45px}
+h1,h2,p{margin:0}
+h1{font-size:clamp(30px,4.4vw,50px);letter-spacing:-.05em;line-height:1.11;margin:18px 0 24px}
+h2{font-size:clamp(24px,2.7vw,32px);line-height:1.09;letter-spacing:-.035em}
+nav{margin:22px 0 14px}
+select,button{font:inherit;cursor:pointer;color:inherit;border-radius:10px;border:1px solid #bdc9bf;background:white;padding:10px 14px;font-weight:650;max-width:100%}
+select{flex:1;min-width:0}
+button:hover,select:hover{border-color:#17695d}
+:focus-visible{outline:3px solid #db7e43;outline-offset:3px}
+.kicker{font-size:12px;letter-spacing:.11em;text-transform:uppercase;font-weight:800}
+.grid{display:grid;grid-template-columns:1fr 1.06fr;gap:16px}
+article{padding:clamp(20px,3vw,32px);border-radius:20px;background:white;border:1px solid #d9ded6;min-width:0}
+article p{margin:12px 0}
+#answer{background:#113c39;color:white;border-color:#113c39}
+#answer p{color:#e4f0e9}
+#answer .kicker{color:#bbd9ce}
+#decision{display:inline-block;font-weight:800;background:#d2f687;color:#1c3427;border-radius:50px;padding:5px 16px;margin-bottom:16px}
+#decision[data-choice=Ease]{background:#ffc29b}
+#decision[data-choice=Hold]{background:#ffe398}
+#next{margin-bottom:0}
+#chart{padding:4px 0}
+#chart .row{display:grid;grid-template-columns:76px repeat(3,1fr);gap:5px;margin-top:6px;font-size:14px}
+#chart span{text-align:center;background:#d8ebe5;padding:10px 1px;border-radius:7px;font-weight:750}
+#chart .row:first-of-type span:last-child{background:#ffdcc0}
+#chart .row:last-of-type span:last-child{background:#d8f69e}
+#toggle{margin-top:14px;background:#eff7e4;width:100%;border-color:#b8d28a}
+details{margin-top:22px;border-top:1px solid #d1d9d3;padding-top:14px;font-size:14px}
+summary{cursor:pointer;font-weight:700}
+footer{margin-top:18px;justify-content:space-between}
+footer div{flex:1;min-width:230px}
+#copy{background:#163d39;color:white;border-color:transparent}
+small,#status{display:block;color:#506563;font-size:14px;margin-top:6px}
+textarea{width:100%;height:165px}
+@media(max-width:720px){
+main{padding:16px}.grid{grid-template-columns:1fr}header span:last-child{margin-left:0}
+nav label{width:100%}footer button{width:100%}select,button{padding:10px}
+}
+</style>
+<main>
+<header>
+<svg viewBox="0 0 48 32" fill="none" stroke="#14665e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="21" r="8"/><circle cx="38" cy="21" r="8"/><path d="M10 21l7-12h15l-9 12H10M23 21L15 5h5M38 21L30 3h6"/></svg>
+My Cycling Coach · @VERSION@ <span>Offline demo · Fictional rides</span>
+</header>
+<nav aria-label="Choose a ride">
+<label class="kicker" for="picker" id="number">Case</label>
+<select id="picker"></select>
+<button id="advance">Next case →</button>
+</nav>
+<h1 id="question"></h1>
+<div class="grid">
+<article>
+<div class="kicker">Ride log · June 2030</div>
+<p id="facts"></p>
+<div id="comparison">
+<div class="kicker">Cadence by climb · rpm</div>
+<div id="chart">
+<div class="row"><b>June 1</b><span>88</span><span>83</span><span>76</span></div>
+<div class="row"><b>June 8, 15</b><span>88</span><span>87</span><span>86</span></div>
+</div>
+<button id="toggle"></button>
+</div>
+<details id="rubric"><summary>What would a weak answer miss?</summary>
+<p id="fail"></p><small id="source"></small></details>
+</article>
+<article id="answer" aria-live="polite">
+<span id="decision"></span>
+<h2 id="action"></h2>
+<p id="reason"></p>
+<div class="kicker">Next check</div>
+<p id="next"></p>
+</article>
+</div>
+<footer><div><strong>Try it in a fresh chat</strong><small>These answers are scripted. Copy the three notes and this ride without the answer. Paste into a new chat with tools off.</small></div>
+<button id="copy">Copy simulation prompt</button></footer>
+<div id="status" role="status"></div>
+<textarea id="manual" hidden readonly aria-label="Simulation prompt"></textarea>
+</main>
+<script id="data" type="application/json">@DATA@</script>
+<script>
+const byId = id => document.getElementById(id);
+const {cases, prompt: instructions} = JSON.parse(byId('data').textContent);
+const picker = byId('picker');
+cases.forEach((item,i) => picker.add(new Option(item.label,i)));
+function show(i) {
+  const item = cases[i];
+  picker.selectedIndex = i;
+  byId('number').textContent = 'Case ' + (i+1) + ' / ' + cases.length;
+  for(const key of ['question','facts','decision','action','reason','next','fail']) {
+    byId(key).textContent = item[key];
+  }
+  byId('decision').dataset.choice = item.decision;
+  byId('comparison').hidden = i > 1;
+  byId('toggle').textContent = i === 0 ? 'Change rest from 6 to 3 min →' : 'Return to 6 min rest →';
+  byId('source').textContent = 'Science review · ' + item.source;
+  byId('rubric').open = false;
+  byId('status').textContent = '';
+  byId('manual').hidden = true;
+  byId('manual').value = instructions + item.facts;
+}
+picker.onchange = () => show(picker.selectedIndex);
+byId('advance').onclick = () => show((picker.selectedIndex+1) % cases.length);
+byId('toggle').onclick = () => show(1-picker.selectedIndex);
+byId('copy').onclick = async () => {
+  const field = byId('manual');
+  const value = field.value;
+  try {
+    await navigator.clipboard.writeText(value);
+    if(value === field.value) byId('status').textContent = 'Copied. Paste into a fresh chat with tools off.';
+  } catch {
+    if(value !== field.value) return;
+    field.hidden = false;
+    field.focus();
+    field.select();
+    byId('status').textContent = 'Text selected. Use Copy on your device or press Ctrl+C or ⌘C.';
+  }
+};
+show(0);
+</script>
+</html>

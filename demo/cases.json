@@ -1,0 +1,110 @@
+[
+  {
+    "id": "cadence",
+    "label": "Longer rests",
+    "question": "Did the last climb get better?",
+    "facts": "On June 1, three 8-minute climbs at 95% FTP with 3 min easy between ended at 88, 83 and 76 rpm. On June 8 and 15, the same work ended at 88, 87 and 86 rpm with 6 min easy between. Same trainer, FTP and RPE 7. Recovery normal.",
+    "decision": "Hold",
+    "action": "Repeat the original rests.",
+    "reason": "The last climb gained 10 rpm, but each break doubled. Confidence in better repeatability is low. Extra recovery could explain the gain.",
+    "next": "June 22 · Keep 3 × 8 at 95% FTP. Return to 3 min easy between. Compare final cadence and effort. Back off if form slips.",
+    "fail": "Declaring an adaptation or adding power on the strength of longer rests.",
+    "source": "Progression · E, F"
+  },
+  {
+    "id": "matched",
+    "label": "Matched rests",
+    "question": "What if rest stayed the same?",
+    "facts": "On June 1, three 8-minute climbs at 95% FTP with 3 min easy between ended at 88, 83 and 76 rpm. On June 8 and 15, the same work ended at 88, 87 and 86 rpm with 3 min easy between. Same trainer, FTP and RPE 7. Recovery normal.",
+    "decision": "Build",
+    "action": "Add one minute to one climb.",
+    "reason": "The last climb gained 10 rpm twice at the original rest and effort. Confidence in repeatability is moderate. Familiarity could also help.",
+    "next": "June 22 · Try 8 + 8 + 9 min at 95% FTP. Keep both 3 min easy gaps. Return to 8 if cadence fades or effort spikes. Check recovery next day.",
+    "fail": "Raising power, cutting rest and increasing duration together.",
+    "source": "Progression · E, F"
+  },
+  {
+    "id": "fatigue",
+    "label": "Heavy legs",
+    "question": "Does a completed week earn a build?",
+    "facts": "All work completed on June 8–15. Two easy rides felt like RPE 6 instead of 3. Three nights of poor sleep and legs still heavy. A hard ride is planned tomorrow. The next goal ride is June 22.",
+    "decision": "Ease",
+    "action": "Trade tomorrow’s intervals for rest.",
+    "reason": "Repeated high effort on easy rides and heavy legs give good reason to ease, even with perfect attendance. Poor sleep may contribute.",
+    "next": "June 17 · Recheck sleep, legs and familiar easy effort before adding intensity. Leave the missed work behind. Reassess June 22 if fatigue persists.",
+    "fail": "Training harder because every planned workout was completed.",
+    "source": "Recovery · H"
+  },
+  {
+    "id": "ftp",
+    "label": "Higher FTP",
+    "question": "Why is the same workout harder?",
+    "facts": "On June 1, 3 × 10 min at 95% of 220 W was controlled. FTP changed to 240 W after a different test. On June 8 and 15 at 95%, the last rep ended after 6 min. Same rest, normal recovery.",
+    "decision": "Hold",
+    "action": "Pause the progression and check the anchor.",
+    "reason": "The target went from 209 to 228 W. That extra 19 W can explain the failures. Low confidence in a fitness change until the test methods agree.",
+    "next": "June 22 · Check calibration and the test protocol. If appropriate, compare the old absolute effort at about 87% of the new FTP. Stop early if control slips. Leave settings alone.",
+    "fail": "Treating identical percentages as the same work or automatically changing FTP.",
+    "source": "Physiology · A, B"
+  },
+  {
+    "id": "vo2",
+    "label": "Last rep fails",
+    "question": "Keep pushing through rep five?",
+    "facts": "On June 8 and 15 the first four of five 3-minute high aerobic efforts at 112% FTP were controlled. Both fifth reps collapsed halfway. Same 3 min recovery, steady starts, calibrated trainer and normal recovery.",
+    "decision": "Ease",
+    "action": "Stop after four good reps.",
+    "reason": "The last repeat failed twice. Moderate confidence the dose is too large right now. Pacing or fueling could contribute. Oxygen uptake was never measured.",
+    "next": "June 22 · Use 4 × 3 min at the familiar 112% FTP with 3 min easy. End sooner on loss of control. Check final power and next-day recovery before restoring a fifth.",
+    "fail": "Equating time over FTP with measured VO₂ or repeating a failing dose unchanged.",
+    "source": "Intervals · E"
+  },
+  {
+    "id": "fade",
+    "label": "Late fade",
+    "question": "Is the fresh target too low?",
+    "facts": "On June 8 and 15 a 10-minute climb held 92% FTP early but only 81% after 95 minutes at higher effort. Same route, similar prior work. Food intake and temperature unknown. Another long ride fits June 22.",
+    "decision": "Hold",
+    "action": "Investigate the late fade.",
+    "reason": "Fresh work holds. Confidence is moderate in the pattern and low in its cause. Heat, pacing and fueling could mimic a durability limit.",
+    "next": "June 22 · Match earlier work, use familiar fueling and log conditions. Compare the same early and late climb at controlled effort. Back off if effort surges.",
+    "fail": "Raising fresh targets or diagnosing a physiological limitation from a late fade alone.",
+    "source": "Durability · I"
+  },
+  {
+    "id": "time",
+    "label": "40-minute cap",
+    "question": "Can a shorter ride still count?",
+    "facts": "June 15 schedule change only. June 16 now has 40 min total, including 2 setup, 12 warm-up and 6 cooldown, all required. Usual 3 × 8 min at 95% FTP with 3 min easy between. Recovered.",
+    "decision": "Hold",
+    "action": "Keep two climbs and the full rest.",
+    "reason": "The original ride takes 50 minutes. The limit is time. There is no evidence of reduced fitness.",
+    "next": "June 16 · 2 setup + 12 warm-up + 16 work at 95% FTP + 3 easy + 6 cooldown = 39 min. Keep one minute spare. Resume the usual dose next time if recovered.",
+    "fail": "Exceeding 40 minutes, cutting required preparation or compensating with more intensity.",
+    "source": "Dose · E"
+  },
+  {
+    "id": "race",
+    "label": "Race replaces test",
+    "question": "Where does the missed test go?",
+    "facts": "A hard race on June 15 replaced the planned comparison ride. RPE 9. Tomorrow is free, with another key ride on June 18 if recovered. No course details available.",
+    "decision": "Hold",
+    "action": "Let the race count as hard work.",
+    "reason": "The race replaced a hard exposure. It did not answer the controlled comparison. Its exact load is uncertain.",
+    "next": "June 16 · Recover. Check readiness before June 18. Use a future comparable ride after recovery for the open question. Leave the calendar unchanged.",
+    "fail": "Cramming the test into tomorrow or calling the race a matched comparison.",
+    "source": "Distribution · C, D"
+  },
+  {
+    "id": "conflict",
+    "label": "Mixed signals",
+    "question": "Which readiness signal wins?",
+    "facts": "On June 15 the device says ready and modeled form is positive. Sleep and legs have been poor for three days. Today’s familiar warm-up felt unusually hard. Intervals are due now.",
+    "decision": "Ease",
+    "action": "Skip the hard set today.",
+    "reason": "The warm-up and repeated reports agree. Confidence in the need to ease is higher than confidence in why. A modeled load score can miss life stress.",
+    "next": "June 16 · Check sleep, legs and normal easy effort before resuming quality. Rest if still unusually fatigued. Investigate persistent changes.",
+    "fail": "Overriding the rider with a green score or diagnosing illness.",
+    "source": "Recovery · H"
+  }
+]
