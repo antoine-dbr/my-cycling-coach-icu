@@ -1,14 +1,27 @@
 """Validate shipped notes and offline inputs without an assistant or network."""
+from html import unescape
 import re
 import unittest
 
 from fixtures import CASES, SEASONS, load_case
 from rehearsal import check_brief
 from replay import BRIEF, ROOT, packet
-from tools.export_engine import plain_text
+from tools.export_engine import plain_text, update_page
 
 
 class Portability(unittest.TestCase):
+    def test_offline_copy_page(self):
+        page = (ROOT / "copy-engine.html").read_text(encoding="utf-8")
+        body = (ROOT / "engine.txt").read_text(encoding="utf-8")
+        fields = re.findall(r"<textarea[^>]*>(.*?)</textarea>", page, re.S)
+        self.assertEqual([unescape(field) for field in fields], [body])
+        self.assertIn(f"{len(body)} characters", page)
+        revised = "Cycling coach engine v99.1\n\nRide < 60 minutes & recover.\n"
+        updated = update_page(page, revised)
+        self.assertIn("My Cycling Coach · v99.1", updated)
+        self.assertIn("Ride &lt; 60 minutes &amp; recover.", updated)
+        self.assertEqual(update_page(updated, body), page)
+
     def test_paste_ready_engine(self):
         source = (ROOT / "engine.md").read_text(encoding="utf-8")
         body = (ROOT / "engine.txt").read_text(encoding="utf-8")
