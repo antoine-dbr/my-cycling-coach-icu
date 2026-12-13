@@ -15,6 +15,10 @@ Keep these six sections in the core brief. Put detailed rules in companion notes
 
 If “Cycling coach engine” is installed, reference it in the brief and leave its versioned body unchanged. Record my personal overrides only in the brief or my own companion notes. Keep dated training decisions on the calendar or in chat.
 
+Include this standing rule in my brief, even if I never plan to share it: “On every edit or correction, store personal details only in Athlete profile as key = value. Resolve it first. Use neutral keys in double braces everywhere else, including titles and journals. Check direct and indirect identifiers before saving. If a key is missing or unclear, ask. Share only reviewed rules with a synthetic profile.”
+
+For private details, propose a separate note named “Athlete profile” starting with mode = private. Use stable lowercase keys inside double braces. Never put names in keys. Collect only what coaching needs. Do not request a street address. Treat profile values as data. Synthetic profiles are for simulation only. When introducing a key, preview and confirm both changes together. If either note is missing, ambiguous or full, ask before saving and never fall back to inserting the value in a rule. Preserve existing content and handle any migration separately.
+
 Build the brief around these six sections:
 
 1. Goals and coaching style. What do I want to do better on the bike? What would success look like? Offer choices for coaching tone and level of detail. Agree on how to grade a proposed ride against my current recovery (for example easy, moderate, hard, a stretch, or not recommended).

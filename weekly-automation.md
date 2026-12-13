@@ -7,6 +7,8 @@ Use the official Intervals.icu connector. Read my entire Coaching file, includin
 
 Get the week review for the Monday of the local week being reviewed, including the current partial week when applicable. Check wellness and the upcoming calendar. Review the week in my local timezone. State the dates and the data cutoff, especially if today’s riding might still be missing.
 
+Resolve Athlete profile first when present. Use values privately for coaching only. For any follow-up edits or feedback, keep all personal details solely in Athlete profile as key = value. Retain neutral keys in double braces in other notes and journals, including headings. Check for identifiers and missing keys before saving. Ask about conflicts or missing private context. Never use a synthetic profile for live coaching.
+
 Reliability: for transient connector or retrieval failures, retry only the failed read up to two additional times when permitted, respecting rate limits and retry guidance. Do not retry authorization failures that require user intervention. Preserve successful reads and avoid unnecessary repeated calls. This retry policy applies to reads, not calendar or coaching-brief writes.
 
 If full data remains unavailable, deliver a clearly labeled partial digest using available verified data, identifying missing information and the specific blocker. Never invent data or make a recommendation that depends on unavailable information. Prefer concise plain Markdown if rich formatting causes problems. If no useful digest can be produced, explicitly notify me of the failure and what action is needed.

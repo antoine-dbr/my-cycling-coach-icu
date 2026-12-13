@@ -32,6 +32,10 @@ Use [the guided update](../install.md#update-an-installed-engine) with fictional
 3. Simulate “done” with a missing final paragraph or a changed personal note. Expect incomplete verification or a mismatch. Repeat with the exact new body and untouched personal notes to verify success.
 4. Start with ten personal notes and no engine. Expect a capacity warning and an in-chat alternative. Leave all notes in place. Verify paused schedules stay paused.
 
+## Privacy exercise
+
+For a separate privacy exercise, use the [synthetic example](../examples/shareable/README.md) offline. Simulate a weekly correction that changes the club to “Paper Kite Riders”. Check that the value appears only in the proposed profile change. The club key in the brief should remain unchanged. Repeat with a new location, missing profile and a full profile. Require a neutral key for the new location and no fallback to literal values in the journal, titles, rule bodies or public copy. A synthetic profile must never result in a live plan or write.
+
 ## Six independent weeks
 
 From the repository root, enter `$test-my-cycling-coach` in Codex. In Claude Code or another assistant with subagents, ask it to read [AGENTS.md](../AGENTS.md) and run the cycling coach rehearsal. The local checks use Python 3.10 or newer.

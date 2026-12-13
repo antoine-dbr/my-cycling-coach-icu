@@ -1,6 +1,14 @@
 # My Cycling Coach iCU
 
-Turn your Intervals.icu training log into a cycling coach you can talk to. Onboarding produces a concise brief with your goals, schedule, and coaching preferences, plus optional notes for strength, workouts and check-ins. Start with enough detail for a useful first week and refine it as you train. Your assistant reads these notes alongside your rides to review a race, plan a training week, or decide when to ease off. No installation required.
+Turn your Intervals.icu training log into a cycling coach you can talk to. Your assistant reads your rides and coaching notes to review a race, plan a training week or decide when to ease off. No installation required.
+
+## Your training stays out of GitHub
+
+**You can use and update the coach without uploading any personal data to GitHub.** GitHub supplies the shared coaching instructions. Your rides, coaching notes and calendar live in Intervals.icu. The AI assistant you connect reads the data you authorize through the official connector. This project runs no server that collects your training data.
+
+Keep personal details in an **Athlete profile** note in Intervals.icu. For example, a rule can say “Protect the `{{club}}` group ride.” Your coach looks up the club name in your profile. If you change clubs, only the profile needs to change.
+
+**Sharing is optional.** Keep your real profile, ride exports, journal and chat transcripts out of commits and GitHub issues. If you want to share your rules, [make a copy with a fictional profile](sharing.md) and check it for identifying details such as routes and schedules. [See a worked example](examples/shareable/README.md).
 
 ## Requirements
 
@@ -22,13 +30,13 @@ This setup doesn’t provide a fixed, event-specific training plan. If your prio
 **Quick start** · Connect [Intervals.icu](https://www.intervals.icu/connector/) and paste this into your assistant. If it can't open GitHub links, [copy the setup prompt directly](install.md).
 
 ```text
-Help me set up My Cycling Coach from https://github.com/antoine-dbr/my-cycling-coach-icu/blob/main/install.md. Use the first setup block. Start with my existing Intervals.icu notes, ask only for missing preferences and show me what would change. Keep my profile separate from the shared engine. Leave my calendar and schedules alone.
+Help me set up My Cycling Coach from https://github.com/antoine-dbr/my-cycling-coach-icu/blob/main/install.md. Use the first setup block. Start with my existing Intervals.icu notes, ask only for missing preferences and show me what would change. Keep personal details in Athlete profile and use neutral keys in my rules. Never send my notes or training data to GitHub. Leave my calendar and schedules alone.
 ```
 
 Already installed? Paste this into your connected coach.
 
 ```text
-Update my Cycling coach engine using https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/main/engine.md. Keep this read-only. Read all my notes privately. Compare the installed and latest files in full, show versions and changes, and stop if identical. Pause for local edits, incomplete reads or conflicting versions. Give me one exact copy block for the engine note only. When I say “done”, read it back, compare it with that block and verify all personal notes are unchanged. If you can't open the link, ask me to paste the source.
+Update my Cycling coach engine using https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/main/engine.md. Keep this read-only. Read all my notes privately for comparison. Never send my notes or training data to GitHub. Compare the installed and latest files in full, show versions and changes, and stop if identical. Pause for local edits, incomplete reads or conflicting versions. Give me one exact copy block for the engine note only. When I say “done”, read it back, compare it with that block and verify all personal notes are unchanged. If you can't open the link, ask me to paste the source.
 ```
 
 [Open the plain text](https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/main/engine.md) · [Update help and rollback](install.md#update-an-installed-engine)
@@ -38,7 +46,8 @@ Update my Cycling coach engine using https://raw.githubusercontent.com/antoine-d
 | Where | What belongs there | When it changes |
 | --- | --- | --- |
 | [Cycling coach engine](engine.md) in the Coaching file | Shared method for checking data, planning a block and reviewing sessions | When you adopt a reviewed version |
-| Personal brief and optional companion notes | Goals, schedule, terrain, equipment and preferred feedback | When you approve a lasting change |
+| Athlete profile in Intervals.icu | Private values such as club name, schedule and route limits | When your circumstances change |
+| Personal brief and optional companion notes | Goals, coaching rules, preferred feedback and references to profile keys | When you approve a lasting change |
 | [Coaching journal](examples/coaching-journal.md) on the calendar | Dated strategy, evidence, open question and next check | When you approve a weekly handoff |
 | Assistant's scheduler | Daily and weekly prompts, timezone and timing | When you change tasks or move to another assistant |
 
