@@ -183,3 +183,17 @@ On a compatible Garmin, press lap to end the warmup, each recovery and the coold
 ```
 
 Cadence targets are optional. Agree on the training purpose and individual target before adding them; verify device support and preserve the intended power execution. These examples intentionally prescribe no universal cadence.
+
+## Alternative warm-up for a different rider
+
+For a rider who explicitly wants a progressive ERG warm-up with primers, this block can **replace** the indoor VO₂ warm-up if the intensity fits. Keep the original free ride for the example rider. The primers belong to the 15-minute warm-up and do not count toward the 25 minutes of main work.
+
+```text
+- 7m30s ramp 45-75%
+- 30s 115%
+- 1m30s 55%
+- 1m 115%
+- 4m30s 55%
+```
+
+In the parsed preview check for a rising ramp followed by four fixed steps. A range such as `45-75%` alone does not specify a ramp. Verify the target device's export before promising how it will play.

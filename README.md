@@ -19,7 +19,32 @@ This setup doesn’t provide a fixed, event-specific training plan. If your prio
 
 ## Set up your coach
 
-**Quick start or upgrade** · [Copy one setup prompt](install.md) to add the [shared coaching engine](engine.md). Keep your own brief and other notes between versions. The guided interview below is also available if you want a more detailed profile.
+**Quick start** · Connect [Intervals.icu](https://www.intervals.icu/connector/) and paste this into your assistant. If it can't open GitHub links, [copy the setup prompt directly](install.md).
+
+```text
+Help me set up My Cycling Coach from https://github.com/antoine-dbr/my-cycling-coach-icu/blob/main/install.md. Use the first setup block. Start with my existing Intervals.icu notes, ask only for missing preferences and show me what would change. Keep my profile separate from the shared engine. Leave my calendar and schedules alone.
+```
+
+Already installed? Paste this into your connected coach.
+
+```text
+Update my Cycling coach engine using https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/main/engine.md. Keep this read-only. Read all my notes privately. Compare the installed and latest files in full, show versions and changes, and stop if identical. Pause for local edits, incomplete reads or conflicting versions. Give me one exact copy block for the engine note only. When I say “done”, read it back, compare it with that block and verify all personal notes are unchanged. If you can't open the link, ask me to paste the source.
+```
+
+[Open the plain text](https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/main/engine.md) · [Update help and rollback](install.md#update-an-installed-engine)
+
+## What moves with you
+
+| Where | What belongs there | When it changes |
+| --- | --- | --- |
+| [Cycling coach engine](engine.md) in the Coaching file | Shared method for checking data, planning a block and reviewing sessions | When you adopt a reviewed version |
+| Personal brief and optional companion notes | Goals, schedule, terrain, equipment and preferred feedback | When you approve a lasting change |
+| [Coaching journal](examples/coaching-journal.md) on the calendar | Dated strategy, evidence, open question and next check | When you approve a weekly handoff |
+| Assistant's scheduler | Daily and weekly prompts, timezone and timing | When you change tasks or move to another assistant |
+
+Once installed, coaching works from Intervals.icu without GitHub access. Install the updated task prompts once if you used the earlier templates. They read the installed engine on each run. If a release changes a task prompt itself, update that task separately. To try another assistant, [resume from the calendar](install.md#switch-assistants).
+
+## Detailed setup and optional schedules
 
 1. **Check your ride data.** Open a recent ride in Intervals.icu and confirm it came directly from a connected source such as Garmin Connect or Zwift. This coach can’t use Strava API data for training analytics under Strava’s terms. [Intervals.icu settings](https://intervals.icu/settings) · [Strava API Policy](https://www.strava.com/legal/api_policy)
 2. **Connect your assistant.** Follow the official setup for your assistant, sign in, and ask “Summarize the latest ride.” Check the answer against your calendar. [Connector guide](https://www.intervals.icu/connector/)
@@ -80,7 +105,7 @@ Open **My Cycling Coach** and ask about a ride, a race, or the week ahead. Inclu
 
 ## License
 
-Feedback and contributions are welcome. Open an issue to share what worked or suggest a change, or submit a pull request.
+Feedback and contributions are welcome. Use fictional examples for reported issues. For an engine change, bump the version heading before release, keep the body within 5,999 characters and run the [offline checks and replay](tests/README.md). Keep personal details out of the shared file.
 
 You’re welcome to use, copy, fork, adapt, and share this repo. Keep the copyright and license notice with copies or substantial portions you redistribute. [MIT License](LICENSE)
 

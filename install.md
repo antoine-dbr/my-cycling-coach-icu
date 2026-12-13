@@ -13,7 +13,7 @@ For an existing rider, preserve the entire personal set, including custom names,
 
 Count all existing and proposed documents, at most 10 and at most 5,999 characters per body including newlines. If full, offer consolidation for review or use the engine in chat. Never silently truncate, rename or delete. Show the complete proposed changes and let me review them.
 
-For the shared file, give me the source link and instructions to paste it manually as a library note. Never send fetched text to a coaching-file write tool. For my own standing preferences, save only wording I supply or explicitly approve and request, using connector preview and confirmation. Recheck for intervening edits first. Read back the full set, compare contents and references and flag any differences. Verify uncertain saves before retrying.
+For a new or changed engine, show one exact copy block with the entire source. Tell me to paste only its contents into Library → Coaching file → Cycling coach engine and reply done. Wait for my reply, then verify the engine against that snapshot and check all other notes are unchanged before proceeding. Never send fetched text to a coaching-file write tool. For my own standing preferences, save only wording I supply or explicitly approve and request, using connector preview and confirmation. Recheck for intervening edits first. Read back the full set, compare contents and references and flag any differences. Verify uncertain saves before retrying.
 
 Offer the daily-automation.md and weekly-automation.md prompts from that revision. Compare existing tasks before suggesting changes. Preserve timing and paused status. Installation never authorizes scheduling, calendar changes or journal writes.
 ```
@@ -23,6 +23,20 @@ Offer the daily-automation.md and weekly-automation.md prompts from that revisio
 1. Open [engine.md as plain text](https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/main/engine.md). Match the reviewed version and contents. For a pinned revision, replace `main` in that URL with the reviewed commit ID.
 2. In the Intervals.icu workout library, open the **Coaching file** folder. Create a note called **Cycling coach engine** or open the existing one. Keep a copy of the old text until verification succeeds. Paste the entire Markdown file into the note.
 3. Ask the assistant to read it back and compare the full body. To roll back, restore the previous text and verify it again. Keep the profile, journal and schedules intact.
+
+## Update an installed engine
+
+Use the [short update prompt](README.md#set-up-your-coach) for routine updates. For a customized copy or an assistant that needs more guidance, paste this instead.
+
+```text
+Guide me through a read-only update of “Cycling coach engine”. Skip onboarding. Read all current Coaching file bodies including omitted ones by name. Keep this snapshot in this chat for comparison. Don't send any of it to GitHub. If anything is unreadable or the name is ambiguous, stop. For a missing engine, direct me to installation.
+
+Fetch the complete plain text of https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/main/engine.md once. Use that exact snapshot through verification. If unavailable, ask me to paste it. Show installed → proposed version, size and the changes that affect me. If identical, finish. If the source is incomplete, over 5,999 characters, older, or different under the same version, stop and explain. Check for edits against the original installed release if available. If edits exist or you cannot tell, show differences and ask me to resolve them or confirm I have a backup before continuing. Never blend my details into the engine.
+
+Give me one copyable block with the exact complete source, including its version heading and no added text inside. Tell me “Open Library → Coaching file → Cycling coach engine. Back up the old body, replace only that body, save and reply done.” Wait for my reply.
+
+On “done”, read every note back in full. Compare the engine to the proposed snapshot and all other names and bodies to the originals. Report any missing, added or changed notes and the first mismatch. If anything is inaccessible, label verification incomplete. Offer recovery instructions without making writes. Only report success when all checks pass. Leave my journal, workouts and automations alone.
+```
 
 ## Switch assistants
 

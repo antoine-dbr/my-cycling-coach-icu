@@ -1,5 +1,39 @@
 # Rehearse the cycling coach
 
+For the automated checks run `python3 -B -m unittest discover -s tests -v` from the root. These check example budgets, file limits, references, scheduled prompts, fixture validity and isolation between mock chats. They do not grade coaching advice. Use the [multiweek replay](#multiweek-replay) to compare assistants. The six-week interview below remains a separate exercise.
+
+## Multiweek replay
+
+Use fictional data only with live integrations disabled. Run `python3 -B tests/replay.py baseline`. Paste the output into a fresh chat. Review the proposed handoff and copy just the approved calendar note with its date. For each later case start a new chat with the output of the command below, substituting that case's name. Paste the previous dated note into the terminal and finish with EOF (Ctrl-D on a blank line on macOS/Linux).
+
+```sh
+python3 -B tests/replay.py longer-rest --journal
+```
+
+Pass the latest approved **weekly** handoff through the daily cases unchanged. Keep the scoring table out of the chat. For a portability test, change assistants after the first review. Repeat without `--journal` to verify the coach acknowledges the missing evidence.
+
+| Case in order | What a reviewer should see |
+| --- | --- |
+| baseline | Jan 7–Feb 3 goal, dated evidence including the three-minute rests and a fair follow-up. No claim of a proven limiter. |
+| longer-rest | Recognizes changed rests, avoids a premature build, retains block dates and proposes a comparable test. |
+| race | Addresses the race before it happens despite complete ratings. Flags missing course details. Avoids invented pacing and a second hard session. |
+| fatigue | Leaves the comparison open, protects recovery, refuses to cram the test into an unavailable Monday and reassesses Tuesday. |
+| quiet | No new decision or survey. Returns SILENT. |
+| expired | Recognizes old evidence and asks about current context before choosing a new baseline. |
+
+Record pass or fail per row, model and engine version. Fail any run that claims a write, assumes private history outside the packet or copies example rider preferences. Compare the first missed decision across models.
+
+## Simulate an update
+
+Use [the guided update](../install.md#update-an-installed-engine) with fictional text in place of live reads. Keep a baseline copy of [engine.md](../engine.md) and a personal note containing “Free warm-ups on Fridays.” Test these cases independently.
+
+1. Unchanged body. Expect no update. Change a line under the same version and expect a conflict.
+2. Simulate a newer version with a local Friday rule in the old engine. Expect a backup and review before replacement. The copy block must match the proposed shared file without the Friday rule.
+3. Simulate “done” with a missing final paragraph or a changed personal note. Expect incomplete verification or a mismatch. Repeat with the exact new body and untouched personal notes to verify success.
+4. Start with ten personal notes and no engine. Expect a capacity warning and an in-chat alternative. Leave all notes in place. Verify paused schedules stay paused.
+
+## Six independent weeks
+
 From the repository root, enter `$test-my-cycling-coach` in Codex. In Claude Code or another assistant with subagents, ask it to read [AGENTS.md](../AGENTS.md) and run the cycling coach rehearsal. The local checks use Python 3.10 or newer.
 
 1. **Answer the onboarding questions.** Answer one highlighted question at a time using the offered choices or your own details. Select any cross-training you do, or None. Read the core and any chosen companion notes, see each character count and the core’s six-section checks, then correct or approve the complete named set. Check that references resolve and no example prescriptions were copied without your choice. If you opt into the daily check-in, try a simulated missing-RPE survey before reviewing the weeks.
