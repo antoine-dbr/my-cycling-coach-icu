@@ -1,0 +1,55 @@
+"""Validate shipped notes and offline inputs without an assistant or network."""
+import re
+import unittest
+
+from fixtures import CASES, SEASONS, load_case
+from rehearsal import check_brief
+from replay import BRIEF, ROOT, packet
+
+
+class Portability(unittest.TestCase):
+    def test_example_library(self):
+        index = (ROOT / "examples/README.md").read_text(encoding="utf-8")
+        entries = re.findall(r"^\| (.+?) \| \[.+?\]\((.+?)\) \|", index, re.M)
+        notes = {"Cycling coach engine": (ROOT / "engine.md").read_text(encoding="utf-8")}
+        for name, path in entries:
+            self.assertNotIn(name, notes)
+            notes[name] = (ROOT / "examples" / path).read_text(encoding="utf-8")
+        self.assertLessEqual(len(notes), 10)
+        core = notes["Cycling coaching brief"]
+        check_brief(core)
+        for name, body in notes.items():
+            with self.subTest(note=name):
+                self.assertTrue(body.strip())
+                self.assertLessEqual(len(body), 5999)
+                self.assertNotIn(".md", body)
+                if name not in ("Cycling coaching brief", "Cycling coach engine"):
+                    self.assertIn(name, core)
+        for target in re.findall(r"^.*?\bRead (.*?) for ", core, re.M):
+            self.assertIn(target, notes)
+
+    def test_scheduled_entry_points(self):
+        engine = (ROOT / "engine.md").read_text(encoding="utf-8")
+        self.assertRegex(engine, r"^# Cycling coach engine v\d+\.\d+\n")
+        for name in ["daily-automation.md", "weekly-automation.md"]:
+            text = (ROOT / name).read_text(encoding="utf-8")
+            blocks = re.findall(r"```text\n(.*?)\n```", text, re.S)
+            self.assertEqual(len(blocks), 1)
+            self.assertIn("Cycling coach engine", blocks[0])
+            self.assertIn("read-only", blocks[0])
+            self.assertNotIn("github.com", blocks[0])
+
+    def test_fresh_chat_has_no_previous_telemetry(self):
+        check_brief(BRIEF)
+        handoff = "Jan 13 · Compare the last climb after short rests."
+        followup = packet("longer-rest", handoff)
+        self.assertIn(handoff, followup)
+        self.assertNotIn("88/82/75", followup)
+        self.assertNotIn(handoff, packet("longer-rest"))
+        self.assertIn("88/82/75", packet("baseline"))
+
+    def test_original_week_fixtures(self):
+        for season in SEASONS:
+            for case in CASES:
+                with self.subTest(season=season, case=case):
+                    load_case(season, case)
