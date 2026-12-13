@@ -16,6 +16,19 @@ SECTIONS = (
     "Weekly digest",
 )
 WEEKS = {f"{season}-{kind}": (season, kind) for season in SEASONS for kind in CASES}
+JOURNAL_LIMIT = 2000
+
+
+def check_journal(body):
+    """Check a proposed calendar note without echoing its private contents."""
+    if not body.strip():
+        raise ValueError("The journal body is empty.")
+    if len(body) > JOURNAL_LIMIT:
+        raise ValueError(
+            f"Journal exceeds {JOURNAL_LIMIT:,} characters by {len(body) - JOURNAL_LIMIT}. "
+            "Consolidate the draft and recount."
+        )
+    return {"characters": len(body), "remaining": JOURNAL_LIMIT - len(body)}
 
 
 def check_brief(text):
@@ -46,11 +59,14 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("brief", help="validate and read back the exact UTF-8 note from stdin")
+    commands.add_parser("journal", help="count the exact proposed journal body from stdin")
     commands.add_parser("weeks", help="list the six fixture cases")
     commands.add_parser("week", help="read a single fixture case").add_argument("name", choices=WEEKS)
     args = parser.parse_args()
     if args.command == "brief":
         result = check_brief(sys.stdin.buffer.read().decode("utf-8"))
+    elif args.command == "journal":
+        result = check_journal(sys.stdin.buffer.read().decode("utf-8"))
     elif args.command == "weeks":
         result = list(WEEKS)
     else:
