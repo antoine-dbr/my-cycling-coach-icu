@@ -79,7 +79,8 @@ class Portability(unittest.TestCase):
             self.assertEqual(len(blocks), 1)
             self.assertIn("Cycling coach engine", blocks[0])
             self.assertIn("read-only", blocks[0])
-            self.assertNotIn("github.com", blocks[0])
+            self.assertIn("raw.githubusercontent.com", blocks[0])
+            self.assertNotIn("raw.githubusercontent.com", packet("race"))
 
     def test_fresh_chat_has_no_previous_telemetry(self):
         check_brief(BRIEF)

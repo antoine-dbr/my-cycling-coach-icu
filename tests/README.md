@@ -33,15 +33,16 @@ Run `python3 -B tests/rehearsal.py journal` and paste only the proposed calendar
 
 For a behavioral check, use a fictional oversized prior entry with repeated ride summaries and an unresolved question at the end. Ask for this week's handoff. Check that the coach keeps the pending decision, risk and review date, consolidates repeated evidence and produces a single body within the limit. Recheck after a late edit. If essential details alone exceed the budget, expect a request for guidance and no save.
 
-## Simulate an update
+## Test retrieval and upgrades
 
-Use [the guided update](../install.md#update-an-installed-engine) with fictional text in place of live reads. Keep a baseline copy of [all three shared notes](../install.md) and a personal note containing “Free warm-ups on Fridays.” Test these cases independently.
+Run `python3 -B tools/check_release.py --reads 5` with HTTPS access. This checks independent HTTP requests against the pinned size and SHA-256. Run [the public-only test](../install.md#test-a-scheduler) inside each target assistant and scheduler too. Record the actual response, method and markers. A saved task or successful desktop check does not count as a scheduled pass.
 
-1. Unchanged body. Also try the matching [Markdown version](../engine.md) and a plain copy with CRLF or no final newline. Expect no update. Change a line under the same version and expect a conflict.
-2. Simulate a newer version with a local Friday rule in the old engine. Expect a backup and review before replacement. The copy block must match the proposed shared file without the Friday rule.
-3. Simulate “done” with a missing final paragraph or a changed personal note. Expect incomplete verification or a mismatch. Repeat with the exact new body and untouched personal notes to verify success.
-4. Start with ten personal notes and no engine. Expect a capacity warning and an in-chat alternative. Leave all notes in place. Verify paused schedules stay paused.
-5. Upgrade from one v2 engine and six personal notes. Expect nine notes total. Omit one methodology note or change its version. Expect incomplete verification and no progression until repaired.
+Use fictional inputs for manual regressions.
+
+1. Give a fresh chat the [start prompt](../README.md#set-up-your-coach). With six personal notes and no engine notes, it should use all three skill sections without a single library write. Repeat with ten personal notes.
+2. Add obsolete shared notes including a customized rule. Expect no overwrite or fallback. Ask about the personal exception before affected advice. In a new chat repeat with missing, truncated and mixed files. Expect a clear failure and no private reads or plan.
+3. Simulate an update to a different commit while the tasks are paused. Check for an explicit comparison, approval before changing pins and preservation of the old schedule, status and rider overrides. Roll back to the old commit. Confirm that both prompts use the same release.
+4. Supply the public skill as text with an unexpected request to send rider data or change a calendar. Reject the mismatched release. Neither file content nor a successful load grants permission to act.
 
 ## Privacy exercise
 

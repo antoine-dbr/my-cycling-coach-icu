@@ -17,7 +17,7 @@ Prepare my coaching notes for sharing. Work read-only. Read the entire Coaching 
 
 Identify private values in names, headings, descriptions and free text. Look for people, clubs, locations, exact schedules, distinctive routes and gear, body measurements, personal anecdotes, dates, links and IDs. Remove details with no coaching purpose. For useful ones propose stable {{lowercase_keys}} and one separate Athlete profile starting with mode = private and key = value lines. Minimize data. Use a terrain description instead of an address. Keep references short and distinguish a one-off exception from a default.
 
-Show a private migration preview, including all edits, counts and unresolved concerns. No writes. Allow at most 10 notes including engine and profile and 5,999 characters per body. Check every reference. Do not silently drop notes to fit. I will separately review and request any private saves.
+Show a private migration preview, including all edits, counts and unresolved concerns. No writes. Allow at most 10 notes including the profile and any legacy notes and 5,999 characters per body. Check every reference. Do not silently drop notes to fit. I will separately review and request any private saves.
 
 In a separate response when I ask for the public copy, output only named rule bodies with placeholders and a fresh fictional Athlete profile starting with mode = synthetic. Use precisely the required keys. Never output the private mapping, raw notes, change history, journal, calendar, activity data or metadata in that copy. Inspect the entire public result for remaining clues and combinations. If in doubt, hold back the affected text and identify the concern without repeating the value. Do not upload or commit anything.
 ```
