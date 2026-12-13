@@ -33,7 +33,7 @@ class Release(unittest.TestCase):
                 release_url({**PIN, "commit": bad})
 
     def test_corruption_and_truncation(self):
-        for bad in (b"", RAW[:-1], RAW + b"\n", RAW.replace(b"v4.0", b"v3.0", 1),
+        for bad in (b"", RAW[:-1], RAW + b"\n", RAW.replace(PIN["version"].encode(), b"v0.0", 1),
                     RAW.replace(b"FTP", b"ZZZ", 1), b"<html>Sign in</html>"):
             with self.assertRaises(ValueError):
                 check(bad, PIN)
