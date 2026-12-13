@@ -36,10 +36,12 @@ Help me set up My Cycling Coach from https://github.com/antoine-dbr/my-cycling-c
 Already installed? Paste this into your connected coach.
 
 ```text
-Update my Cycling coach engine using https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/main/engine.md. Keep this read-only. Read all my notes privately for comparison. Never send my notes or training data to GitHub. Compare the installed and latest files in full, show versions and changes, and stop if identical. Pause for local edits, incomplete reads or conflicting versions. Give me one exact copy block for the engine note only. When I say “done”, read it back, compare it with that block and verify all personal notes are unchanged. If you can't open the link, ask me to paste the source.
+Update my Cycling coach engine using https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/main/engine.txt. Keep this read-only. Read all my notes privately for comparison. Never send my notes or training data to GitHub. Compare the full texts and show versions and changes. Ignore only # or ## prefixes on matching engine headings, line endings and a final newline. If equivalent, stop. Pause for local edits, incomplete reads or conflicting versions. Give me one copyable plain-text block for the Cycling coach engine note. No file upload. When I say “done”, read it back, compare it with that block and verify all personal notes are unchanged. If you can't open the link, ask me to paste the source.
 ```
 
-[Open the plain text](https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/main/engine.md) · [Update help and rollback](install.md#update-an-installed-engine)
+For manual setup, open [engine.txt](engine.txt) on GitHub and choose **Copy raw file**. For separate buttons to copy the note name and body, [download the offline helper](copy-engine.html) using **Download raw file** and open it in a browser. Paste into the body of a note named **Cycling coach engine** in **Library → Coaching file**. Save and reply “done” for verification.
+
+[Open the plain text](https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/main/engine.txt) · [Update help and rollback](install.md#update-an-installed-engine)
 
 ## What moves with you
 
@@ -114,7 +116,7 @@ Open **My Cycling Coach** and ask about a ride, a race, or the week ahead. Inclu
 
 ## License
 
-Feedback and contributions are welcome. Use fictional examples for reported issues. For an engine change, bump the version heading before release, keep the body within 5,999 characters and run the [offline checks and replay](tests/README.md). Keep personal details out of the shared file.
+Feedback and contributions are welcome. Use fictional examples for reported issues. For an engine change, edit `engine.md`, bump the version heading before release, keep the body within 5,999 characters, refresh `engine.txt` and `copy-engine.html` with `python3 tools/export_engine.py` and run the [offline checks and replay](tests/README.md). Keep personal details out of the shared file.
 
 You’re welcome to use, copy, fork, adapt, and share this repo. Keep the copyright and license notice with copies or substantial portions you redistribute. [MIT License](LICENSE)
 
