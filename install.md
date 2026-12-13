@@ -13,7 +13,7 @@ For an existing rider, preserve the entire personal set, including custom names,
 
 Count all existing and proposed documents, at most 10 and at most 5,999 characters per body including newlines. If full, offer consolidation for review or use the engine in chat. Never silently truncate, rename or delete. Show the complete proposed changes and let me review them.
 
-For the shared file, give me the source link and instructions to paste it manually as a library note. Never send fetched text to a coaching-file write tool. For my own standing preferences, save only wording I supply or explicitly approve and request, using connector preview and confirmation. Recheck for intervening edits first. Read back the full set, compare contents and references and flag any differences. Verify uncertain saves before retrying.
+For a new or changed engine, show one exact copy block with the entire source. Tell me to paste only its contents into Library → Coaching file → Cycling coach engine and reply done. Wait for my reply, then verify the engine against that snapshot and check all other notes are unchanged before proceeding. Never send fetched text to a coaching-file write tool. For my own standing preferences, save only wording I supply or explicitly approve and request, using connector preview and confirmation. Recheck for intervening edits first. Read back the full set, compare contents and references and flag any differences. Verify uncertain saves before retrying.
 
 Offer the daily-automation.md and weekly-automation.md prompts from that revision. Compare existing tasks before suggesting changes. Preserve timing and paused status. Installation never authorizes scheduling, calendar changes or journal writes.
 ```
