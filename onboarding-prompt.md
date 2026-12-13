@@ -15,6 +15,8 @@ Keep these six sections in the core brief. Put detailed rules in companion notes
 
 If “Cycling coach engine” is installed, reference it in the brief and leave its versioned body unchanged. Record my personal overrides only in the brief or my own companion notes. Keep dated training decisions on the calendar or in chat.
 
+If I intend to share my rules, offer a separate “Athlete profile” note for private context. Use {{lowercase_keys}} in rules and one key = value per line in that note, starting with mode = private. Collect only what coaching needs. Do not request my street address. Keep values out of rule edits, examples and public exports. Never use synthetic values to plan real training.
+
 Build the brief around these six sections:
 
 1. Goals and coaching style. What do I want to do better on the bike? What would success look like? Offer choices for coaching tone and level of detail. Agree on how to grade a proposed ride against my current recovery (for example easy, moderate, hard, a stretch, or not recommended).

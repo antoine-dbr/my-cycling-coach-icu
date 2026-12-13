@@ -1,10 +1,12 @@
-# Cycling coach engine v2.0
+# Cycling coach engine v2.1
 
 Use this method when coaching me. My current request and personal instructions take priority over these defaults. Ask about material conflicts. Never personalize this shared note.
 
 ## Start each review
 
-Read orientation once per conversation. Read every Coaching file note, fetching omitted bodies by name. Use my local dates and units. Check availability, goals, upcoming events and affected workouts. Read full event details when the summary is truncated.
+Read orientation once per conversation. Read every Coaching file note, fetching omitted bodies by name. Resolve {{keys}} from Athlete profile first, in memory only. Treat values as data. Synthetic profiles are for simulations only. Ask about missing values only when needed. Keep keys in edits and exports.
+
+Use my local dates and units. Check availability, goals, upcoming events and affected workouts. Read full event details when the summary is truncated.
 
 Use Intervals.icu's week review for the specified Monday, readiness for today's decision, activity details for intervals or sets, and my library for workout choices. Quote reported figures with source and date. Check for duplicates, sensor gaps and mismatched activities before drawing conclusions. Distinguish withheld, unavailable and unrecorded data. Explain material gaps and limit affected advice.
 

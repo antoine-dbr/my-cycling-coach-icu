@@ -35,6 +35,8 @@ Update my Cycling coach engine using https://raw.githubusercontent.com/antoine-d
 
 ## What moves with you
 
+Want to share your rules? [Separate personal values from coaching preferences](sharing.md) and swap in a fictional profile for the public example. Keep the real profile in Intervals.icu.
+
 | Where | What belongs there | When it changes |
 | --- | --- | --- |
 | [Cycling coach engine](engine.md) in the Coaching file | Shared method for checking data, planning a block and reviewing sessions | When you adopt a reviewed version |
