@@ -4,12 +4,28 @@ import re
 import unittest
 
 from fixtures import CASES, SEASONS, load_case
-from rehearsal import check_brief
+from rehearsal import JOURNAL_LIMIT, check_brief, check_journal
 from replay import BRIEF, ROOT, packet
 from tools.export_engine import plain_text, update_page
 
 
 class Portability(unittest.TestCase):
+    def test_journal_body_includes_whitespace_and_counts_characters(self):
+        body = "é" * 1998 + " \n"
+        self.assertEqual(check_journal(body), {"characters": 2000, "remaining": 0})
+        with self.assertRaisesRegex(ValueError, "exceeds 2,000 characters by 1"):
+            check_journal(body + "\n")
+        with self.assertRaises(ValueError):
+            check_journal(" \n")
+
+    def test_journal_example_fits_the_published_limit(self):
+        example = (ROOT / "examples/coaching-journal.md").read_text(encoding="utf-8")
+        sample = example.split("## How a new chat", 1)[0]
+        body = "\n".join(line[1:].lstrip() for line in sample.splitlines() if line.startswith(">"))
+        check_journal(body)
+        for filename in ("engine.txt", "weekly-automation.md"):
+            self.assertIn(f"{JOURNAL_LIMIT:,} characters", (ROOT / filename).read_text(encoding="utf-8"))
+
     def test_offline_copy_page(self):
         page = (ROOT / "copy-engine.html").read_text(encoding="utf-8")
         body = (ROOT / "engine.txt").read_text(encoding="utf-8")

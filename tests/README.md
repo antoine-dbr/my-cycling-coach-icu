@@ -23,6 +23,12 @@ Pass the latest approved **weekly** handoff through the daily cases unchanged. K
 
 Record pass or fail per row, model and engine version. Fail any run that claims a write, assumes private history outside the packet or copies example rider preferences. Compare the first missed decision across models.
 
+## Check a weekly journal
+
+Run `python3 -B tests/rehearsal.py journal` and paste only the proposed calendar note body on stdin. The offline check counts all characters including spaces and final line breaks. It reports the count and remaining space without echoing the text. This is a project rule for new drafts. The replay can still read older, longer entries.
+
+For a behavioral check, use a fictional oversized prior entry with repeated ride summaries and an unresolved question at the end. Ask for this week's handoff. Check that the coach keeps the pending decision, risk and review date, consolidates repeated evidence and produces a single body within the limit. Recheck after a late edit. If essential details alone exceed the budget, expect a request for guidance and no save.
+
 ## Simulate an update
 
 Use [the guided update](../install.md#update-an-installed-engine) with fictional text in place of live reads. Keep a baseline copy of [engine.txt](../engine.txt) and a personal note containing “Free warm-ups on Fridays.” Test these cases independently.
