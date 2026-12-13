@@ -1,6 +1,6 @@
 1. Goals and coaching style
 
-Read Athlete profile first. Use its values only in context.
+On every edit or correction, store personal details only in Athlete profile as key = value. Resolve it first. Use neutral keys in double braces everywhere else, including titles and journals. Check direct and indirect identifiers before saving. If a key is missing or unclear, ask. Share only reviewed rules with a synthetic profile.
 
 I’m a {{age_group}} cyclist aiming to stay with {{group_pace}} groups on rolling {{region}} roads and hills, compete well in {{race_category}} Zwift races, and climb well late in long, hilly gravel rides on a loaded bike.
 

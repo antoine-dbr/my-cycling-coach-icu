@@ -12,6 +12,14 @@ PROFILE = "athlete-profile.synthetic.md"
 
 
 class SharedExample(unittest.TestCase):
+    def test_profile_swap_does_not_leave_identifying_values_in_rules(self):
+        rules = "\n".join((EXAMPLE / path).read_text(encoding="utf-8") for path in RULES)
+        lines = (EXAMPLE / PROFILE).read_text(encoding="utf-8").splitlines()
+        values = dict(line.split(" = ", 1) for line in lines)
+        for key in ("club", "region", "sensor_map", "bike_roles", "interval_limits"):
+            self.assertNotIn(values[key].casefold(), rules.casefold())
+        self.assertNotRegex(rules, r"(?i)https?://|\S+@\S+|\b\d{4}-\d\d-\d\d\b")
+
     def test_only_the_synthetic_profile_is_included(self):
         self.assertEqual({p.name for p in EXAMPLE.iterdir()}, RULES | {PROFILE, "README.md"})
         lines = (EXAMPLE / PROFILE).read_text(encoding="utf-8").splitlines()

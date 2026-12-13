@@ -4,6 +4,10 @@ Keep a note named **Athlete profile** in the Intervals.icu Coaching file. It sta
 
 For a public copy, start with an empty folder. Copy **only** the reviewed rule notes with their keys intact. Add a fictional **Athlete profile** marked `mode = synthetic`. Never stage a real profile, even temporarily. Replacing it in a later commit leaves it in Git history.
 
+## When a preference changes
+
+If a rider changes clubs, update the value of `club` in **Athlete profile**. The rule “Protect the {{club}} group ride” stays untouched. If a new fact needs a new key, review the private value and the keyed rule together. Check the saved text after approval. If a profile is unavailable, leave the value out until the rider resolves it. A pre-existing unconverted note still needs a full review before sharing.
+
 ## Prepare an existing set
 
 Paste this into a private chat connected to Intervals.icu.
