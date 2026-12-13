@@ -36,18 +36,17 @@ Help me set up My Cycling Coach from https://github.com/antoine-dbr/my-cycling-c
 Already installed? Paste this into your connected coach.
 
 ```text
-Update my Cycling coach engine using https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/main/engine.txt. Keep this read-only. Read all my notes privately for comparison. Never send my notes or training data to GitHub. Compare the full texts and show versions and changes. Ignore only # or ## prefixes on matching engine headings, line endings and a final newline. If equivalent, stop. Pause for local edits, incomplete reads or conflicting versions. Give me one copyable plain-text block for the Cycling coach engine note. No file upload. When I say “done”, read it back, compare it with that block and verify all personal notes are unchanged. If you can't open the link, ask me to paste the source.
+Guide me through the read-only update block in https://github.com/antoine-dbr/my-cycling-coach-icu/blob/main/install.md. Compare all three shared notes at one commit before I paste anything. Protect my personal notes, check capacity, show differences and verify everything after I reply done. Never send my data to GitHub. Leave my calendar and schedules alone. If retrieval fails ask me to paste the update block and three sources.
 ```
 
-For manual setup, open [engine.txt](engine.txt) on GitHub and choose **Copy raw file**. For separate buttons to copy the note name and body, [download the offline helper](copy-engine.html) using **Download raw file** and open it in a browser. Paste into the body of a note named **Cycling coach engine** in **Library → Coaching file**. Save and reply “done” for verification.
-
-[Open the plain text](https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/main/engine.txt) · [Update help and rollback](install.md#update-an-installed-engine)
+**Upgrading from v2** takes two additional note slots. [Download the offline helper](copy-engine.html) with **Download raw file** and open locally. Copy each changed plain-text note into **Library → Coaching file**. Save the engine last. [Setup, verification and rollback](install.md#update-an-installed-engine)
 
 ## What moves with you
 
 | Where | What belongs there | When it changes |
 | --- | --- | --- |
 | [Cycling coach engine](engine.md) in the Coaching file | Shared method for checking data, planning a block and reviewing sessions | When you adopt a reviewed version |
+| [Training science principles](methodology/training-principles.txt) and [Workout prescription methodology](methodology/workout-prescription.txt) | Working assessment, progression decisions and session design | Together with the matching engine |
 | Athlete profile in Intervals.icu | Private values such as club name, schedule and route limits | When your circumstances change |
 | Personal brief and optional companion notes | Goals, coaching rules, preferred feedback and references to profile keys | When you approve a lasting change |
 | [Coaching journal](examples/coaching-journal.md) on the calendar | One entry per week, up to 2,000 characters. The coach reads the latest relevant entry from the past six weeks. | When you approve a weekly handoff |
@@ -116,7 +115,7 @@ Open **My Cycling Coach** and ask about a ride, a race, or the week ahead. Inclu
 
 ## License
 
-Feedback and contributions are welcome. Use fictional examples for reported issues. For an engine change, edit `engine.md`, bump the version heading before release, keep the body within 5,999 characters, refresh `engine.txt` and `copy-engine.html` with `python3 tools/export_engine.py` and run the [offline checks and replay](tests/README.md). Keep personal details out of the shared file.
+Feedback and contributions are welcome. Use fictional examples for reported issues. For a shared change, edit `engine.md` or the plain-text methodology files, bump all three version headings and the engine’s compatibility check together, keep each body within 5,999 characters, refresh `engine.txt` and `copy-engine.html` with `python3 tools/export_engine.py` and run the [offline checks and replay](tests/README.md). Keep personal details out of the shared file.
 
 You’re welcome to use, copy, fork, adapt, and share this repo. Keep the copyright and license notice with copies or substantial portions you redistribute. [MIT License](LICENSE)
 

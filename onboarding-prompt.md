@@ -13,7 +13,7 @@ Assume I train with a power meter. Prescribe cycling power targets as percentage
 
 Keep these six sections in the core brief. Put detailed rules in companion notes when needed, with a short summary and exact note name in the core. Do not require optional modules before the first useful plan. Never copy the example rider’s hours, weekdays, equipment, strength loads, race category or interval percentages into my preferences.
 
-If “Cycling coach engine” is installed, reference it in the brief and leave its versioned body unchanged. Record my personal overrides only in the brief or my own companion notes. Keep dated training decisions on the calendar or in chat.
+Reserve three slots for the v3 shared set if planned. Protect “Training science principles” and “Workout prescription methodology” as shared notes. If “Cycling coach engine” is installed, reference it in the brief and leave its versioned body unchanged. Record my personal overrides only in the brief or my own companion notes. Keep dated training decisions on the calendar or in chat.
 
 Include this standing rule in my brief, even if I never plan to share it: “On every edit or correction, store personal details only in Athlete profile as key = value. Resolve it first. Use neutral keys in double braces everywhere else, including titles and journals. Check direct and indirect identifiers before saving. If a key is missing or unclear, ask. Share only reviewed rules with a synthetic profile.”
 
