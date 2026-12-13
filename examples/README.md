@@ -17,6 +17,8 @@ The core keeps six sections and points to detailed notes rather than duplicating
 
 ## How to adapt it
 
+The [shared engine](../engine.md) can guide this rider or someone with an entirely different brief. The [fictional journal](coaching-journal.md) shows how a decision carries into a new chat. Save an approved handoff as a dated calendar note. It uses no Coaching file slot.
+
 Use the [onboarding conversation](../onboarding-prompt.md) to discover your own constraints. In this example, nine riding hours, race days, 60 minutes of strength, equipment loads, VO₂ percentages and a 15-minute free warm-up belong to this rider. Equipment ownership does not establish lifting capacity, and an example interval target is not a fitness assessment.
 
 The reusable questions are: What matters most? What time and equipment are actually available? Which commitments are protected but movable? How should strength and hard riding fit together? What did recent execution and recovery show? Which details need clarification before planning?
