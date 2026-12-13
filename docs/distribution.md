@@ -21,6 +21,17 @@ These are design comparisons. They do not establish support for any particular s
 - On failure stop before private reads, report the failed step and skip advice. Never silently fall back to an older library copy, the current main branch or an unverified cache. A rider can explicitly choose a preverified host installation of the identical version. No engine text goes in the Coaching file.
 - Every scheduler needs its own [public-only access test](../install.md#test-a-scheduler). A successful probe establishes access for that run. It does not prove the assistant can see Intervals, will follow every instruction or will always reach GitHub.
 
+## Retrieval checks for v4.0
+
+On December 13, 2026 the [pinned file](https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/b00b322cfe5ed16289ecc2337fa9b31e89cf726b/skills/cycling-coach/SKILL.md) measured 17,857 UTF-8 bytes. The [manifest](../release.json) records the SHA-256. These are short checks from a single environment. They do not measure uptime.
+
+| Surface | Observation | Limit |
+| --- | --- | --- |
+| GitHub file connector | Five complete reads matched the generated skill. Two more reads using the pins extracted from the daily and weekly task texts matched as well. | Interactive connector calls. Extracting a pin from task text does not test task execution. |
+| Raw GitHub | Five of five HTTPS responses matched the size and SHA-256 using `python3 -B tools/check_release.py --reads 5` with network access. The network-restricted shell blocked all five initial attempts. | Access depends on the host's network policy. |
+| Wrong revision and partial response | The pre-v4 commit returned 404. Requesting only lines 1–80 returned just one section marker and no release footer. | A text-only check can detect this truncation but cannot exclude all edits. |
+| Scheduler | Independent verification required. Use the blind test in the setup guide and check the recorded output. | Neither a submitted test nor a missing result is evidence for or against GitHub access. |
+
 ## Publish a reviewable release
 
 1. Edit `engine.md` and the two methodology source files. Bump all three version headings together. Preserve rider privacy rules. Run `python3 -B tools/export_engine.py` and `python3 -B tools/export_demo.py`. Check the generated diff for private data.
