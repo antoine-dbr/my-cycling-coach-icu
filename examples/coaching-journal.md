@@ -2,6 +2,8 @@
 
 This is an Intervals.icu **calendar note**. Keep it out of the standing Coaching file. The rider can approve the text below separately from their training plan.
 
+The coach limits the body to **2,000 characters** including spaces and line breaks. Allow roughly 400 for the block, 600 for evidence, 500 for decisions and 500 for follow-ups. These are flexible targets. Count only the note body, excluding the calendar title, date field and reported character count.
+
 **Coaching journal** · 2027-01-17
 
 > Jan 4–31 · Sustain a steady cadence late in long climbs. Hold the current work duration this week.
@@ -13,6 +15,8 @@ This is an Intervals.icu **calendar note**. Keep it out of the standing Coaching
 > Jan 31 · After an easier week, compare with Jan 9. Look for stable late cadence at comparable power, rest and perceived effort. If that holds across repeats and recovery is good, lengthen one climb next block while keeping intensity steady.
 
 ## How a new chat could use it
+
+When drafting the next entry, replace the two ride descriptions with “Steadier cadence with longer rests still needs a matched comparison.” Keep the pending decision, the baseline date, the shorter-rest condition and the next check. Leave the original calendar note intact.
 
 On Jan 24, the rider reports that a group ride replaced the comparison.
 

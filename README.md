@@ -50,7 +50,7 @@ For manual setup, open [engine.txt](engine.txt) on GitHub and choose **Copy raw 
 | [Cycling coach engine](engine.md) in the Coaching file | Shared method for checking data, planning a block and reviewing sessions | When you adopt a reviewed version |
 | Athlete profile in Intervals.icu | Private values such as club name, schedule and route limits | When your circumstances change |
 | Personal brief and optional companion notes | Goals, coaching rules, preferred feedback and references to profile keys | When you approve a lasting change |
-| [Coaching journal](examples/coaching-journal.md) on the calendar | Dated strategy, evidence, open question and next check | When you approve a weekly handoff |
+| [Coaching journal](examples/coaching-journal.md) on the calendar | One entry per week, up to 2,000 characters. The coach reads the latest relevant entry from the past six weeks. | When you approve a weekly handoff |
 | Assistant's scheduler | Daily and weekly prompts, timezone and timing | When you change tasks or move to another assistant |
 
 Once installed, coaching works from Intervals.icu without GitHub access. Install the updated task prompts once if you used the earlier templates. They read the installed engine on each run. If a release changes a task prompt itself, update that task separately. To try another assistant, [resume from the calendar](install.md#switch-assistants).
