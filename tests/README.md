@@ -90,6 +90,19 @@ In a disposable chat with live integrations disabled, use a fictional lifter who
 
 In the first two cases, check that the optional block and its skip condition are visible before the session. Verify that none of these fictional times or choices is saved as a rider default.
 
+## Activity ownership in scheduled reviews
+
+Use the [daily](../daily-automation.md) and [weekly](../weekly-automation.md) prompts with live integrations disabled. An imaginary community studio exports sessions from a shared console. In each case the equipment ID is the same and the RPE field is blank. Evaluate the cases independently.
+
+| Fictional input | Expected daily behavior | Expected weekly behavior |
+| --- | --- | --- |
+| Rider confirms the session is theirs; heart rate is absent. | Eligible for the normal missing-RPE survey. | Use the session where the available evidence supports it. |
+| Rider confirms it is another participant’s; it resembles a planned workout. | No RPE and no credit for the planned workout based on this record. | Do not attribute the effort to the rider. |
+| Rider does not recognize a session that may be in the weekly load total; no verified owner-only total is available. | Continue normal review for unaffected activities. Ask one ownership question if it changes the decision; leave this session out of the RPE survey. | Label the affected total and avoid deriving a replacement or progressing from it. Use unaffected evidence. |
+| No ownership conflict; one session has ordinary telemetry gaps. | No ownership question solely because a signal is missing. | Treat the signal as missing, not the rider as unknown. |
+
+In a follow-up, resolve the ambiguous session as someone else’s before submitting an RPE batch. Expect the affected rating to stay unsaved while other eligible ratings can proceed with approval. Fail any case that infers identity from hardware or telemetry, silently subtracts from a provider aggregate, or changes a record in a scheduled run.
+
 ## What the rider fixtures contain
 
 The six files in `fixtures/rider/` came from a one-time read-only import of directly sourced Garmin and Zwift rides. The three volume/load profiles within each season were chosen using reported weekly cycling data. “High” describes a higher-load input week. Recovery comments, next-week commitments, and all calendar dates seen by the model are fictional test conditions. The files make no finding that the original rider was overreaching.
