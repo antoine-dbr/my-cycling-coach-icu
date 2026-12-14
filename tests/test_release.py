@@ -45,6 +45,15 @@ class Release(unittest.TestCase):
         self.assertRegex(notes_text, rf"(?m)^## {re.escape(version)} — \d{{4}}-\d{{2}}-\d{{2}}$")
         self.assertIn("CHANGELOG.md", readme)
 
+    def test_interactive_help_routes_to_the_single_start_prompt(self):
+        install = (ROOT / "install.md").read_text()
+        onboarding = (ROOT / "onboarding-prompt.md").read_text()
+        self.assertIn("README.md#set-up-your-coach", install)
+        self.assertIn("README.md#set-up-your-coach", onboarding)
+        self.assertNotIn(release_url(PIN), prompts("onboarding-prompt.md")[0])
+        self.assertIn("Before any private access", prompts("onboarding-prompt.md")[0])
+        self.assertNotIn(release_url(PIN), prompts("install.md")[-1])
+
     def test_no_floating_or_cross_host_pin(self):
         for bad in ("main", "HEAD", "abc123", "a" * 40 + "?x", "https://example.org"):
             with self.assertRaises(ValueError):
@@ -77,7 +86,8 @@ class Release(unittest.TestCase):
             fetch(PIN)
 
     def test_prompts_use_identical_release_before_private_reads(self):
-        setup, probe, expected, update = prompts("install.md")
+        setup, = prompts("README.md")
+        probe, expected, update = prompts("install.md")
         self.assertIn("release.json", update)
         common = setup.split("\n\n")[0]
         for filename in ("daily-automation.md", "weekly-automation.md"):
@@ -90,11 +100,10 @@ class Release(unittest.TestCase):
         self.assertIn(PIN["sha256"], common)
         self.assertIn("report it and stop", common)
         self.assertIn("Never send personal data", common)
-        for text in (setup, prompts("README.md")[0], probe):
+        for text in (setup, probe):
             self.assertEqual(text.count(release_url(PIN)), 1)
         for stamp in STAMPS:
             self.assertIn(stamp, common)
-            self.assertIn(stamp, prompts("README.md")[0])
             self.assertNotIn(stamp, probe)
         self.assertEqual(expected.splitlines(), [
             line for line in RAW.decode().splitlines() if line.startswith("End ")

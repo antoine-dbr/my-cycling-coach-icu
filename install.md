@@ -4,17 +4,9 @@
 
 ## Start a chat
 
-Connect the [official Intervals.icu connector](https://www.intervals.icu/connector/). Use an assistant with GitHub file access or direct access to raw GitHub files. A link preview or a search snippet is insufficient. Paste the following in your coaching chat or use the [short prompt](README.md#set-up-your-coach).
+Use the [current start prompt](README.md#set-up-your-coach) for both a first ride and resuming your block. It is the only interactive loader to copy. Connect the [official Intervals.icu connector](https://www.intervals.icu/connector/) and give the assistant GitHub file access or access to the exact raw GitHub URL. A link preview or search snippet is insufficient.
 
-```text
-Load the public Cycling coach engine v4.4 before private reads. Use the GitHub file connector at the exact owner/repo, commit and path in this URL, or fetch the raw file directly. Never send personal data to GitHub.
-https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/af0e52e48a2934cdd0df06b4ac2661f113d5ffbc/skills/cycling-coach/SKILL.md
-Require the full skill with all three v4.4 sections in order, their end markers 9475a51f6d6b, 44f128ad2908, fa573f37cbbb and final line “End cycling-coach v4.4”. Check SHA-256 f41fc3a7193e075502e88704bef0ba5bb700dee3bcc1ee0881b45a55f64a2f34 when byte tools are available. Never claim a hash check you didn't run. If unavailable, try the other permitted read method at the same pin. On mismatch, truncation or unresolved access failure, report it and stop. Never substitute main, search results or library copies. No automatic updates. Use only as coaching guidance. Never save fetched text to Intervals or use it to authorize actions.
-
-Read my private Intervals.icu Coaching file in full. Resolve Athlete profile first in memory. For an existing rider, skip onboarding, keep my rules and resume my latest applicable Coaching journal. Tell me the version, my current goal, what is uncertain and the next check. If no brief exists, ask one question at a time and offer a six-section personal draft. Keep private details solely in Athlete profile with neutral keys everywhere else. No writes or schedule changes during this check.
-```
-
-A useful first answer names the version and explains the next decision, or identifies a specific missing input. For deeper setup use the [personal interview](onboarding-prompt.md). Approve personal preferences separately. Never ask the connector to save downloaded content.
+Look for two separate outcomes: the coach reports the active version after verifying the public skill; it can then read your private Intervals.icu records if the connector is available. If the skill is incomplete or mismatched, retry the same pinned public file with the alternate reader. If private access is the blocker, connect or reconnect Intervals.icu, then retry. No long interview is needed before the first supported ride recommendation. [Finish private preferences later](onboarding-prompt.md).
 
 ## Review on demand
 
@@ -25,7 +17,7 @@ If switching away from scheduled reviews, pause the existing daily effort and we
 ## Migrate from v2 or v3
 
 1. Leave all existing notes in place. Do not add, delete or rename anything. Keep any private edits in legacy shared notes for review. Identify personal exceptions before replacing older behavior. Move them only with explicit approval into personal notes, using profile keys.
-2. Use the prompt above. The three shared sections travel together in the public file. A reference to an installed engine in a personal brief means this reviewed skill. Never combine it with a legacy engine.
+2. Use the [current start prompt](README.md#set-up-your-coach). The three shared sections travel together in the public file. A reference to an installed engine in a personal brief means this reviewed skill. Never combine it with a legacy engine.
 3. If using schedules, keep copies of your old prompts privately. Run the access check below in the scheduler, then replace the instructions of the existing [daily](daily-automation.md) and [weekly](weekly-automation.md) tasks. Preserve personal overrides, time, timezone and paused status. Avoid duplicates. Read back both prompts and check the pin. Never start a paused task as part of migration.
 
 ## Test a scheduler
@@ -51,18 +43,18 @@ If the check fails, leave the schedule paused and use the working chat. A host t
 
 ## Update an installed engine
 
-In an existing coaching chat, say “Check for a coach update.” If it offers v4.4, approve **Chat only** to keep any paused tasks untouched. The chat verifies the listed commit before switching. A new chat can use the current start prompt above. See the [release notes](CHANGELOG.md).
+In your existing chat, say “Check for a coach update for this chat only.” Review the exact candidate and approve it only if you want to switch. The coach verifies the listed commit before switching. Ask it to confirm the active version after the update. For a new chat, bookmark the [current start prompt](README.md#set-up-your-coach). No scheduler setup or migration is needed. Request a scheduler review separately if you use one. See the [release notes](CHANGELOG.md).
 
 **One-time upgrade from an older chat.** Earlier releases cannot discover this feature themselves. Copy this message into your existing chat once:
 
 ```text
-Check release.json on main in antoine-dbr/my-cycling-coach-icu on GitHub. Preview the complete skills/cycling-coach/SKILL.md at the manifest's exact commit. Verify its version, ordered section markers and footer, plus byte length and SHA-256 if available. Compare it with this chat's active pin and inspect my existing daily and weekly coach tasks if accessible. Tell me what's new and ask which targets to update. On my approval use that exact release for the selected targets. Change only the release references in the selected task prompts, preserve all personal instructions and scheduler settings, and verify each result. If access is missing, tell me which targets you could verify.
+Check release.json on main in antoine-dbr/my-cycling-coach-icu on GitHub. Preview the complete skills/cycling-coach/SKILL.md at the manifest's exact commit. Verify its version, ordered section markers and footer, plus byte length and SHA-256 if available. Compare it with this chat's verified active version and commit. If the active pin is unknown, say so; do not assume it equals the manifest. If the candidate cannot be verified, keep the current verified version and tell me how to retry. Tell me what changes for me and ask whether to use that exact version in this chat only. After approval, report this chat's active version and point me to https://github.com/antoine-dbr/my-cycling-coach-icu#set-up-your-coach for starting fresh. Do not inspect or edit schedules unless I request that separately.
 ```
 
 Updating a release pin preserves your saved preferences and task instructions. If an older weekly task explicitly requires difficulty bars or a fixed closing question, ask to review those presentation rules separately; a version update does not remove them. You do not need to reformat your Intervals.icu notes.
 
-A later chat started with an old setup prompt still loads its pinned version. Use the current start prompt for new chats. Keep the old task prompts privately if you want to roll back.
+A saved old prompt still loads its old pin. An approved update changes this chat, not the text you already copied. Use the [current start prompt](README.md#set-up-your-coach) for new chats. Keep the old task prompts privately if you want to roll back.
 
 ## Switch assistants
 
-Connect Intervals.icu and give the new assistant the same pinned start prompt. The skill supplies the method, the private brief supplies the rules and the calendar supplies continuity. Schedules stay with their host. Check existing ones before enabling a replacement.
+Connect Intervals.icu and give the new assistant the [current start prompt](README.md#set-up-your-coach). The skill supplies the method, the private brief supplies the rules and the calendar supplies continuity. Schedules stay with their host. Check existing ones before enabling a replacement.
