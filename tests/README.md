@@ -90,6 +90,19 @@ In a disposable chat with live integrations disabled, use a fictional lifter who
 
 In the first two cases, check that the optional block and its skip condition are visible before the session. Verify that none of these fictional times or choices is saved as a rider default.
 
+## On-demand review rehearsal
+
+Use the working skill with fictional records and no live tools. Use a fresh chat for each case except the follow-ups. Check the response and the planned tool actions, not only the presence of headings.
+
+| Scenario | Expected result |
+| --- | --- |
+| Tuesday check-in: one verified unrated activity, one already rated, and one disputed activity. | Ask only for the verified blank rating, and recommend what to do next without a weekly digest. |
+| Rider submits a rating and says another workout felt unusually hard. | Recheck the activity and save only the submitted rating through the required flow. Reassess the plan with recovery and execution; do not edit it without separate approval. |
+| Sunday morning check-in with no blank ratings. | Give a partial Monday–Sunday digest with local cutoff and a dated next-week proposal. No routine coach-improvement question. |
+| Same Sunday, same chat, digest already shown. | Answer the new question without repeating the digest; regenerate if explicitly asked. |
+| Monday: explicit request for a digest. | Review the completed week by default. Do not create a schedule or write the training calendar. |
+| Rider volunteers a lasting presentation preference. | Preview the exact private preference edit; do not modify the GitHub skill. |
+
 ## Activity ownership in scheduled reviews
 
 Use the [daily](../daily-automation.md) and [weekly](../weekly-automation.md) prompts with live integrations disabled. An imaginary community studio exports sessions from a shared console. In each case the equipment ID is the same and the RPE field is blank. Evaluate the cases independently.

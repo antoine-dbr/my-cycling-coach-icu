@@ -16,3 +16,7 @@ python3 -B tests/rehearsal.py weeks
 ```
 
 The first command validates and reads back the core example brief. Companion notes do not require six sections; count each body separately and verify references as described in the rehearsal instructions. The second lists the six week names. See the [fixture guide](tests/README.md) for the data available to each subagent.
+
+## Release notes
+
+Add an entry under Unreleased in [CHANGELOG.md](CHANGELOG.md) for each rider-visible change. When publishing, move those entries to the dated version and record upgrade steps, checks run, and anything not verified. Do not publish private rider details in notes or test cases.

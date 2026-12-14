@@ -22,7 +22,7 @@ Put recovery adjustments in the plan: keep, shorten, ease, or rest. Preserve str
 
 After approval, reconcile my calendar: add missing sessions, update existing ones, and verify saves.
 
-Ask what to keep or change when my feedback would help; don’t repeat a closing question every week. Apply one-week feedback to that week; clarify scope if needed. For lasting changes, re-read my brief and relevant companion notes, preview wording in the note that owns the rule, and save after approval.
+Do not close with a generic request for coaching feedback. I can offer feedback in chat at any time. Apply one-week feedback to that week; clarify scope if needed. For lasting changes, re-read my brief and relevant companion notes, preview wording in the note that owns the rule, and save after approval.
 
 Cadence analysis: Analyze cadence during key cycling sessions, including cadence by interval, repeatability, changes under fatigue, and the relationship between cadence, power and heart rate. Compare indoor and outdoor riding, climbing, racing and sustained efforts. Identify potential cadence limitations and recommend targeted training when supported by the athlete's data. Distinguish coasting and commuting from intentional efforts.
 

@@ -6,6 +6,8 @@ My Cycling Coach connects your AI assistant to your private Intervals.icu record
 
 ## Set up your coach
 
+**No automation to set up.** Connect Intervals.icu, then use the coach whenever you want a check-in.
+
 1. You’ll need an Intervals.icu Supporter account, a power meter or smart trainer, and a current FTP setting. Rides must sync directly from a source such as Garmin Connect or Zwift: [Strava’s API policy](https://www.strava.com/legal/api_policy) prevents using Strava API data for these analytics.
 2. Connect your assistant with the [official Intervals.icu connector](https://www.intervals.icu/connector/). It also needs GitHub file access or access to raw GitHub links.
 3. Start a chat called **My Cycling Coach** and paste the prompt below. The version check makes sure your assistant loads the complete, reviewed instructions before opening your private records.
@@ -14,9 +16,9 @@ My Cycling Coach connects your AI assistant to your private Intervals.icu record
 <summary>Copy the start prompt</summary>
 
 ```text
-Load My Cycling Coach v4.3 from this exact GitHub commit before reading private data.
-https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/e494235e0483c024cc6ac10e8798495a5f08498c/skills/cycling-coach/SKILL.md
-Use the GitHub file connector or the exact raw URL. Require all three v4.3 sections in order, end markers dc471dcbeebb, 5c981f771f70, d70ea03e2474 and the final line “End cycling-coach v4.3”. If the file is incomplete, mismatched or unavailable, explain why and stop. Never send my data to GitHub or save the skill to Intervals.icu.
+Load My Cycling Coach v4.4 from this exact GitHub commit before reading private data.
+https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/af0e52e48a2934cdd0df06b4ac2661f113d5ffbc/skills/cycling-coach/SKILL.md
+Use the GitHub file connector or the exact raw URL. Require all three v4.4 sections in order, end markers 9475a51f6d6b, 44f128ad2908, fa573f37cbbb and the final line “End cycling-coach v4.4”. If the file is incomplete, mismatched or unavailable, explain why and stop. Never send my data to GitHub or save the skill to Intervals.icu.
 
 Keep this check read-only. Read my Intervals.icu Coaching file in full, resolving Athlete profile first if present. Keep personal details in Athlete profile and use neutral keys in other notes. If I have a brief, resume my block from the latest applicable Coaching journal and recent training. Tell me what to do next, why and when to reassess. Otherwise ask one question at a time about my goals, availability and commitments, then draft my personal notes for review.
 ```
@@ -37,7 +39,9 @@ Tell the coach how you like feedback: brief or detailed, conversational or struc
 
 The coach plans one week at a time within a four-to-six-week block. It adds work after repeated comparable successes and good recovery, holds steady when evidence is mixed, and eases off when you aren’t recovering. A short weekly journal helps the next chat pick up where you left off. For a peak at a specific race, use a dedicated event plan.
 
-Want scheduled reviews? Add a [daily check-in](daily-automation.md) or [weekly review](weekly-automation.md). [Test scheduler access](install.md#test-a-scheduler) first; access in chat doesn’t guarantee access in a scheduled task. Scheduled reviews are read-only. Approve calendar changes and journal entries separately in chat.
+Say **“Coach check-in”** to review recent workouts. The coach asks for missing effort ratings, records only the ratings you give it, and recommends any changes to upcoming training. It asks separately before editing your calendar. On Sundays, the check-in includes a weekly digest without a routine feedback question. You can ask for the digest on other days too.
+
+Change your personal coaching preferences in chat. See [what changed in v4.4](CHANGELOG.md#v44--2026-12-14).
 
 ## Your training stays out of GitHub
 

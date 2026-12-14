@@ -38,6 +38,13 @@ class Release(unittest.TestCase):
         if validate(notes()) == PIN["version"]:
             self.assertEqual(skill_text(notes()).encode(), RAW)
 
+    def test_current_release_has_linked_notes(self):
+        notes_text = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        version = PIN["version"]
+        self.assertRegex(notes_text, rf"(?m)^## {re.escape(version)} — \d{{4}}-\d{{2}}-\d{{2}}$")
+        self.assertIn("CHANGELOG.md", readme)
+
     def test_no_floating_or_cross_host_pin(self):
         for bad in ("main", "HEAD", "abc123", "a" * 40 + "?x", "https://example.org"):
             with self.assertRaises(ValueError):
