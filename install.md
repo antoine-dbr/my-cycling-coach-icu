@@ -16,6 +16,12 @@ Read my private Intervals.icu Coaching file in full. Resolve Athlete profile fir
 
 A useful first answer names the version and explains the next decision, or identifies a specific missing input. For deeper setup use the [personal interview](onboarding-prompt.md). Approve personal preferences separately. Never ask the connector to save downloaded content.
 
+## Review on demand
+
+Say “Coach check-in” in your coaching chat. With an older pinned release, include the request explicitly: “Ask for my unrated recent workouts’ RPE and reassess what’s next. On Sundays, include the weekly digest; skip the routine feedback question.” Ask for the digest on other days whenever needed. Give your own ratings; calendar changes are approved separately. You can change personal preferences in chat without changing the GitHub skill.
+
+If switching away from scheduled reviews, pause the existing daily effort and weekly review tasks in their host. Don’t create replacement tasks. The [daily](daily-automation.md) and [weekly](weekly-automation.md) scheduler prompts remain available for riders who choose to use them.
+
 ## Migrate from v2 or v3
 
 1. Leave all existing notes in place. Do not add, delete or rename anything. Keep any private edits in legacy shared notes for review. Identify personal exceptions before replacing older behavior. Move them only with explicit approval into personal notes, using profile keys.

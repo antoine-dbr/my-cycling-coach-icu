@@ -37,7 +37,7 @@ Tell the coach how you like feedback: brief or detailed, conversational or struc
 
 The coach plans one week at a time within a four-to-six-week block. It adds work after repeated comparable successes and good recovery, holds steady when evidence is mixed, and eases off when you aren’t recovering. A short weekly journal helps the next chat pick up where you left off. For a peak at a specific race, use a dedicated event plan.
 
-Want scheduled reviews? Add a [daily check-in](daily-automation.md) or [weekly review](weekly-automation.md). [Test scheduler access](install.md#test-a-scheduler) first; access in chat doesn’t guarantee access in a scheduled task. Scheduled reviews are read-only. Approve calendar changes and journal entries separately in chat.
+No schedule is required. In your coaching chat, say: “Check for unrated completed workouts, ask for my effort ratings, and review what to change next. On Sundays, include my weekly digest without the routine feedback question.” The coach records the ratings you give it, not guesses, and asks separately before editing the training plan. Share any lasting coaching preferences directly in chat. [Using on-demand reviews](install.md#review-on-demand).
 
 ## Your training stays out of GitHub
 

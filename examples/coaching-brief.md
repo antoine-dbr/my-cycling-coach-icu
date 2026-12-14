@@ -46,8 +46,8 @@ Benchmark: my usual 45–60 minute sustained virtual climb is an FTP proxy and h
 
 5. Post-workout survey
 
-Read Coaching check-in rules for detailed reviews and RPE surveys. Compare purpose with execution daily, even when no RPE is missing. Ask about uncertain deviations; a missing recording does not prove a skipped session. Preserve existing ratings, allow Skip, and save only submitted ratings. RPE replies do not approve calendar changes. Choose the daily check-in schedule separately.
+Read Coaching check-in rules for detailed reviews and RPE surveys. Compare purpose with execution on each check-in, even when no RPE is missing. Ask about uncertain deviations; a missing recording does not prove a skipped session. Preserve existing ratings, allow Skip, and save only submitted ratings. RPE replies do not approve calendar changes. Invoke the coach when I want a check-in.
 
 6. Weekly digest
 
-Read Coaching check-in rules for reporting preferences. Tell me what to do next week and why, based on actual training and recovery. Propose a dated Monday–Sunday plan with purpose, duration, targets and difficulty. Rest days show only date and “Rest”. Get approval before calendar changes, reconcile existing entries and verify saves. Invite useful feedback; distinguish one-week feedback from lasting preferences and preview lasting edits for approval.
+Read Coaching check-in rules for reporting preferences. Tell me what to do next week and why, based on actual training and recovery. Propose a dated Monday–Sunday plan with purpose, duration, targets and difficulty. Rest days show only date and “Rest”. Get approval before calendar changes, reconcile existing entries and verify saves. Include the digest when I invoke the coach on Sunday, without a routine feedback question. I can offer feedback in chat; preview lasting edits for approval.
