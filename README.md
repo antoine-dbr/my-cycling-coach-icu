@@ -14,9 +14,9 @@ My Cycling Coach connects your AI assistant to your private Intervals.icu record
 <summary>Copy the start prompt</summary>
 
 ```text
-Load My Cycling Coach v4.2 from this exact GitHub commit before reading private data.
-https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/7166cfd6c3a1fe3b5b50656fa71c6a14e0740b58/skills/cycling-coach/SKILL.md
-Use the GitHub file connector or the exact raw URL. Require all three v4.2 sections in order, end markers 3f90aaca4324, 109d24cc17c2, 45c02ccfa2c7 and the final line “End cycling-coach v4.2”. If the file is incomplete, mismatched or unavailable, explain why and stop. Never send my data to GitHub or save the skill to Intervals.icu.
+Load My Cycling Coach v4.3 from this exact GitHub commit before reading private data.
+https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/e494235e0483c024cc6ac10e8798495a5f08498c/skills/cycling-coach/SKILL.md
+Use the GitHub file connector or the exact raw URL. Require all three v4.3 sections in order, end markers dc471dcbeebb, 5c981f771f70, d70ea03e2474 and the final line “End cycling-coach v4.3”. If the file is incomplete, mismatched or unavailable, explain why and stop. Never send my data to GitHub or save the skill to Intervals.icu.
 
 Keep this check read-only. Read my Intervals.icu Coaching file in full, resolving Athlete profile first if present. Keep personal details in Athlete profile and use neutral keys in other notes. If I have a brief, resume my block from the latest applicable Coaching journal and recent training. Tell me what to do next, why and when to reassess. Otherwise ask one question at a time about my goals, availability and commitments, then draft my personal notes for review.
 ```

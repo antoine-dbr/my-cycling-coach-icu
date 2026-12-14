@@ -21,9 +21,13 @@ These are design comparisons. They do not establish support for any particular s
 - On failure stop before private reads, report the failed step and skip advice. Never silently fall back to an older library copy, the current main branch or an unverified cache. A rider can explicitly choose a preverified host installation of the identical version. No engine text goes in the Coaching file.
 - Every scheduler needs its own [public-only access test](../install.md#test-a-scheduler). A successful probe establishes access for that run. It does not prove the assistant can see Intervals, will follow every instruction or will always reach GitHub.
 
+## Retrieval checks for v4.3
+
+On December 14, 2026 all 25 local tests passed. Five independent HTTPS reads of the pinned skill matched the manifest's 24,167 bytes and SHA-256. The GitHub file connector returned blob `26e09b620be834cba984da94fa2dfe37daf591c1`, matching the generated file. A one-time public-only scheduler probe was submitted; no run result was available at publication, so scheduled retrieval remains unverified. No private training data or existing coaching tasks were accessed or changed. The fictional communication cases provide a human scoring guide; these checks do not establish model tone or long-term coaching quality.
+
 ## Retrieval checks for v4.2
 
-Five HTTPS reads matched the [release manifest](../release.json). The GitHub file connector returned the same blob as the generated skill. In a local trial, updating the release references in fictional v4.1 tasks reproduced the published v4.2 daily and weekly prompts while preserving custom text and the paused weekly task. Live scheduler editing and execution were not exercised.
+Five HTTPS reads matched the [v4.2 manifest](https://github.com/antoine-dbr/my-cycling-coach-icu/blob/40c720c/release.json). The GitHub file connector returned the same blob as the generated skill. In a local trial, updating the release references in fictional v4.1 tasks reproduced the published v4.2 daily and weekly prompts while preserving custom text and the paused weekly task. Live scheduler editing and execution were not exercised.
 
 ## Retrieval checks for v4.1
 
@@ -42,7 +46,7 @@ On December 13, 2026 the [pinned file](https://raw.githubusercontent.com/antoine
 
 ## Working changes before a release
 
-The source engine and methodology are being prepared for v4.3. The shipped skill, manifest and loader pins remain the verified v4.2 release until a separate release review. Offline demos and replays use the working sources so reviewers can try changes without updating a live coach. Release tests still verify the shipped skill’s exact bytes, section hashes and loader agreement. Regenerate the public skill only when preparing the release below.
+Source changes may be reviewed before publishing a release. Keep the shipped skill, manifest and loader pins on the verified release until its replacement is ready. Offline demos and replays use the working sources so reviewers can try changes without updating a live coach. Release tests still verify the shipped skill’s exact bytes, section hashes and loader agreement. Regenerate the public skill only when preparing the release below.
 
 ## Publish a reviewable release
 
