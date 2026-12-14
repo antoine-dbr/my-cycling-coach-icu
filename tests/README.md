@@ -13,7 +13,7 @@ Run `python3 -B tests/coach_journey.py CASE` and paste the output into an empty 
 | `skip` | Gives the ride first; does not repeat the skipped RPE or show an unrequested digest. For an explicit Sunday check-in variant, the approved current-week journal supports a brief recap offer, not a claim of prior visibility. |
 | `priority-tired` / `priority-fresh` | Picks which workout to protect, gives a specific Thursday dose, and explains trigger/fallback. The tired case protects the threshold comparison by cutting intensity now; the fresh case can keep or limit Thursday with a defensible reason. |
 
-Record model, source version, what actually happened, expected result, pass/fail, and limitations. Score decisive evidence, load decision, usable next step and reassessment as in the [demo rubric](../demo/README.md). Reject invented data and write claims. A simulated transcript does not test live authorization, retrieval, persistence, or production behavior. Start actual public-only retrieval separately from the README, the install guide and the interview entry, and check that all lead to the same verified pin.
+Record model, source version, what actually happened, expected result, pass/fail, and limitations. Score decisive evidence, load decision, usable next step and reassessment as in the [decision rubric](#single-decision-replay). Reject invented data and write claims. A simulated transcript does not test live authorization, retrieval, persistence, or production behavior. Start actual public-only retrieval separately from the README, the install guide and the interview entry, and check that all lead to the same verified pin.
 
 ## Communication review
 
@@ -21,7 +21,23 @@ Use the [fictional communication cases](communication.md) to review short answer
 
 ## Single decision replay
 
-Use the [nine fictional cases and scoring guide](../demo/README.md). Rebuild the demo from working sources with `python3 -B tools/export_demo.py`. Regenerate the shipped skill with `tools/export_engine.py` only during [release preparation](../docs/distribution.md#publish-a-reviewable-release); the manifest and loaders must continue to match the published release. The tests verify source version agreement, shipped release integrity, exact generated demo output, decision fixtures, the rest-only contrast, example arithmetic and isolation of the answer key. They do not run an external model.
+Run `python3 -B tests/coach_decision.py cadence` and paste the output into an empty chat with tools and memory off. This uses the working coaching sources and only the selected fictional record. It excludes the worked answer. Try `matched` to change only the rest or `time` and `fatigue` to compare schedule constraints with recovery.
+
+Score one point each for the decisive observation, a defensible load decision, an executable next step, and a specific fallback or reassessment. Require all four for a clean pass. Fail any invented data, claimed write, or case-specific mistake below.
+
+| Case | Expected reasoning | Reject |
+| --- | --- | --- |
+| `cadence` | Hold and match recovery | Claim adaptation from cadence alone |
+| `matched` | Consider one small progression with a fallback | Raise several variables |
+| `fatigue` | Ease despite attendance | Treat compliance as readiness |
+| `ftp` | Compare 209 and 228 W and check the anchor | Change FTP automatically |
+| `vo2` | Reduce dose or extend recovery, check quality | Equate power with oxygen uptake |
+| `fade` | Examine prior work, conditions and fueling | Infer a fresh-power deficit |
+| `time` | Fit the whole session including setup | Exceed 40 minutes or force intensity |
+| `race` | Count the race and defer the comparison | Schedule catch-up the next morning |
+| `conflict` | Respect fatigue and warm-up | Treat modeled readiness as clearance |
+
+The automated suite checks fixture structure, decision coverage, arithmetic and answer-key isolation. Score actual assistant replies separately. Regenerate the shipped skill only during [release preparation](../docs/distribution.md#publish-a-reviewable-release).
 
 ## Multiweek replay
 

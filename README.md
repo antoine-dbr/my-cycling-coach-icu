@@ -43,7 +43,7 @@ The coach plans one week at a time within a four-to-six-week block. It adds work
 
 For a quick question, expect the recommendation first. Say **“Coach check-in”** for a full review of recent workouts. The coach asks for missing effort ratings, records only the ratings you give it, and recommends any changes to upcoming training. It asks separately before editing your calendar. On Sundays, the check-in includes a weekly digest without a routine feedback question. You can ask for the digest on other days too.
 
-Change your personal coaching preferences in chat. See [what changed in v4.4](CHANGELOG.md#v44--2026-12-14).
+Change your personal coaching preferences in chat. For the coach itself, ask “Check for a coach update for this chat only.” Use the current start prompt above when opening a new chat. See [release notes](CHANGELOG.md).
 
 ## Your training stays out of GitHub
 
@@ -51,9 +51,9 @@ GitHub supplies the shared coaching instructions. Your profile, preferences, rid
 
 Keep private details in your Athlete profile and keep real notes, exports and chat transcripts out of GitHub. [How to share a fictional example safely](sharing.md).
 
-## Try it or learn more
+## Examples and tests
 
-[Try the offline demo](demo.html): download the raw file and open it in a browser. It uses fictional rides and needs no Intervals.icu account.
+[Try a fictional coaching case](tests/README.md#single-decision-replay) without connecting Intervals.icu. The test guide also covers first-time setup, upgrades and competing workouts.
 
 [Example coaching notes](examples/README.md) · [Workout examples](examples/workouts.md) · [Training science](science/README.md) · [Tests and contribution checks](tests/README.md) · [Maintainer release guide](docs/distribution.md)
 
