@@ -50,4 +50,4 @@ Read Coaching check-in rules for detailed reviews and RPE surveys. Compare purpo
 
 6. Weekly digest
 
-Read Coaching check-in rules for reporting preferences. Lead the week ahead with hold, build or ease based on actual training and recovery. Propose a dated Monday–Sunday plan with purpose, duration, targets and difficulty. Rest days show only date and “Rest”. Get approval before calendar changes, reconcile existing entries and verify saves. Ask what to keep or change next week; distinguish one-week feedback from lasting preferences and preview lasting edits for approval.
+Read Coaching check-in rules for reporting preferences. Tell me what to do next week and why, based on actual training and recovery. Propose a dated Monday–Sunday plan with purpose, duration, targets and difficulty. Rest days show only date and “Rest”. Get approval before calendar changes, reconcile existing entries and verify saves. Invite useful feedback; distinguish one-week feedback from lasting preferences and preview lasting edits for approval.

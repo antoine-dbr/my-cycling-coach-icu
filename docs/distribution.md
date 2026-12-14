@@ -40,6 +40,10 @@ On December 13, 2026 the [pinned file](https://raw.githubusercontent.com/antoine
 | Wrong revision and partial response | The pre-v4 commit returned 404. Requesting only lines 1–80 returned just one section marker and no release footer. | A text-only check can detect this truncation but cannot exclude all edits. |
 | Scheduler | Independent verification required. Use the blind test in the setup guide and check the recorded output. | Neither a submitted test nor a missing result is evidence for or against GitHub access. |
 
+## Working changes before a release
+
+The source engine and methodology are being prepared for v4.3. The shipped skill, manifest and loader pins remain the verified v4.2 release until a separate release review. Offline demos and replays use the working sources so reviewers can try changes without updating a live coach. Release tests still verify the shipped skill’s exact bytes, section hashes and loader agreement. Regenerate the public skill only when preparing the release below.
+
 ## Publish a reviewable release
 
 1. Edit `engine.md` and the two methodology source files. Bump all three version headings together. Preserve rider privacy rules. Run `python3 -B tools/export_engine.py` and `python3 -B tools/export_demo.py`. Check the generated diff for private data.

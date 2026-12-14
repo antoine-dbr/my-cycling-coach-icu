@@ -2,9 +2,13 @@
 
 For the automated checks run `python3 -B -m unittest discover -s tests -v` from the root. These check example budgets, file limits, references, scheduled prompts, fixture validity and isolation between mock chats. They do not grade coaching advice. Use the [multiweek replay](#multiweek-replay) to compare assistants. The six-week interview below remains a separate exercise.
 
+## Communication review
+
+Use the [fictional communication cases](communication.md) to review short answers, detailed rides, weekly plans, voice replies and private presentation preferences. The packets use working sources, keep the scoring guide separate and require no live connections.
+
 ## Single decision replay
 
-Use the [nine fictional cases and scoring guide](../demo/README.md). Rebuild with `python3 -B tools/export_engine.py` and then `python3 -B tools/export_demo.py`. The tests verify version agreement, exact generated files, decision fixtures, the rest-only contrast, example arithmetic and isolation of the answer key. They do not run an external model.
+Use the [nine fictional cases and scoring guide](../demo/README.md). Rebuild the demo from working sources with `python3 -B tools/export_demo.py`. Regenerate the shipped skill with `tools/export_engine.py` only during [release preparation](../docs/distribution.md#publish-a-reviewable-release); the manifest and loaders must continue to match the published release. The tests verify source version agreement, shipped release integrity, exact generated demo output, decision fixtures, the rest-only contrast, example arithmetic and isolation of the answer key. They do not run an external model.
 
 ## Multiweek replay
 
