@@ -1,14 +1,16 @@
-"""Render the offline, fictional Coach demo. No network or rider data."""
+"""Print one fictional coaching decision without the answer key."""
+import argparse
 import json
+from pathlib import Path
+import sys
 
-if __package__:
-    from .export_engine import ROOT, notes, skill_text, validate
-else:
-    from export_engine import ROOT, notes, skill_text, validate
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from tools.export_engine import ROOT, notes, skill_text
 
 
 def records():
-    return json.loads((ROOT / "demo/cases.json").read_text(encoding="utf-8"))
+    return json.loads((ROOT / "tests/fixtures/coach-decisions.json").read_text(encoding="utf-8"))
 
 
 def instructions(bundle):
@@ -28,13 +30,12 @@ Fictional rider record
 """
 
 
-def render():
-    bundle = notes()
-    version = validate(bundle)
-    data = json.dumps(dict(cases=records(), prompt=instructions(bundle)), ensure_ascii=False)
-    template = (ROOT / "demo/page.template.html").read_text(encoding="utf-8")
-    return template.replace("@VERSION@", version).replace("@DATA@", data.replace("<", r"\u003c"))
+def packet(case):
+    return instructions(notes()) + case["facts"]
 
 
 if __name__ == "__main__":
-    (ROOT / "demo.html").write_text(render(), encoding="utf-8", newline="\n")
+    cases = {case["id"]: case for case in records()}
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("case", choices=cases)
+    print(packet(cases[parser.parse_args().case]))

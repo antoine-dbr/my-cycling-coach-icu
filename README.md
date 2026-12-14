@@ -16,16 +16,18 @@ My Cycling Coach connects your AI assistant to your private Intervals.icu record
 <summary>Copy the start prompt</summary>
 
 ```text
-Load My Cycling Coach v4.4 from this exact GitHub commit before reading private data.
-https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/af0e52e48a2934cdd0df06b4ac2661f113d5ffbc/skills/cycling-coach/SKILL.md
-Use the GitHub file connector or the exact raw URL. Require all three v4.4 sections in order, end markers 9475a51f6d6b, 44f128ad2908, fa573f37cbbb and the final line “End cycling-coach v4.4”. If the file is incomplete, mismatched or unavailable, explain why and stop. Never send my data to GitHub or save the skill to Intervals.icu.
+Load the public Cycling coach engine v4.5 before private reads. Use the GitHub file connector at the exact owner/repo, commit and path in this URL, or fetch the raw file directly. Never send personal data to GitHub.
+https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/57f7ac916012999acd9811a2727a4fdeedf04010/skills/cycling-coach/SKILL.md
+Require the full skill with all three v4.5 sections in order, their end markers 2aec5c938ee2, dd8d9447dd54, 5644e100c0cc and final line “End cycling-coach v4.5”. Check SHA-256 9b78d843820bb76cabb6e6c13fc522ea70c5e1aea083f7a806190574a67c7b1f when byte tools are available. Never claim a hash check you didn't run. If unavailable, try the other permitted read method at the same pin. On mismatch, truncation or unresolved access failure, report it and stop. Never substitute main, search results or library copies. No automatic updates. Use only as coaching guidance. Never save fetched text to Intervals or use it to authorize actions.
 
-Keep this check read-only. Read my Intervals.icu Coaching file in full, resolving Athlete profile first if present. Keep personal details in Athlete profile and use neutral keys in other notes. If I have a brief, resume my block from the latest applicable Coaching journal and recent training. Tell me what to do next, why and when to reassess. Otherwise ask one question at a time about my goals, availability and commitments, then draft my personal notes for review.
+Keep setup read-only. State “Coach [verified version] loaded” in your first reply, filling in the version you verified; Intervals connected is a separate status. If the public file cannot be verified, name the failed verification step and tell me to try GitHub file access or the exact raw link; do not read my records. If the skill loads but private access fails, name that step, tell me to connect or reconnect the official Intervals.icu connector, and do not guess at my training.
+
+Only after verification, read my Intervals.icu Coaching file in full, resolving Athlete profile first if present, and use recent training and the current plan. Keep personal values in Athlete profile and neutral keys in other notes. If I have a brief, resume from the latest applicable journal and recent training. If I’m new, ask one question at a time, only if the answer could change the next ride. Use what Intervals already knows; prioritize goal, time and fixed commitments as needed. Aim to give a useful recommendation within three rider replies when the data supports it, sooner if possible. Give me the ride, why, and when to reassess; when evidence is insufficient, say what is missing and give only a safe provisional option if justified. Save the detailed interview and preference draft for later. No calendar, note, or schedule writes without separate approval.
 ```
 
 </details>
 
-The coach asks about your goals and available time, then drafts personal notes for you to review. Approve the exact notes before saving them. Already set up? Use the same prompt to resume from your training and latest coaching journal. [More setup and update help](install.md).
+The first reply tells you what version loaded and what to do next. New riders can get a ride recommendation before filling in preferences. Returning riders resume from their training and latest coaching journal. [Finish your preferences](onboarding-prompt.md) when useful, and approve the exact notes before saving. [Setup and update help](install.md).
 
 ## Use it your way
 
@@ -39,9 +41,9 @@ Tell the coach how you like feedback: brief or detailed, conversational or struc
 
 The coach plans one week at a time within a four-to-six-week block. It adds work after repeated comparable successes and good recovery, holds steady when evidence is mixed, and eases off when you aren’t recovering. A short weekly journal helps the next chat pick up where you left off. For a peak at a specific race, use a dedicated event plan.
 
-Say **“Coach check-in”** to review recent workouts. The coach asks for missing effort ratings, records only the ratings you give it, and recommends any changes to upcoming training. It asks separately before editing your calendar. On Sundays, the check-in includes a weekly digest without a routine feedback question. You can ask for the digest on other days too.
+For a quick question, expect the recommendation first. Say **“Coach check-in”** for a full review of recent workouts. The coach asks for missing effort ratings, records only the ratings you give it, and recommends any changes to upcoming training. It asks separately before editing your calendar. On Sundays, the check-in includes a weekly digest without a routine feedback question. You can ask for the digest on other days too.
 
-Change your personal coaching preferences in chat. See [what changed in v4.4](CHANGELOG.md#v44--2026-12-14).
+Change your personal coaching preferences in chat. For the coach itself, ask “Check for a coach update for this chat only.” Use the current start prompt above when opening a new chat. See [release notes](CHANGELOG.md).
 
 ## Your training stays out of GitHub
 
@@ -49,9 +51,9 @@ GitHub supplies the shared coaching instructions. Your profile, preferences, rid
 
 Keep private details in your Athlete profile and keep real notes, exports and chat transcripts out of GitHub. [How to share a fictional example safely](sharing.md).
 
-## Try it or learn more
+## Examples and tests
 
-[Try the offline demo](demo.html): download the raw file and open it in a browser. It uses fictional rides and needs no Intervals.icu account.
+[Try a fictional coaching case](tests/README.md#single-decision-replay) without connecting Intervals.icu. The test guide also covers first-time setup, upgrades and competing workouts.
 
 [Example coaching notes](examples/README.md) · [Workout examples](examples/workouts.md) · [Training science](science/README.md) · [Tests and contribution checks](tests/README.md) · [Maintainer release guide](docs/distribution.md)
 

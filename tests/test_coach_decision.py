@@ -1,24 +1,19 @@
-"""Regression checks for the offline rider records and distributable demo."""
+"""Regression checks for the fictional rider decisions."""
 import unittest
 
 from tools.check_sources import sources
-from tools.export_demo import instructions, records, render
-from tools.export_engine import ROOT, notes
+from coach_decision import instructions, packet, records
+from tools.export_engine import notes
 
 
-class Demo(unittest.TestCase):
-    def test_page_matches_release(self):
-        page = (ROOT / "demo.html").read_text(encoding="utf-8")
-        self.assertEqual(render(), page, "Run python3 -B tools/export_demo.py")
-        self.assertIn("default-src 'none'", page)
-        self.assertNotIn("https://", page)
-
+class CoachDecision(unittest.TestCase):
     def test_simulation_excludes_answers_and_external_context(self):
         prefix = instructions(notes())
         for body in notes().values():
             self.assertEqual(prefix.count(body), 1)
         for case in records():
-            prompt = prefix + case["facts"]
+            prompt = packet(case)
+            self.assertEqual(prompt, prefix + case["facts"])
             self.assertIn("No tools", prompt)
             for key in ("reason", "next", "fail", "action"):
                 self.assertNotIn(case[key], prompt)
