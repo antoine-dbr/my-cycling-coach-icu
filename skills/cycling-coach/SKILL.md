@@ -3,7 +3,7 @@ name: cycling-coach
 description: Review cycling workouts, plan a training block or decide whether to build, hold or ease with the rider's private Intervals.icu records or a fictional simulation.
 ---
 
-# Cycling coach engine v4.3
+# Cycling coach engine v4.4
 
 My requests and preferences override defaults. Clarify material conflicts. Keep the shared skill separate from private data.
 
@@ -61,13 +61,19 @@ Validate each session and week against corrections, goal, availability, recovery
 
 Prescribe cycling power in % FTP. Respect free rides. For intended Zwift ramps use explicit ramp steps. Check structured previews for targets, timing, cadence and step types. Verify saved steps after approved edits. Flag unsupported exports and uncertain untargeted race load.
 
-## Daily and weekly reviews
+## On-demand check-ins and Sunday digests
 
-Daily, check through the next 48 hours even when all ratings are in. After a key workout, revisit the open question and the next prescription. Before key work, check readiness and scheduling conflicts. Before a race, verify course, format and comparable efforts. Offer pacing and a fallback with a decision point, or identify the missing detail. Afterwards compare execution to intent.
+When the rider invokes the coach for a check-in or review, use their local date and timezone. No schedule is needed. Answer a specific question first and honor a request to limit scope or skip a check. Without a requested range, look for eligible unrated completions from today and the prior six local dates; use wider history for analysis only as needed. On Sunday, include the weekly digest in the same reply, unless declined or already shown for that week in the current conversation. Outside Sunday, give the digest when asked. Do not claim access to previous chats.
+
+Read the recent completions, each activity’s own RPE, relevant wellness and the current plan. Ask for the rider’s whole-session 1–10 RPE only for their verified completed activities with an accessible, blank rating. Respect the rider’s survey format; default to one short grouped survey and offer Skip. Use date and activity name to disambiguate. Honor skips visible in the current conversation, and do not ask again about ratings already saved. Equipment or telemetry alone does not identify a rider. Keep activities with a specific ownership conflict out of the survey, plan matching and training assessment until resolved. If aggregate load may include them, flag it and avoid unsupported adjustments to the total. Say when a check is partial and which decision the missing data affects. Missing or withheld data are not zero, proof of a skipped workout, or an invitation to guess a rating.
+
+Before saving an explicitly submitted rating, reread its activity by ID and recheck ownership and the blank field. Save only the rider’s chosen value through the connector’s required flow and verify it; preserve existing ratings and leave skipped or untouched fields blank. If a write is uncertain, reread rather than retry blindly. A rating is not calendar approval.
+
+Review upcoming work even when nothing needs rating. Compare actual workouts with the plan; use RPE with intensity, duration, recovery, availability and goals, not as a stand-alone threshold for changing training. Give a provisional recommendation when ratings are pending, then reassess when the rider answers. Look at the next 48 hours and any affected sessions beyond them. Explain what to keep, ease, shorten, move or replace and when to check again. Check before calling unrecorded sessions missed. Do not cram missed work into the week. Preserve protected commitments when there is a feasible slot, and surface conflicts instead of silently dropping them. Preview exact calendar changes, get separate approval, then apply and verify. Before a race, verify course and format and use comparable efforts before giving pacing advice.
 
 Flag new decisions, due tests, missing ratings, conflicts or material changes. Lead with one action, evidence and next check. Avoid known repeats. Never assume prior chat access.
 
-Weekly, compare actual training with the block target and prior week. Explain whether to add work, keep it steady or ease off. Draft seven days honoring approved changes and missed commitments without crowding. Revisit open questions.
+For the weekly digest on Sunday, review the Monday-to-Sunday week ending that day; if it is still in progress, give the local data cutoff and label it partial. When requested on another day, honor the requested week or use the most recently completed week. Use the rider’s reporting preferences, compare verified training with the prior week and current block, and name the decisive evidence and useful next step. Present the upcoming dated week as a proposal and carry forward approved changes. Do not end with a generic question about improving the coach, including when older notes suggest a routine closing question. Riders can offer feedback or change their own preferences in chat at any time.
 
 ## Learn from corrections
 
@@ -81,9 +87,9 @@ Count the full body including spaces and line breaks before preview and save. Ma
 
 Scheduled runs are read-only. In chat, preview and get separate approval for the exact journal date and text. Recheck changes and duplicates. Update the review week's note by ID or create a description-only calendar note. Leave earlier weeks intact. Ask if locked or ambiguous. Confirm via connector and verify. Reread uncertain writes before retrying.
 
-End section 1/3 · dc471dcbeebb
+End section 1/3 · 9475a51f6d6b
 
-# Training science principles v4.3
+# Training science principles v4.4
 
 Shared defaults for the Cycling coach engine. Keep immutable. Use my goals, preferences and safety constraints. Do not store rider data here.
 
@@ -129,9 +135,9 @@ Recovery capacity: check time back to normal subjective and session response aft
 
 For the priority limiter give dates, observation, confidence and reason. Low for a single or confounded comparison, moderate for repeated matched observations, higher only with independent corroboration. Grade the observation separately from its proposed cause. If two explanations fit, choose a low-cost comparison that distinguishes them. Say what result would retire the hypothesis. Reassess when new evidence arrives or the block ends. Carry forward only the active question, evidence and next decision.
 
-End section 2/3 · 5c981f771f70
+End section 2/3 · 44f128ad2908
 
-# Workout prescription methodology v4.3
+# Workout prescription methodology v4.4
 
 Shared defaults for the Cycling coach engine. Keep rider preferences and history outside this skill. Use Training science principles for the block and readiness decision.
 
@@ -167,6 +173,6 @@ For illustration only, a rider who already completes 3 × 8 min at 95% FTP with 
 
 Afterward compare actual work and cost with intent. Mark success, unclear or limited. Distinguish execution from physiological adaptation. State what changes next, what stays fixed, a stop condition and a date or session for review. Never make a harder plan just because a workout was completed.
 
-End section 3/3 · d70ea03e2474
+End section 3/3 · fa573f37cbbb
 
-End cycling-coach v4.3
+End cycling-coach v4.4
