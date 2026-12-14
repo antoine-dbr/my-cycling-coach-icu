@@ -2,13 +2,17 @@
 
 List user-visible changes under Unreleased as they land. When publishing, move them to a dated release with any upgrade steps and verification limits.
 
-## Unreleased
+## v4.5 — 2026-12-14
 
 - Removed the HTML demo. Fictional coaching cases and the scoring guide remain available as offline tests.
 - One verified start prompt for first-time setup and returning riders. It names the loaded version, separates connection failures from skill failures, and aims to recommend a ride within three rider replies before the optional interview.
 - Updates target the current chat by default and link to the current start prompt for future chats. Optional scheduler discovery and migration require a separate request.
 - Quick ride questions lead with the decision and ask for missing RPE only when it could change that decision. Full check-ins keep catch-up, explicit Skip and the Sunday digest. An approved journal helps with continuity but does not prove a rider saw a digest.
 - When key workouts compete, the coach names which one to protect, which to change first, why, and when to reassess.
+
+**Upgrade:** Ask your existing coach to check for a chat-only update and approve v4.5, or copy the [current start prompt](README.md#set-up-your-coach) into a new chat. No schedule changes are needed.
+
+**Verification:** 28 automated tests passed. Nine [fictional assistant rehearsals](tests/coach-journey-results.md) tested the setup, update and decision paths. The rehearsals did not test live account authorization, persistence across clients, or scheduler behavior.
 
 ## v4.4 — 2026-12-14
 
