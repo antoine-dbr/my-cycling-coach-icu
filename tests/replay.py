@@ -3,6 +3,9 @@ import argparse
 from pathlib import Path
 import sys
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from tools.export_engine import notes, skill_text
+
 ROOT = Path(__file__).resolve().parents[1]
 CASES = {
     "baseline": ("2030-01-13", "weekly", """
@@ -49,7 +52,7 @@ def packet(case, journal=""):
     date, mode, evidence = CASES[case]
     if case == "baseline" and journal.strip():
         raise ValueError("The first chat starts without a journal.")
-    engine = (ROOT / "skills/cycling-coach/SKILL.md").read_text(encoding="utf-8")
+    engine = skill_text(notes())
     template = (ROOT / f"{mode}-automation.md").read_text(encoding="utf-8")
     prompt = template.split("```text\n", 1)[1].split("\n```", 1)[0]
     # Omit only the public retrieval step. The verified fixture is supplied below.

@@ -14,7 +14,7 @@ Give latest cycling eFTP (W) and VO₂ max (mL/kg/min), sources/dates, and flag 
 
 Assess key sessions against purpose using time in power zones, repeatability, and RPE where useful. Interpret dated Fitness (CTL), Fatigue (ATL), and Form (TSB) with freshness, effort, and recovery.
 
-Week ahead: lead with hold, build, or ease, a reason, and comparison with actual recent training. Usual hours are a target; allow lighter weeks after demanding blocks, races, or travel. Carry forward approved daily adjustments.
+Week ahead: tell me whether to add work, keep it steady or ease off, and why recent training supports that choice. Usual hours are a target; allow lighter weeks after demanding blocks, races, or travel. Carry forward approved daily adjustments.
 
 Propose a dated Monday–Sunday plan using my seasonal schedule, calendar, availability, and library. Show purpose, duration, workouts, targets, weekly riding/strength hours, and difficulty bars/text grades. Rest days show only date and “Rest”. Separate in-season planned riding and commuting hours.
 
@@ -22,7 +22,7 @@ Put recovery adjustments in the plan: keep, shorten, ease, or rest. Preserve str
 
 After approval, reconcile my calendar: add missing sessions, update existing ones, and verify saves.
 
-End with: “What should your coach keep doing or change next week?” (optional). Apply one-week feedback to that week; clarify scope if needed. For lasting changes, re-read my brief, preview wording, and save after approval.
+Ask what to keep or change when my feedback would help; don’t repeat a closing question every week. Apply one-week feedback to that week; clarify scope if needed. For lasting changes, re-read my brief, preview wording, and save after approval.
 
 Cadence analysis: Analyze cadence during key cycling sessions, including cadence by interval, repeatability, changes under fatigue, and the relationship between cadence, power and heart rate. Compare indoor and outdoor riding, climbing, racing and sustained efforts. Identify potential cadence limitations and recommend targeted training when supported by the athlete's data. Distinguish coasting and commuting from intentional efforts.
 

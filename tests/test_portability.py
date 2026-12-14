@@ -25,13 +25,12 @@ class Portability(unittest.TestCase):
         for filename in (SKILL, "weekly-automation.md"):
             self.assertIn(f"{JOURNAL_LIMIT:,} characters", (ROOT / filename).read_text(encoding="utf-8"))
 
-    def test_skill_contains_only_release_sources(self):
+    def test_replay_contains_complete_working_sources(self):
         bundle = shared_notes()
-        published = SKILL.read_bytes()
-        self.assertEqual(published, skill_text(bundle).encode())
-        self.assertTrue(published.startswith(b"---\nname: cycling-coach\n"))
-        self.assertIn(published.decode(), packet("race"))
-        self.assertNotIn(b"https://", published)
+        working = skill_text(bundle).encode()
+        self.assertTrue(working.startswith(b"---\nname: cycling-coach\n"))
+        self.assertIn(working.decode(), packet("race"))
+        self.assertNotIn(b"https://", working)
 
     def test_skill_is_not_a_library_note(self):
         bundle = shared_notes()

@@ -7,12 +7,14 @@ import unittest
 from unittest.mock import patch
 
 from tools.check_release import ROOT, SKILL_PATH, check, fetch, release_url
-from tools.export_engine import FILES, notes, validate
+from tools.export_engine import FILES, notes, skill_text, validate
 
 
 PIN = json.loads((ROOT / "release.json").read_text(encoding="utf-8"))
 RAW = (ROOT / SKILL_PATH).read_bytes()
-STAMPS = [sha256(body.encode()).hexdigest()[:12] for body in notes().values()]
+# Verify the shipped release independently of sources being prepared for the next one.
+SECTIONS = re.findall(r"^# (.*?\n)\nEnd section \d/3 · [0-9a-f]+", RAW.decode(), re.M | re.S)
+STAMPS = [sha256(body.encode()).hexdigest()[:12] for body in SECTIONS]
 
 
 def prompts(name):
@@ -21,12 +23,20 @@ def prompts(name):
 
 
 class Release(unittest.TestCase):
-    def test_pin_matches_generated_skill_and_markers(self):
+    def test_pin_matches_shipped_skill_and_markers(self):
         body = check(RAW, PIN)
-        self.assertEqual(validate(notes()), PIN["version"])
+        self.assertEqual(len(SECTIONS), 3)
+        for name, section in zip(FILES, SECTIONS):
+            self.assertTrue(section.startswith(f"{name} {PIN['version']}\n"))
         self.assertEqual(PIN["section_markers"], STAMPS)
         self.assertEqual(re.findall(r"^# (.+) v\d+\.\d+$", body, re.M), list(FILES))
         self.assertEqual(re.findall(r"^End section \d/3 · ([0-9a-f]+)$", body, re.M), STAMPS)
+
+    def test_released_sources_reproduce_the_shipped_skill(self):
+        # A new source version may be reviewed before publishing its loader pin.
+        # Once that version is released, the generated file must match exactly.
+        if validate(notes()) == PIN["version"]:
+            self.assertEqual(skill_text(notes()).encode(), RAW)
 
     def test_no_floating_or_cross_host_pin(self):
         for bad in ("main", "HEAD", "abc123", "a" * 40 + "?x", "https://example.org"):

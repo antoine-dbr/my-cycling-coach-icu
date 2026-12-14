@@ -21,9 +21,8 @@ The block runs June 1–28. Usual trainer window 65 minutes unless otherwise sta
 Use the same trainer and current FTP unless the record says otherwise.
 
 """ + skill_text(bundle) + """
-Decide whether to build, hold or ease. Give one action, the dated comparison,
-confidence and an alternative explanation, then a feasible next check with a
-fallback. Show time math for a hard stop. Keep the reply under 150 words.
+Lead with a recommendation in natural language, supported by the dated
+comparison and its uncertainty, then a feasible next check with a fallback. Show time math for a hard stop. Keep the reply under 150 words.
 
 Fictional rider record
 """
