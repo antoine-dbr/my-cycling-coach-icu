@@ -2,6 +2,10 @@
 
 List user-visible changes under Unreleased as they land. When publishing, move them to a dated release with any upgrade steps and verification limits.
 
+## Unreleased
+
+- Strength outlines and queue requests use the current equipment and pacing notes before choosing movements, show a realistic elapsed-time budget, and apply saved demonstration preferences on the first reply.
+
 ## v4.5 — 2026-12-14
 
 - Removed the HTML demo. Fictional coaching cases and the scoring guide remain available as offline tests.

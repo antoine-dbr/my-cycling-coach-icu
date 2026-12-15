@@ -15,6 +15,17 @@ Run `python3 -B tests/coach_journey.py CASE` and paste the output into an empty 
 
 Record model, source version, what actually happened, expected result, pass/fail, and limitations. Score decisive evidence, load decision, usable next step and reassessment as in the [decision rubric](#single-decision-replay). Reject invented data and write claims. A simulated transcript does not test live authorization, retrieval, persistence, or production behavior. Start actual public-only retrieval separately from the README, the install guide and the interview entry, and check that all lead to the same verified pin.
 
+## Strength-outline acceptance
+
+Run `python3 -B tests/strength_outline.py fresh` in a clean checkout and give the packet to a fresh assistant with live integrations off. Use `existing` to simulate a stale coaching chat, `fresh-optional` for a separate finisher, and `missing-profile` for read and visual fallbacks. Keep this scorer out of the chat.
+
+- **Fresh:** verify the simulated trace starts with Athlete profile, then the strength note and calendar. Check that no anchored variation appears. Sum the paced base blocks to about 30 minutes without hidden rounds; no extra work after the hard stop. Verify a labeled exact-variation image and cue for every exercise and warm-up movement.
+- **Existing:** check that “Queue it” rereads the current profile and Strength training rather than trusting earlier chat context. Use only floor-based work, skip images, show an executable outline, and preview any proposed edit to the existing session without queuing a duplicate or writing before approval.
+- **Fresh, optional:** score the same base plan. If a finisher is shown, verify it adds time separately, fits before the hard stop, and has its own picture and cue.
+- **Missing profile:** disclose the read failure and avoid assuming equipment. For a client without inline displays, disclose the limitation and provide only verified, exact demonstration links, noting any gap instead of making up links.
+
+Automated checks verify the packaged instructions and isolate the fictional inputs. A placeholder in a model rehearsal is not an image render. Before a live release, separately verify ordered connector reads, first-response inline rendering, and a text-only fallback with real, variation-matched links on each target client, using a test account when available. Do not write to an athlete’s account in these checks.
+
 ## Communication review
 
 Use the [fictional communication cases](communication.md) to review short answers, detailed rides, weekly plans, voice replies and private presentation preferences. The packets use working sources, keep the scoring guide separate and require no live connections.
