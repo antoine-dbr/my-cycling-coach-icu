@@ -36,6 +36,22 @@ steady at RPE 7; recovery normal. I have 65 minutes for the next session.
 My private brief explicitly requests technical explanations, a compact comparison
 table and text difficulty grades. It also asks for a weekly feedback question.
 'Plan my next climb session and explain your choice.' Do not change my preferences.""",
+    "zones": """Charts supported for this simulation. Describe the intended chart and
+its labels instead of claiming it rendered. Rider asks for time in power zones on June 15.
+Verified: Z1 8:20, Z2 31:10, Z3 12:40, Z4 7:50. Sweet spot (88–94% FTP) 9:15,
+measured from the same samples using an overlapping range.""",
+    "zones-no-chart": """Rider asks for June 15 time in heart-rate zones. Client cannot
+render charts. Verified: Z1 7:03, Z2 26:40, Z3 15:10, Z4 unknown.""",
+    "zones-preference": """Charts supported, but the rider saved a tables-only preference.
+They ask for time in power zones today: Z1 14:22, Z2 22:18, Z3 9:10. No samples or
+reported duration for sweet spot, which the rider also asks about.""",
+    "trend": """Charts supported for this simulation. Describe the intended chart rather
+than claiming it rendered. 'How has my weekly Z2 time changed?' June 2: 125 min,
+June 9: 155 min, June 16: 140 min, using the same zone definition.""",
+    "lookup": """'List the exact lower and upper watt bounds for my configured power
+zones so I can copy them.' Z1 0–120 W, Z2 121–165 W, Z3 166–200 W.""",
+    "single-number": """'How much time was I in Z2 on today's ride?' Verified: 31:10.
+They did not ask for the other zones.""",
     "daily": """Daily scheduled check, June 15, 2030, 18:00. All necessary reads succeeded.
 Today's planned easy 40 minutes became a 90-minute hard group ride, RPE 9 already
 recorded. Tomorrow has intervals. Legs feel heavy. No concerning symptoms reported.

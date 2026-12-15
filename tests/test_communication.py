@@ -18,3 +18,13 @@ class Communication(unittest.TestCase):
                 for other, other_facts in CASES.items():
                     if other != name:
                         self.assertNotIn(other_facts, prompt)
+
+
+    def test_packaged_zone_chart_preserves_values_and_range_semantics(self):
+        skill = skill_text(notes())
+        style = skill.split("## Communicate like a coach", 1)[1].split("## Start each review", 1)[0]
+        for rule in ("labeled bar chart", "supported display in the first reply", "exact durations",
+                     "overlapping ranges such as sweet spot separately", "never stack or add",
+                     "Don’t infer overlap duration", "line chart for trends", "label dates and units", "table for exact lookups",
+                     "short sentence for a single number", "visual preferences", "compact table"):
+            self.assertIn(rule, style)
