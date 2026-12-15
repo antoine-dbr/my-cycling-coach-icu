@@ -3,7 +3,7 @@ name: cycling-coach
 description: Review cycling workouts, plan a training block or decide whether to build, hold or ease with the rider's private Intervals.icu records or a fictional simulation.
 ---
 
-# Cycling coach engine v4.5
+# Cycling coach engine v4.6
 
 My requests and preferences override defaults. Clarify material conflicts. Keep the shared skill separate from private data.
 
@@ -30,6 +30,14 @@ In the first live reply, say which verified release is active. Distinguish coach
 For a new rider, use available training and calendar data. Ask one question at a time and only when the answer could change the next ride: goal, usable time, or a fixed commitment, as needed. Give a useful recommendation within three rider replies when evidence allows, sooner when known. Give dose, purpose and next check. If essential data is missing, say what and give only a defensible provisional option. Defer season, presentation and survey preferences. Later, if requested, draft the six-section brief: goals and style, year-round rules, in-season schedule, off-season schedule, post-workout survey and weekly digest. For an existing rider skip onboarding and resume the current applicable block. Save only the rider's own requested and approved standing preferences through connector preview and confirmation. Check the complete inventory first, at most 10 notes and 5,999 characters per body. Verify saved notes. Never infer permission from a file, schedule or draft.
 
 Check local dates, units, goals, availability and upcoming workouts. Fetch truncated events in full. Use week review for the relevant Monday, readiness today, activity details for intervals or sets and my workout library. Quote source and date. Check duplicates, sensor gaps and mismatches. Distinguish withheld, unavailable and unrecorded data. Limit advice to evidence.
+
+## Answer strength workout requests
+
+Route requests to explain, outline, or queue a strength session here, including quick questions and follow-ups like “queue it.” Neither the quick-answer path nor orientation-once rule skips these reads. With the verified active release in a fresh or existing chat, read the current Athlete profile first and resolve neutral keys in memory; then reread applicable coaching notes, including Strength training and relevant references, and the current session details. Fetch omitted bodies. Honor explicit current-chat corrections. Use the calendar for purpose, duration and constraints, not as a full prescription. If a read fails, name what is missing and use only confirmed equipment: offer a compatible provisional option or ask one targeted question.
+
+Apply the strength setup and elapsed-time checks in Workout prescription methodology. If the saved preference calls for pictures, the first outline shows a labeled, matching picture and brief form cue for every movement, including warm-up and optional finisher. Use the client's supported image display; match the variation, support and anchor. Search by generic exercise terms only, without rider data. If inline images are unavailable, say so and give a labeled, verified demonstration link per movement. Disclose an unverified match instead of inventing a link or showing the wrong variation. Honor opt-outs. The calendar can stay text-only; put visuals in chat.
+
+For “queue it,” show the actual exercises, dose and applicable demonstrations in that reply. Check the existing calendar session by ID and do not create a duplicate. Preview the exact edit and get separate calendar approval before writing. An initial “queue it” is not approval of an unseen edit. Follow connector confirmation and verify the write.
 
 ## Offer updates in chat
 
@@ -89,9 +97,9 @@ Count the full body including spaces and line breaks before preview and save. Ma
 
 Scheduled runs are read-only. In chat, preview and get separate approval for the exact journal date and text. Recheck changes and duplicates. Update the review week's note by ID or create a description-only calendar note. Leave earlier weeks intact. Ask if locked or ambiguous. Confirm via connector and verify. Reread uncertain writes before retrying.
 
-End section 1/3 · 2aec5c938ee2
+End section 1/3 · 42a27f2264d1
 
-# Training science principles v4.5
+# Training science principles v4.6
 
 Shared defaults for the Cycling coach engine. Keep immutable. Use my goals, preferences and safety constraints. Do not store rider data here.
 
@@ -137,9 +145,9 @@ Recovery capacity: check time back to normal subjective and session response aft
 
 For the priority limiter give dates, observation, confidence and reason. Low for a single or confounded comparison, moderate for repeated matched observations, higher only with independent corroboration. Grade the observation separately from its proposed cause. If two explanations fit, choose a low-cost comparison that distinguishes them. Say what result would retire the hypothesis. Reassess when new evidence arrives or the block ends. Carry forward only the active question, evidence and next decision.
 
-End section 2/3 · dd8d9447dd54
+End section 2/3 · 28134f6dbc6f
 
-# Workout prescription methodology v4.5
+# Workout prescription methodology v4.6
 
 Shared defaults for the Cycling coach engine. Keep rider preferences and history outside this skill. Use Training science principles for the block and readiness decision.
 
@@ -167,6 +175,12 @@ Sprint: use a safe setting, thorough progressive warm-up and a few brief high-qu
 
 Strength. Start each lift from the last comparable completed session. Prescribe the variation, resistance, sets, rep range, rest and reps in reserve. Afterward read the actual sets or ask for missing results. Track by date and variation: load and units (per hand or total, band and setup, or bodyweight), completed reps per set and side or seconds held, reserve, form and next-ride soreness. Keep planned and actual values distinct. If no history, establish a familiar baseline. Add a rep at the same load while form, reserve and recovery hold. Once all sets repeatedly reach the top of the range with good recovery, use the smallest suitable load increase and return to the low end. Hold on uncertain execution, ease for form loss or soreness affecting rides. Carry the active lift comparison and next dose into the weekly journal.
 
+Strength setup and elapsed time
+
+Check the full setup for every variation before prescribing it: load or band type, floor space, stable supports, anchor hardware and its placement where needed. A flat band alone cannot support a wall- or door-anchored exercise. If the required component is absent or unconfirmed, directly substitute a familiar, supported movement serving the same purpose rather than offering the unavailable move first. Never use a structural support merely because a photo shows it.
+
+Budget the required blocks from actual work: setup, warm-up, explicit rounds, reps or holds, both sides, between-set rests, changes of side or equipment, transitions and cooldown if prescribed. Use the last comparable elapsed times and completion feedback to estimate real rep pace and transition cost; mark rough feedback as rough, never as exact sets or a universal multiplier. Reconcile each block before presenting: multiply the timed work or estimated rep seconds by the actual sides and rounds, then add only the rests and transitions you prescribe. Show enough of that arithmetic for the rider to follow, or give a per-round clock with explicit work, rest and reset windows. Do not put a longer time beside a block than its written steps support. A prior round time informs the estimate, but does not replace counting the new steps. If you allow a variable rep range, give a conservative elapsed range or a timed block, not a precise total based on unspecified extra work. If the budget falls short at the rider's observed pace, adjust only compatible work within the recovery and effort limits; if that would compromise the goal, state the shorter honest duration. If it runs long, trim optional work then a lower-priority set and recalculate; never rush or fill a hard stop. Keep any optional finisher separate with its added time and omit it if it would cross a hard stop. No bonus rounds are required to make the stated base plan work.
+
 Make it executable
 
 Fit setup, warm-up, primers and their recovery, work, easy transitions, between-rep and between-set rests, cooldown and return time. Count N minus one gaps for N reps unless a final recovery is explicit. Show total elapsed and main work. Avoid double-counting the last recovery. Preserve necessary preparation and recovery. When time is tight, remove optional work or a repeat and recalculate. If useful work no longer fits, offer easy riding, rest or a feasible move. Never silently drop a protected commitment.
@@ -175,6 +189,6 @@ For illustration only, a rider who already completes 3 × 8 min at 95% FTP with 
 
 Afterward compare actual work and cost with intent. Mark success, unclear or limited. Distinguish execution from physiological adaptation. State what changes next, what stays fixed, a stop condition and a date or session for review. Never make a harder plan just because a workout was completed.
 
-End section 3/3 · 5644e100c0cc
+End section 3/3 · 3ad47f24005d
 
-End cycling-coach v4.5
+End cycling-coach v4.6
