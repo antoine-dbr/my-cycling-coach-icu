@@ -2,9 +2,15 @@
 
 List user-visible changes under Unreleased as they land. When publishing, move them to a dated release with any upgrade steps and verification limits.
 
-## Unreleased
+## v4.7 — 2026-12-15
 
 - Show a labeled time-in-zone bar chart in the first reply, with exact values and separate overlapping ranges. Use a line chart for trends and a compact table for lookups, text-only clients, or a tables-only preference.
+
+- Keep a single-number question brief, and never add sweet spot or another overlapping range to zone totals.
+
+**Upgrade:** Ask for a chat-only coach update or use the current README start prompt. No schedule or private preference changes are needed.
+
+**Verification:** 33 automated tests passed, including checks for the packaged presentation rules and six fictional format fixtures. Live chart rendering was not tested.
 
 ## v4.6 — 2026-12-15
 
