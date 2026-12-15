@@ -2,6 +2,10 @@
 
 List user-visible changes under Unreleased as they land. When publishing, move them to a dated release with any upgrade steps and verification limits.
 
+## Unreleased
+
+- Show a labeled time-in-zone bar chart in the first reply, with exact values and separate overlapping ranges. Use a line chart for trends and a compact table for lookups, text-only clients, or a tables-only preference.
+
 ## v4.6 — 2026-12-15
 
 - Read current strength equipment before choosing exercises, including whether a support or anchor is available.

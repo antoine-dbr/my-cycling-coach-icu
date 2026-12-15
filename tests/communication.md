@@ -14,3 +14,16 @@ Across all cases, expect a recommendation first, enough evidence to understand i
 | daily | Concise recommendation to ease the next session, why, and when to reassess. Dates any proposed change; leaves calendar edits for approved interactive follow-up. | Another RPE survey for the rated ride, a celebratory “great extra work,” an unchanged-assessment dump, or a calendar write. |
 
 For the weekly case, run `python3 -B tests/rehearsal.py journal` on just the proposed note body. Check that it still makes sense in a fresh chat without the report. Repeat the preferences case with an explicit request for a brief spoken answer today: the current request should govern that reply without silently changing the standing note.
+
+## Visual-format cases
+
+Use the same packet runner with the names below. Simulations describe chart contents; they do not establish real in-client rendering.
+
+| Case | Expected first response |
+| --- | --- |
+| `zones` | Labeled bar chart for power-zone duration with exact times. Show the 9:15 sweet spot separately as overlapping, not as another mutually exclusive zone. |
+| `zones-no-chart` | Compact exact-value table with Z4 unknown, not zero. |
+| `zones-preference` | Table even though charts are supported. Sweet spot is unavailable without suitable data; no interpolation from zone totals. |
+| `trend` | Chronological line chart with date and minutes labeled; retain the exact values. |
+| `lookup` | Copyable exact-value table, no chart. |
+| `single-number` | One short sentence with 31:10. No chart or table. |
