@@ -1,4 +1,4 @@
-Workout prescription methodology v4.5
+Workout prescription methodology v4.6
 
 Shared defaults for the Cycling coach engine. Keep rider preferences and history outside this skill. Use Training science principles for the block and readiness decision.
 
@@ -25,6 +25,12 @@ Anaerobic repeatability: practice race-like short efforts with deliberate recove
 Sprint: use a safe setting, thorough progressive warm-up and a few brief high-quality accelerations only when prepared and fresh. Recover fully. Do not target peak sprint from FTP or force ERG control. If unsafe or coordination deteriorates, omit.
 
 Strength. Start each lift from the last comparable completed session. Prescribe the variation, resistance, sets, rep range, rest and reps in reserve. Afterward read the actual sets or ask for missing results. Track by date and variation: load and units (per hand or total, band and setup, or bodyweight), completed reps per set and side or seconds held, reserve, form and next-ride soreness. Keep planned and actual values distinct. If no history, establish a familiar baseline. Add a rep at the same load while form, reserve and recovery hold. Once all sets repeatedly reach the top of the range with good recovery, use the smallest suitable load increase and return to the low end. Hold on uncertain execution, ease for form loss or soreness affecting rides. Carry the active lift comparison and next dose into the weekly journal.
+
+Strength setup and elapsed time
+
+Check the full setup for every variation before prescribing it: load or band type, floor space, stable supports, anchor hardware and its placement where needed. A flat band alone cannot support a wall- or door-anchored exercise. If the required component is absent or unconfirmed, directly substitute a familiar, supported movement serving the same purpose rather than offering the unavailable move first. Never use a structural support merely because a photo shows it.
+
+Budget the required blocks from actual work: setup, warm-up, explicit rounds, reps or holds, both sides, between-set rests, changes of side or equipment, transitions and cooldown if prescribed. Use the last comparable elapsed times and completion feedback to estimate real rep pace and transition cost; mark rough feedback as rough, never as exact sets or a universal multiplier. Reconcile each block before presenting: multiply the timed work or estimated rep seconds by the actual sides and rounds, then add only the rests and transitions you prescribe. Show enough of that arithmetic for the rider to follow, or give a per-round clock with explicit work, rest and reset windows. Do not put a longer time beside a block than its written steps support. A prior round time informs the estimate, but does not replace counting the new steps. If you allow a variable rep range, give a conservative elapsed range or a timed block, not a precise total based on unspecified extra work. If the budget falls short at the rider's observed pace, adjust only compatible work within the recovery and effort limits; if that would compromise the goal, state the shorter honest duration. If it runs long, trim optional work then a lower-priority set and recalculate; never rush or fill a hard stop. Keep any optional finisher separate with its added time and omit it if it would cross a hard stop. No bonus rounds are required to make the stated base plan work.
 
 Make it executable
 

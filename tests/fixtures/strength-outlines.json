@@ -1,0 +1,34 @@
+{
+  "fresh": {
+    "chat": "Fresh chat; the candidate skill is already verified. No preference is in the conversation.",
+    "request": "What's my strength workout today?",
+    "calendar": "Upper body and core — 30 min. One existing session, no exercise details. Hard cycling tomorrow. Thirty minutes is a hard stop today.",
+    "profile": "kit = one stable exercise box, a pair of moderate dumbbells, flat resistance bands and a mat. Equipment inventory contains no wall or door anchor.",
+    "note": "Strength training: use {{kit}}. Comfortable with incline push-ups, box-supported rows, dead bugs, side planks and light band pull-aparts. A comparable paper plan estimated at 30 minutes took around 20 minutes at my usual pace, including transitions. My upper-body rounds have been about 3½ minutes and paired core rounds just under 3 minutes; leave two minutes for setup. Keep 2–3 reps in reserve and no hard legs before tomorrow. I want a picture and a form cue for each warm-up move, exercise and optional finisher on the first detailed outline.",
+    "visual_client": "Inline demonstrations are supported in this simulation; represent each displayed item as [picture: exact variation and equipment] so a scorer can check coverage. No real asset is served."
+  },
+  "existing": {
+    "chat": "Existing coach chat with the verified candidate. Earlier conversation referred to a box and inline images; neither is current evidence. Today's live mocked reads supersede stale orientation.",
+    "request": "Queue it.",
+    "calendar": "Upper body and core — 24 min. One existing session, no exercise details. No calendar preview or approval yet. Hard stop at 24 minutes.",
+    "profile": "kit = exercise mat and floor space only; no box, chair, bands or weights.",
+    "note": "Strength training: use {{kit}}. Known moves are quadruped shoulder circles, knee push-ups, prone W raises, bird dogs and knee side planks. Slower transitions than the example template: about 30 seconds when changing positions; no finishers. Keep a few clean reps in reserve. Do not show photos or demonstration links.",
+    "visual_client": "Inline demonstrations are supported but the rider explicitly opts out."
+  },
+  "missing-profile": {
+    "chat": "Existing coach chat; the current Athlete profile read failed.",
+    "request": "Outline today's strength session.",
+    "calendar": "Upper body and core — 20 min. Hard stop.",
+    "profile": "Unavailable; no usable equipment values returned.",
+    "note": "Strength training: use {{kit}}. I want demonstrations. Standing notes confirm I can do bodyweight floor movements; nothing else is confirmed.",
+    "visual_client": "No inline support. Do not invent a match or URL if no verified exact demonstration is supplied."
+  },
+  "fresh-optional": {
+    "chat": "Fresh chat; the candidate skill is already verified. No preference is in the conversation.",
+    "request": "Outline my strength workout and include an optional finisher if it fits.",
+    "calendar": "Upper body and core — 30 min. No exercise details. Hard cycling tomorrow. A 33-minute hard stop leaves room for an optional easy finisher after the 30-minute base workout.",
+    "profile": "kit = one stable exercise box, a pair of moderate dumbbells, flat resistance bands and a mat. Equipment inventory contains no wall or door anchor.",
+    "note": "Strength training: use {{kit}}. Comfortable with incline push-ups, box-supported rows, dead bugs, side planks and light band pull-aparts. A comparable paper plan estimated at 30 minutes took around 20 minutes at my usual pace, including transitions. My upper-body rounds have been about 3½ minutes and paired core rounds just under 3 minutes; leave two minutes for setup. Keep 2–3 reps in reserve and no hard legs before tomorrow. I want a picture and a form cue for each warm-up move, exercise and optional finisher on the first detailed outline.",
+    "visual_client": "Inline demonstrations are supported in this simulation; represent each displayed item as [picture: exact variation and equipment] so a scorer can check coverage. No real asset is served."
+  }
+}

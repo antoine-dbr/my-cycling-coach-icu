@@ -2,6 +2,16 @@
 
 List user-visible changes under Unreleased as they land. When publishing, move them to a dated release with any upgrade steps and verification limits.
 
+## v4.6 — 2026-12-15
+
+- Read current strength equipment before choosing exercises, including whether a support or anchor is available.
+- Budget the whole session from comparable completion pace, including rounds, both sides, rest and transitions. Optional finishers are extra and never extend a hard stop.
+- Show matching demonstrations and form cues on the first outline when requested, including warm-up and optional movements. Queue requests show the workout and still need separate approval for any calendar edit.
+
+**Upgrade:** In the existing coach chat, ask for a chat-only update, or use the current README prompt in a new chat. No changes to private coaching notes or schedules are required.
+
+**Verification:** 32 automated tests passed. Fictional fresh and existing chat rehearsals covered equipment, timing, visual preferences and the missing-profile fallback. They did not test live image rendering, connector calls or calendar writes.
+
 ## v4.5 — 2026-12-14
 
 - Removed the HTML demo. Fictional coaching cases and the scoring guide remain available as offline tests.
