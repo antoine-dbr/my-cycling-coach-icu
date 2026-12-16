@@ -348,7 +348,7 @@ class AdversarialRegression(unittest.TestCase):
 
     def test_optional_release_metadata_backward_compatibility(self):
         from tools.check_release import check_computation
-        self.assertIn('qualitative', check_computation(json.loads((ROOT / 'release.json').read_text())))
+        self.assertIn('qualitative', check_computation(json.loads((ROOT / 'releases/v4.8/release.json').read_text())))
         raw = test_manifest()
         with patch('tools.fetch_scoring.download', return_value=8) as download_mock:
             manifest = json.loads(raw)

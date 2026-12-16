@@ -1,4 +1,4 @@
-# Experimental workout difficulty and progression — v5.0 candidate
+# Experimental workout difficulty and progression — v5.0
 
 Algorithm `5.0.0-experimental.1`, JSON schema `1`, Python 3.10+. Standard library only. No network, credentials, database, model, service or commercial algorithm is involved. This is a reproducible **structural coaching heuristic**, not a validated physiological instrument. A decimal is a display resolution, not an accuracy claim. Do not compare categories or claim equivalence with a commercial score.
 

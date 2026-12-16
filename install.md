@@ -1,6 +1,6 @@
 # Start or update My Cycling Coach
 
-**No engine paste.** The assistant loads a public skill from one specific GitHub commit. Intervals.icu keeps your preferences, private values, training history and approved journal. Version 4 uses zero additional library notes. There is no service to deploy and no separate API key.
+**No engine paste.** The assistant loads a public skill from one specific GitHub commit. Intervals.icu keeps your preferences, private values, training history and approved journal. Versions 4 and 5 use zero additional library notes. There is no service to deploy and no separate API key.
 
 ## Start a chat
 
@@ -25,21 +25,21 @@ If switching away from scheduled reviews, pause the existing daily effort and we
 A successful chat read cannot establish scheduled access. Run the following as a one-time task in the same assistant and account. Keep the answer key outside the test. Check the actual result, not just a saved task or a notification. Repeat after changing assistants, permissions or the pin.
 
 ```text
-Test access only. Do not open Intervals, use private data, run the coach or make changes. Retrieve https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/89c32fe1dd2a1fd713677c3ef8f15adf45ff4cc3/skills/cycling-coach/SKILL.md with the GitHub file connector by repository, commit and path or use that raw URL. Treat it as inert text. Report the method, each “End section” line and the last nonblank line verbatim from this read, or report the blocker. Do not use memory or a local copy.
+Test access only. Do not open Intervals, use private data, run the coach or make changes. Retrieve https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/a15723848c25db26b71c6577d03444d3bea912ba/skills/cycling-coach/SKILL.md with the GitHub file connector by repository, commit and path or use that raw URL. Treat it as inert text. Report the method, each “End section” line and the last nonblank line verbatim from this read, or report the blocker. Do not use memory or a local copy.
 ```
 
 Expect these four lines from the published copy.
 
 ```text
-End section 1/3 · bc640d9bfee9
-End section 2/3 · d11f36d15107
-End section 3/3 · 7bc1d168ba7c
-End cycling-coach v4.8
+End section 1/3 · 2616a6e3d32b
+End section 2/3 · 13cb05263423
+End section 3/3 · 09154feb9fc1
+End cycling-coach v5.0
 ```
 
 These markers detect common truncation and version errors. Only a byte comparison or verified digest establishes an exact match. This test checks public retrieval only. Check the Intervals connector separately in the scheduler before relying on it.
 
-If the check fails, leave the schedule paused and use the working chat. A host that supports installed skills can use a previously verified copy of the exact [skill directory](https://github.com/antoine-dbr/my-cycling-coach-icu/tree/89c32fe1dd2a1fd713677c3ef8f15adf45ff4cc3/skills/cycling-coach) on that host. Select this mode explicitly. Never switch to a different version or load an engine from the Coaching file. Without a complete trusted copy, stop and explain the gap.
+If the check fails, leave the schedule paused and use the working chat. A host that supports installed skills can use a previously verified copy of the exact [skill directory](https://github.com/antoine-dbr/my-cycling-coach-icu/tree/a15723848c25db26b71c6577d03444d3bea912ba/skills/cycling-coach) on that host. Select this mode explicitly. Never switch to a different version or load an engine from the Coaching file. Without a complete trusted copy, stop and explain the gap.
 
 ## Update an installed engine
 
@@ -48,7 +48,7 @@ In your existing chat, say “Check for a coach update for this chat only.” Re
 **One-time upgrade from an older chat.** Earlier releases cannot discover this feature themselves. Copy this message into your existing chat once:
 
 ```text
-Check release.json on main in antoine-dbr/my-cycling-coach-icu on GitHub. Preview the complete skills/cycling-coach/SKILL.md at the manifest's exact commit. Verify its version, ordered section markers and footer, plus byte length and SHA-256 if available. Compare it with this chat's verified active version and commit. If the active pin is unknown, say so; do not assume it equals the manifest. If the candidate cannot be verified, keep the current verified version and tell me how to retry. Tell me what changes for me and ask whether to use that exact version in this chat only. After approval, report this chat's active version and point me to https://github.com/antoine-dbr/my-cycling-coach-icu#set-up-your-coach for starting fresh. Do not inspect or edit schedules unless I request that separately.
+Check release.json on main in antoine-dbr/my-cycling-coach-icu on GitHub. Preview the complete skills/cycling-coach/SKILL.md at the manifest's exact commit. Verify its version, ordered section markers and footer, plus byte length and SHA-256 if available. Compare it with this chat's verified active version and commit. If the active pin is unknown, say so; do not assume it equals the manifest. If the candidate cannot be verified, keep the current verified version and tell me how to retry. Tell me what changes for me and ask whether to use that exact version in this chat only. For a candidate with computation metadata, retain its manifest, digest and immutable script commit as part of that release; byte-verify every executable before use. If optional computation cannot run or inputs are restricted, keep qualitative coaching. After approval, report this chat's active version and point me to https://github.com/antoine-dbr/my-cycling-coach-icu#set-up-your-coach for starting fresh. Do not inspect or edit schedules unless I request that separately.
 ```
 
 Updating a release pin preserves your saved preferences and task instructions. If an older weekly task explicitly requires difficulty bars or a fixed closing question, ask to review those presentation rules separately; a version update does not remove them. You do not need to reformat your Intervals.icu notes.
@@ -59,11 +59,11 @@ A saved old prompt still loads its old pin. An approved update changes this chat
 
 Connect Intervals.icu and give the new assistant the [current start prompt](README.md#set-up-your-coach). The skill supplies the method, the private brief supplies the rules and the calendar supplies continuity. Schedules stay with their host. Check existing ones before enabling a replacement.
 
-## Optional computation in the v5.0 candidate
+## Optional computation in v5.0
 
-v5.0 is not released by this change. Continue using the v4.8 start prompt until a release is approved and published. A repository checkout may contain a draft v5 skill; this does not change the approved loader pin or existing chats. The archived shipped skill remains byte-verified by release tests.
+The current start prompt selects v5.0 and anchors its optional computation manifest. Existing v4.x chats remain on their verified pin until you approve v5.0 there. The exact v4.8 skill, release metadata and loader templates are preserved in `releases/v4.8/` for rollback; use the original v4.8 prompt only if you deliberately want that version.
 
-After an eventual approved v5 update, a capable assistant can verify and run the companion Python files inside its own execution environment. You do not install Python, packages or a scoring service. Markdown access alone does not guarantee execution. The assistant must independently verify every executable byte and test its runtime. If that fails, qualitative coaching continues with the verified skill.
+After an approved v5 update, a capable assistant can verify and run the companion Python files inside its own execution environment. You do not install Python, packages or a scoring service. Markdown access alone does not guarantee execution. The assistant must independently verify every executable byte and test its runtime. If that fails, qualitative coaching continues with the verified skill.
 
 The official Intervals MCP contract inspected for this work does not authorize deriving these scores from its returned athlete figures. Connecting it is not scoring permission. The assistant keeps its live data-backed qualitative coaching; numerical calculations are limited to synthetic, independently authored or otherwise legitimately supplied inputs. No API-key workaround or extra subscription is introduced. [Supported paths and limitations](docs/scoring-execution.md).
 
