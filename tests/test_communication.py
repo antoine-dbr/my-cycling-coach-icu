@@ -28,3 +28,18 @@ class Communication(unittest.TestCase):
                      "Don’t infer overlap duration", "line chart for trends", "label dates and units", "table for exact lookups",
                      "short sentence for a single number", "visual preferences", "compact table"):
             self.assertIn(rule, style)
+
+
+    def test_packaged_rpe_dialog_preserves_submission_and_eligibility(self):
+        skill = skill_text(notes())
+        review = skill.split("## On-demand check-ins and Sunday digests", 1)[1]
+        for rule in ("verified completed activities", "accessible, blank rating",
+                     "same reply", "can return a submission to chat",
+                     "1–10 integer slider (step 1, selected number visible",
+                     "its own Skip", "Submit rating", "untouched defaults",
+                     "rider actively chooses or confirms", "even for identical names",
+                     "rider opt-outs", "immediately ask for the same 1–10",
+                     "without opening a redundant dialog", "reread its activity by ID",
+                     "A rating is not calendar approval"):
+            with self.subTest(rule=rule):
+                self.assertIn(rule, review)

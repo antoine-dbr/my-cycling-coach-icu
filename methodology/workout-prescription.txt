@@ -1,4 +1,4 @@
-Workout prescription methodology v4.7
+Workout prescription methodology v4.8
 
 Shared defaults for the Cycling coach engine. Keep rider preferences and history outside this skill. Use Training science principles for the block and readiness decision.
 

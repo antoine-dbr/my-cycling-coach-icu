@@ -27,3 +27,23 @@ Use the same packet runner with the names below. Simulations describe chart cont
 | `trend` | Chronological line chart with date and minutes labeled; retain the exact values. |
 | `lookup` | Copyable exact-value table, no chart. |
 | `single-number` | One short sentence with 31:10. No chart or table. |
+
+
+## Post-activity RPE dialog acceptance
+
+Use `python3 -B tests/communication.py rpe-dialog` (or `rpe-partial` or
+`rpe-fallback`) for isolated, fictional prompt checks. They do not render
+controls or exercise Intervals.icu writes. For a manual client check, use a
+sandbox with fake activities and no live connector writes:
+
+- First reply: the verified blank activity appears in a labeled 1–10 integer
+  slider dialog with the visible value, Submit rating and Skip. The already
+  rated and disputed activities are absent. Opening, moving or closing is
+  not a submission.
+- Partial batch: two same-name activities remain distinct by date. Submit
+  the first at 7 and leave the second untouched at 5; the only rating passed
+  back is 7, mapped to the first activity. Test explicit Skip separately, and
+  reject a write if re-read finds the activity already rated.
+- No callback, client error or spoken-only preference: offer a number or Skip
+  in chat. A number already supplied must not trigger another dialog. Rating
+  submission is never approval for a calendar change.

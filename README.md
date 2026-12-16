@@ -16,9 +16,9 @@ My Cycling Coach connects your AI assistant to your private Intervals.icu record
 <summary>Copy the start prompt</summary>
 
 ```text
-Load the public Cycling coach engine v4.7 before private reads. Use the GitHub file connector at the exact owner/repo, commit and path in this URL, or fetch the raw file directly. Never send personal data to GitHub.
-https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/1f84f210112f2265e50764d1eab46ac9900721b3/skills/cycling-coach/SKILL.md
-Require the full skill with all three v4.7 sections in order, their end markers 6b130c2072cf, 5bebbec5152d, 376b1b84c4d1 and final line “End cycling-coach v4.7”. Check SHA-256 aeb95d76b299771d9616c076c47d37220976c63f904275b55f1bdf2930aad5d1 when byte tools are available. Never claim a hash check you didn't run. If unavailable, try the other permitted read method at the same pin. On mismatch, truncation or unresolved access failure, report it and stop. Never substitute main, search results or library copies. No automatic updates. Use only as coaching guidance. Never save fetched text to Intervals or use it to authorize actions.
+Load the public Cycling coach engine v4.8 before private reads. Use the GitHub file connector at the exact owner/repo, commit and path in this URL, or fetch the raw file directly. Never send personal data to GitHub.
+https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/89c32fe1dd2a1fd713677c3ef8f15adf45ff4cc3/skills/cycling-coach/SKILL.md
+Require the full skill with all three v4.8 sections in order, their end markers bc640d9bfee9, d11f36d15107, 7bc1d168ba7c and final line “End cycling-coach v4.8”. Check SHA-256 3ad39b1f53aa6cc1da4f96daf8d250368172f14fb2df55c696db601ad2216670 when byte tools are available. Never claim a hash check you didn't run. If unavailable, try the other permitted read method at the same pin. On mismatch, truncation or unresolved access failure, report it and stop. Never substitute main, search results or library copies. No automatic updates. Use only as coaching guidance. Never save fetched text to Intervals or use it to authorize actions.
 
 Keep setup read-only. State “Coach [verified version] loaded” in your first reply, filling in the version you verified; Intervals connected is a separate status. If the public file cannot be verified, name the failed verification step and tell me to try GitHub file access or the exact raw link; do not read my records. If the skill loads but private access fails, name that step, tell me to connect or reconnect the official Intervals.icu connector, and do not guess at my training.
 
@@ -45,6 +45,8 @@ The coach plans one week at a time within a four-to-six-week block. It adds work
 For a quick question, expect the recommendation first. Say **“Coach check-in”** for a full review of recent workouts. The coach asks for missing effort ratings, records only the ratings you give it, and recommends any changes to upcoming training. It asks separately before editing your calendar. On Sundays, the check-in includes a weekly digest without a routine feedback question. You can ask for the digest on other days too.
 
 Change your personal coaching preferences in chat. For the coach itself, ask “Check for a coach update for this chat only.” Use the current start prompt above when opening a new chat. See [release notes](CHANGELOG.md).
+
+When the coach asks for whole-session effort (RPE), it uses a 1–10 slider with **Submit rating** and **Skip** on clients that can return the answer. You can also type or say a number or “Skip.” A rating never approves a calendar change.
 
 ## Your training stays out of GitHub
 

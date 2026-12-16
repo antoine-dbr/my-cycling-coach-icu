@@ -2,6 +2,15 @@
 
 List user-visible changes under Unreleased as they land. When publishing, move them to a dated release with any upgrade steps and verification limits.
 
+## v4.8 — 2026-12-16
+
+- When the coach asks for post-activity RPE, compatible clients now default to a 1–10 slider with Submit and Skip in the first reply. A typed or spoken number remains available, including when the client can’t return a form response.
+- Only explicitly submitted choices can be saved. Untouched defaults and skipped entries stay blank; submitting a rating does not approve calendar changes.
+
+**Upgrade:** In a coaching chat, ask “Check for a coach update for this chat only.” Approve v4.8 there, or copy the new start prompt for a new chat. No schedule changes needed.
+
+**Verification:** Offline tests cover the shipped prompt and fictional single, partial and fallback survey cases. No live client rendering or Intervals.icu writes were tested.
+
 ## v4.7 — 2026-12-15
 
 - Show a labeled time-in-zone bar chart in the first reply, with exact values and separate overlapping ranges. Use a line chart for trends and a compact table for lookups, text-only clients, or a tables-only preference.
