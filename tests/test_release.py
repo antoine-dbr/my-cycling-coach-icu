@@ -11,7 +11,8 @@ from tools.export_engine import FILES, notes, skill_text, validate
 
 
 PIN = json.loads((ROOT / "release.json").read_text(encoding="utf-8"))
-RAW = (ROOT / SKILL_PATH).read_bytes()
+ARCHIVE = ROOT / "releases" / PIN["version"] / "SKILL.md"
+RAW = (ARCHIVE if ARCHIVE.exists() else ROOT / SKILL_PATH).read_bytes()
 # Verify the shipped release independently of sources being prepared for the next one.
 SECTIONS = re.findall(r"^# (.*?\n)\nEnd section \d/3 · [0-9a-f]+", RAW.decode(), re.M | re.S)
 STAMPS = [sha256(body.encode()).hexdigest()[:12] for body in SECTIONS]

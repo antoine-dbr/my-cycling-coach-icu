@@ -3,3 +3,7 @@ athlete-profile.md
 athlete-profile.private.*
 *.private.md
 private/
+
+# Python bytecode is host-specific and never part of the verified source bundle.
+__pycache__/
+*.py[cod]

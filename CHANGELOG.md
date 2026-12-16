@@ -2,6 +2,19 @@
 
 List user-visible changes under Unreleased as they land. When publishing, move them to a dated release with any upgrade steps and verification limits.
 
+## Unreleased — target v5.0
+
+- Add an optional deterministic standard-library Python engine for six structured cycling categories, with explainable difficulty, independently reconstructed progression, confidence and adaptive classification. Scores are experimental within-category estimates, not measured fitness or commercial-score equivalents.
+- Preserve readiness, illness/injury, fatigue, races, protected commitments and block objectives above numerical comparisons. New or incomplete evidence can remain unknown; inactivity reduces confidence without mechanically reducing fitness. Keep historical FTP and effective workload.
+- Add strict JSON validation, algorithm/parameter metadata, immutable computation manifests, byte verification before execution and an isolated JSON-only runner. No new service, API key, rider installation, persistence or mandatory automation.
+- Integrate optional calculations into onboarding, session design, reviews, RPE, adaptive plans, digests and requested progression charts while retaining all existing write approvals and presentation preferences.
+- Document a material integration limit: the inspected official Intervals MCP contract restricts derived scoring of its returned figures. Live connector coaching remains qualitative. Standalone synthetic and independently permitted input paths are supported; no restriction bypass is provided.
+- Add a 61-workout synthetic corpus, invariant sweeps, historical replay, end-to-end scenarios, distribution failure tests and an adversarial review. Real-world athlete calibration and additional clients remain unverified.
+
+**Upgrade:** No release is activated by this PR. The public manifest, start prompt and scheduled pins remain v4.8. The draft v5 skill is checked against its working sources; the exact shipped v4.8 skill is archived for legacy release verification. After eventual publication, the existing specific update approval flow applies, with no note migration.
+
+**Verification:** See [scoring validation and review](docs/scoring-validation.md) for actual test outcomes, public-only distribution checks, limitations and the critical review. No private athlete data were read or committed.
+
 ## v4.8 — 2026-12-16
 
 - When the coach asks for post-activity RPE, compatible clients now default to a 1–10 slider with Submit and Skip in the first reply. A typed or spoken number remains available, including when the client can’t return a form response.

@@ -169,3 +169,19 @@ The six files in `fixtures/rider/` came from a one-time read-only import of dire
 Each ride retains a weekday number, duration and available mean power (W), speed (m/s) and heart rate (bpm). The 20 in-season rides also have time-binned recordings for available channels, including elevation relative to the first available elevation sample. The 17 off-season rides have summaries only because the connector reached its daily recording allowance. Missing channels are omitted or null. Each week agent receives the ride means and all available time bins for its case. Time-averaged bins cannot establish precise interval boundaries.
 
 The reference totals for both weeks are the provider’s cycling ride count, minutes, distance (m), elevation gain (m) and cycling load. Cycling load is distinct from power-based TSS. The digest is checked against the reference totals directly, avoiding discrepancies from integrating downsampled streams. The fixture validator allows only the documented numeric telemetry and fixed schema labels. No original calendar dates, account or activity IDs, coordinates, route or device names, absolute elevations, or original file names are retained. Real telemetry can still have recognizable patterns.
+
+## Deterministic scoring (v5.0 candidate)
+
+Run all existing and new checks with `python3 -B -m unittest discover -s tests -v`. The new [test_scoring.py](test_scoring.py) uses synthetic data only. [scoring_cases.py](scoring_cases.py) generates the checked-in 61-workout corpus, the seven requested over-under comparisons and a 12-week replay across three simulated blocks. No connector or private data is needed.
+
+```sh
+python3 -B tests/scoring_cases.py corpus
+python3 -B tests/scoring_cases.py input
+python3 -B tests/scoring_cases.py
+```
+
+The final command runs the trusted development sources and prints replay output. For the distribution path, use the reviewed manifest and verified runner in the [release guide](../docs/distribution.md#optional-v5-computation-bundle); never skip executable integrity in a coaching session. Example stdin files live in [examples/scoring](../examples/scoring/README.md).
+
+Regression coverage includes category-specific structure, longer work, shorter/harder recoveries, equal work/load with different structure, zero-rest segmentation, support time, low/high/missing RPE, recovery gaps, phase execution, partial work, repeated/confounded failures, FTP changes, inactivity, setting/family comparability, duplicates, malformed data, boundaries, mixed/unsupported categories, deterministic replay, 250 seeded monotonicity trials and verified isolated execution. Distribution tests reject changed bytes, wrong commits and unsafe paths and exercise unavailable Python. Existing v4.x tests continue verifying published loader pins against the archived shipped skill; candidate checks verify the generated v5 skill matches working sources.
+
+Fresh/existing chat scenarios and Build/Hold/Ease examples are reproducible simulations, not proof that every LLM follows instructions. Numerical validation establishes implementation consistency, not physiological accuracy. [Validation record and adversarial review](../docs/scoring-validation.md) · [Scientific assumptions](../docs/scoring-methodology.md) · [Connector/client limitations](../docs/scoring-execution.md).

@@ -58,3 +58,13 @@ A saved old prompt still loads its old pin. An approved update changes this chat
 ## Switch assistants
 
 Connect Intervals.icu and give the new assistant the [current start prompt](README.md#set-up-your-coach). The skill supplies the method, the private brief supplies the rules and the calendar supplies continuity. Schedules stay with their host. Check existing ones before enabling a replacement.
+
+## Optional computation in the v5.0 candidate
+
+v5.0 is not released by this change. Continue using the v4.8 start prompt until a release is approved and published. A repository checkout may contain a draft v5 skill; this does not change the approved loader pin or existing chats. The archived shipped skill remains byte-verified by release tests.
+
+After an eventual approved v5 update, a capable assistant can verify and run the companion Python files inside its own execution environment. You do not install Python, packages or a scoring service. Markdown access alone does not guarantee execution. The assistant must independently verify every executable byte and test its runtime. If that fails, qualitative coaching continues with the verified skill.
+
+The official Intervals MCP contract inspected for this work does not authorize deriving these scores from its returned athlete figures. Connecting it is not scoring permission. The assistant keeps its live data-backed qualitative coaching; numerical calculations are limited to synthetic, independently authored or otherwise legitimately supplied inputs. No API-key workaround or extra subscription is introduced. [Supported paths and limitations](docs/scoring-execution.md).
+
+Read-only calculations introduce no extra approval. Existing note, calendar, RPE and update approvals remain. No questionnaires, score database, note migration or mandatory automation are added. Unknown progression is a normal starting point, not a missing setup step.
