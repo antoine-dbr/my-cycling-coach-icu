@@ -63,3 +63,11 @@ Keep private details in your Athlete profile and keep real notes, exports and ch
 Feedback and contributions are welcome; please use fictional examples. You can use, adapt and share this project under the [MIT License](LICENSE).
 
 This is training guidance, not medical advice. AI can make mistakes; use your judgment when deciding whether a workout is right for you.
+
+## v5.0 development preview
+
+The feature branch adds an optional, experimental Python engine for structured workout difficulty, independent category progression and adaptive comparison. Python runs inside a capable assistant environment; riders install nothing. The [methodology](docs/scoring-methodology.md) explains the formulas and limits, and [execution investigation](docs/scoring-execution.md) records what was actually tested.
+
+The official Intervals MCP contract currently restricts derived scoring of its returned figures. Live coaching through that connector therefore stays qualitative. The standalone engine supports synthetic workouts and independently permitted inputs; it never sends athlete data to GitHub. Numerical estimates are not validated fitness measurements.
+
+This is an **unreleased v5.0 candidate**. The start prompt above still loads v4.8, existing chats remain on their approved release, and no calendar or notes migrate automatically. Maintainers can run the [synthetic examples and regressions](tests/README.md#deterministic-scoring-v50-candidate) now.

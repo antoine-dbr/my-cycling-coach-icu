@@ -1,0 +1,5231 @@
+[
+  {
+    "name": "endurance-1x60-r60",
+    "workout": {
+      "category": "endurance",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 3600,
+              "power_ftp": 0.65
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "endurance-1x60-r180",
+    "workout": {
+      "category": "endurance",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 3600,
+              "power_ftp": 0.65
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "endurance-1x60-r360",
+    "workout": {
+      "category": "endurance",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 3600,
+              "power_ftp": 0.65
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "endurance-3x60-r60",
+    "workout": {
+      "category": "endurance",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 3600,
+              "power_ftp": 0.65
+            }
+          ],
+          "recovery": {
+            "seconds": 60,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 3600,
+              "power_ftp": 0.65
+            }
+          ],
+          "recovery": {
+            "seconds": 60,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 3600,
+              "power_ftp": 0.65
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "endurance-3x60-r180",
+    "workout": {
+      "category": "endurance",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 3600,
+              "power_ftp": 0.65
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 3600,
+              "power_ftp": 0.65
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 3600,
+              "power_ftp": 0.65
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "endurance-3x60-r360",
+    "workout": {
+      "category": "endurance",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 3600,
+              "power_ftp": 0.65
+            }
+          ],
+          "recovery": {
+            "seconds": 360,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 3600,
+              "power_ftp": 0.65
+            }
+          ],
+          "recovery": {
+            "seconds": 360,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 3600,
+              "power_ftp": 0.65
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "endurance-5x60-r60",
+    "workout": {
+      "category": "endurance",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 3600,
+              "power_ftp": 0.65
+            }
+          ],
+          "recovery": {
+            "seconds": 60,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 3600,
+              "power_ftp": 0.65
+            }
+          ],
+          "recovery": {
+            "seconds": 60,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 3600,
+              "power_ftp": 0.65
+            }
+          ],
+          "recovery": {
+            "seconds": 60,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 3600,
+              "power_ftp": 0.65
+            }
+          ],
+          "recovery": {
+            "seconds": 60,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 3600,
+              "power_ftp": 0.65
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "endurance-5x60-r180",
+    "workout": {
+      "category": "endurance",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 3600,
+              "power_ftp": 0.65
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 3600,
+              "power_ftp": 0.65
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 3600,
+              "power_ftp": 0.65
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 3600,
+              "power_ftp": 0.65
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 3600,
+              "power_ftp": 0.65
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "endurance-5x60-r360",
+    "workout": {
+      "category": "endurance",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 3600,
+              "power_ftp": 0.65
+            }
+          ],
+          "recovery": {
+            "seconds": 360,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 3600,
+              "power_ftp": 0.65
+            }
+          ],
+          "recovery": {
+            "seconds": 360,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 3600,
+              "power_ftp": 0.65
+            }
+          ],
+          "recovery": {
+            "seconds": 360,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 3600,
+              "power_ftp": 0.65
+            }
+          ],
+          "recovery": {
+            "seconds": 360,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 3600,
+              "power_ftp": 0.65
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "tempo-1x15-r60",
+    "workout": {
+      "category": "tempo",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 900,
+              "power_ftp": 0.82
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "tempo-1x15-r180",
+    "workout": {
+      "category": "tempo",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 900,
+              "power_ftp": 0.82
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "tempo-1x15-r360",
+    "workout": {
+      "category": "tempo",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 900,
+              "power_ftp": 0.82
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "tempo-3x15-r60",
+    "workout": {
+      "category": "tempo",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 900,
+              "power_ftp": 0.82
+            }
+          ],
+          "recovery": {
+            "seconds": 60,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 900,
+              "power_ftp": 0.82
+            }
+          ],
+          "recovery": {
+            "seconds": 60,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 900,
+              "power_ftp": 0.82
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "tempo-3x15-r180",
+    "workout": {
+      "category": "tempo",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 900,
+              "power_ftp": 0.82
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 900,
+              "power_ftp": 0.82
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 900,
+              "power_ftp": 0.82
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "tempo-3x15-r360",
+    "workout": {
+      "category": "tempo",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 900,
+              "power_ftp": 0.82
+            }
+          ],
+          "recovery": {
+            "seconds": 360,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 900,
+              "power_ftp": 0.82
+            }
+          ],
+          "recovery": {
+            "seconds": 360,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 900,
+              "power_ftp": 0.82
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "tempo-5x15-r60",
+    "workout": {
+      "category": "tempo",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 900,
+              "power_ftp": 0.82
+            }
+          ],
+          "recovery": {
+            "seconds": 60,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 900,
+              "power_ftp": 0.82
+            }
+          ],
+          "recovery": {
+            "seconds": 60,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 900,
+              "power_ftp": 0.82
+            }
+          ],
+          "recovery": {
+            "seconds": 60,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 900,
+              "power_ftp": 0.82
+            }
+          ],
+          "recovery": {
+            "seconds": 60,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 900,
+              "power_ftp": 0.82
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "tempo-5x15-r180",
+    "workout": {
+      "category": "tempo",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 900,
+              "power_ftp": 0.82
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 900,
+              "power_ftp": 0.82
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 900,
+              "power_ftp": 0.82
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 900,
+              "power_ftp": 0.82
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 900,
+              "power_ftp": 0.82
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "tempo-5x15-r360",
+    "workout": {
+      "category": "tempo",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 900,
+              "power_ftp": 0.82
+            }
+          ],
+          "recovery": {
+            "seconds": 360,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 900,
+              "power_ftp": 0.82
+            }
+          ],
+          "recovery": {
+            "seconds": 360,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 900,
+              "power_ftp": 0.82
+            }
+          ],
+          "recovery": {
+            "seconds": 360,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 900,
+              "power_ftp": 0.82
+            }
+          ],
+          "recovery": {
+            "seconds": 360,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 900,
+              "power_ftp": 0.82
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "sweet_spot-1x12-r60",
+    "workout": {
+      "category": "sweet_spot",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 720,
+              "power_ftp": 0.9
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "sweet_spot-1x12-r180",
+    "workout": {
+      "category": "sweet_spot",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 720,
+              "power_ftp": 0.9
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "sweet_spot-1x12-r360",
+    "workout": {
+      "category": "sweet_spot",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 720,
+              "power_ftp": 0.9
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "sweet_spot-3x12-r60",
+    "workout": {
+      "category": "sweet_spot",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 720,
+              "power_ftp": 0.9
+            }
+          ],
+          "recovery": {
+            "seconds": 60,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 720,
+              "power_ftp": 0.9
+            }
+          ],
+          "recovery": {
+            "seconds": 60,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 720,
+              "power_ftp": 0.9
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "sweet_spot-3x12-r180",
+    "workout": {
+      "category": "sweet_spot",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 720,
+              "power_ftp": 0.9
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 720,
+              "power_ftp": 0.9
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 720,
+              "power_ftp": 0.9
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "sweet_spot-3x12-r360",
+    "workout": {
+      "category": "sweet_spot",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 720,
+              "power_ftp": 0.9
+            }
+          ],
+          "recovery": {
+            "seconds": 360,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 720,
+              "power_ftp": 0.9
+            }
+          ],
+          "recovery": {
+            "seconds": 360,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 720,
+              "power_ftp": 0.9
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "sweet_spot-5x12-r60",
+    "workout": {
+      "category": "sweet_spot",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 720,
+              "power_ftp": 0.9
+            }
+          ],
+          "recovery": {
+            "seconds": 60,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 720,
+              "power_ftp": 0.9
+            }
+          ],
+          "recovery": {
+            "seconds": 60,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 720,
+              "power_ftp": 0.9
+            }
+          ],
+          "recovery": {
+            "seconds": 60,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 720,
+              "power_ftp": 0.9
+            }
+          ],
+          "recovery": {
+            "seconds": 60,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 720,
+              "power_ftp": 0.9
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "sweet_spot-5x12-r180",
+    "workout": {
+      "category": "sweet_spot",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 720,
+              "power_ftp": 0.9
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 720,
+              "power_ftp": 0.9
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 720,
+              "power_ftp": 0.9
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 720,
+              "power_ftp": 0.9
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 720,
+              "power_ftp": 0.9
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "sweet_spot-5x12-r360",
+    "workout": {
+      "category": "sweet_spot",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 720,
+              "power_ftp": 0.9
+            }
+          ],
+          "recovery": {
+            "seconds": 360,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 720,
+              "power_ftp": 0.9
+            }
+          ],
+          "recovery": {
+            "seconds": 360,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 720,
+              "power_ftp": 0.9
+            }
+          ],
+          "recovery": {
+            "seconds": 360,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 720,
+              "power_ftp": 0.9
+            }
+          ],
+          "recovery": {
+            "seconds": 360,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 720,
+              "power_ftp": 0.9
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "threshold-1x8-r60",
+    "workout": {
+      "category": "threshold",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 480,
+              "power_ftp": 1.0
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "threshold-1x8-r180",
+    "workout": {
+      "category": "threshold",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 480,
+              "power_ftp": 1.0
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "threshold-1x8-r360",
+    "workout": {
+      "category": "threshold",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 480,
+              "power_ftp": 1.0
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "threshold-3x8-r60",
+    "workout": {
+      "category": "threshold",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 480,
+              "power_ftp": 1.0
+            }
+          ],
+          "recovery": {
+            "seconds": 60,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 480,
+              "power_ftp": 1.0
+            }
+          ],
+          "recovery": {
+            "seconds": 60,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 480,
+              "power_ftp": 1.0
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "threshold-3x8-r180",
+    "workout": {
+      "category": "threshold",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 480,
+              "power_ftp": 1.0
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 480,
+              "power_ftp": 1.0
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 480,
+              "power_ftp": 1.0
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "threshold-3x8-r360",
+    "workout": {
+      "category": "threshold",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 480,
+              "power_ftp": 1.0
+            }
+          ],
+          "recovery": {
+            "seconds": 360,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 480,
+              "power_ftp": 1.0
+            }
+          ],
+          "recovery": {
+            "seconds": 360,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 480,
+              "power_ftp": 1.0
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "threshold-5x8-r60",
+    "workout": {
+      "category": "threshold",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 480,
+              "power_ftp": 1.0
+            }
+          ],
+          "recovery": {
+            "seconds": 60,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 480,
+              "power_ftp": 1.0
+            }
+          ],
+          "recovery": {
+            "seconds": 60,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 480,
+              "power_ftp": 1.0
+            }
+          ],
+          "recovery": {
+            "seconds": 60,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 480,
+              "power_ftp": 1.0
+            }
+          ],
+          "recovery": {
+            "seconds": 60,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 480,
+              "power_ftp": 1.0
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "threshold-5x8-r180",
+    "workout": {
+      "category": "threshold",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 480,
+              "power_ftp": 1.0
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 480,
+              "power_ftp": 1.0
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 480,
+              "power_ftp": 1.0
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 480,
+              "power_ftp": 1.0
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 480,
+              "power_ftp": 1.0
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "threshold-5x8-r360",
+    "workout": {
+      "category": "threshold",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 480,
+              "power_ftp": 1.0
+            }
+          ],
+          "recovery": {
+            "seconds": 360,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 480,
+              "power_ftp": 1.0
+            }
+          ],
+          "recovery": {
+            "seconds": 360,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 480,
+              "power_ftp": 1.0
+            }
+          ],
+          "recovery": {
+            "seconds": 360,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 480,
+              "power_ftp": 1.0
+            }
+          ],
+          "recovery": {
+            "seconds": 360,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 480,
+              "power_ftp": 1.0
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "vo2_max-1x3-r60",
+    "workout": {
+      "category": "vo2_max",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 180,
+              "power_ftp": 1.15
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "vo2_max-1x3-r180",
+    "workout": {
+      "category": "vo2_max",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 180,
+              "power_ftp": 1.15
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "vo2_max-1x3-r360",
+    "workout": {
+      "category": "vo2_max",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 180,
+              "power_ftp": 1.15
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "vo2_max-3x3-r60",
+    "workout": {
+      "category": "vo2_max",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 180,
+              "power_ftp": 1.15
+            }
+          ],
+          "recovery": {
+            "seconds": 60,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 180,
+              "power_ftp": 1.15
+            }
+          ],
+          "recovery": {
+            "seconds": 60,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 180,
+              "power_ftp": 1.15
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "vo2_max-3x3-r180",
+    "workout": {
+      "category": "vo2_max",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 180,
+              "power_ftp": 1.15
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 180,
+              "power_ftp": 1.15
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 180,
+              "power_ftp": 1.15
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "vo2_max-3x3-r360",
+    "workout": {
+      "category": "vo2_max",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 180,
+              "power_ftp": 1.15
+            }
+          ],
+          "recovery": {
+            "seconds": 360,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 180,
+              "power_ftp": 1.15
+            }
+          ],
+          "recovery": {
+            "seconds": 360,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 180,
+              "power_ftp": 1.15
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "vo2_max-5x3-r60",
+    "workout": {
+      "category": "vo2_max",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 180,
+              "power_ftp": 1.15
+            }
+          ],
+          "recovery": {
+            "seconds": 60,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 180,
+              "power_ftp": 1.15
+            }
+          ],
+          "recovery": {
+            "seconds": 60,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 180,
+              "power_ftp": 1.15
+            }
+          ],
+          "recovery": {
+            "seconds": 60,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 180,
+              "power_ftp": 1.15
+            }
+          ],
+          "recovery": {
+            "seconds": 60,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 180,
+              "power_ftp": 1.15
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "vo2_max-5x3-r180",
+    "workout": {
+      "category": "vo2_max",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 180,
+              "power_ftp": 1.15
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 180,
+              "power_ftp": 1.15
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 180,
+              "power_ftp": 1.15
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 180,
+              "power_ftp": 1.15
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 180,
+              "power_ftp": 1.15
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "vo2_max-5x3-r360",
+    "workout": {
+      "category": "vo2_max",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 180,
+              "power_ftp": 1.15
+            }
+          ],
+          "recovery": {
+            "seconds": 360,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 180,
+              "power_ftp": 1.15
+            }
+          ],
+          "recovery": {
+            "seconds": 360,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 180,
+              "power_ftp": 1.15
+            }
+          ],
+          "recovery": {
+            "seconds": 360,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 180,
+              "power_ftp": 1.15
+            }
+          ],
+          "recovery": {
+            "seconds": 360,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 180,
+              "power_ftp": 1.15
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "anaerobic-1x0.5-r60",
+    "workout": {
+      "category": "anaerobic",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 30.0,
+              "power_ftp": 1.5
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "anaerobic-1x0.5-r180",
+    "workout": {
+      "category": "anaerobic",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 30.0,
+              "power_ftp": 1.5
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "anaerobic-1x0.5-r360",
+    "workout": {
+      "category": "anaerobic",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 30.0,
+              "power_ftp": 1.5
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "anaerobic-3x0.5-r60",
+    "workout": {
+      "category": "anaerobic",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 30.0,
+              "power_ftp": 1.5
+            }
+          ],
+          "recovery": {
+            "seconds": 60,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30.0,
+              "power_ftp": 1.5
+            }
+          ],
+          "recovery": {
+            "seconds": 60,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30.0,
+              "power_ftp": 1.5
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "anaerobic-3x0.5-r180",
+    "workout": {
+      "category": "anaerobic",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 30.0,
+              "power_ftp": 1.5
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30.0,
+              "power_ftp": 1.5
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30.0,
+              "power_ftp": 1.5
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "anaerobic-3x0.5-r360",
+    "workout": {
+      "category": "anaerobic",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 30.0,
+              "power_ftp": 1.5
+            }
+          ],
+          "recovery": {
+            "seconds": 360,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30.0,
+              "power_ftp": 1.5
+            }
+          ],
+          "recovery": {
+            "seconds": 360,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30.0,
+              "power_ftp": 1.5
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "anaerobic-5x0.5-r60",
+    "workout": {
+      "category": "anaerobic",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 30.0,
+              "power_ftp": 1.5
+            }
+          ],
+          "recovery": {
+            "seconds": 60,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30.0,
+              "power_ftp": 1.5
+            }
+          ],
+          "recovery": {
+            "seconds": 60,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30.0,
+              "power_ftp": 1.5
+            }
+          ],
+          "recovery": {
+            "seconds": 60,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30.0,
+              "power_ftp": 1.5
+            }
+          ],
+          "recovery": {
+            "seconds": 60,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30.0,
+              "power_ftp": 1.5
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "anaerobic-5x0.5-r180",
+    "workout": {
+      "category": "anaerobic",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 30.0,
+              "power_ftp": 1.5
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30.0,
+              "power_ftp": 1.5
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30.0,
+              "power_ftp": 1.5
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30.0,
+              "power_ftp": 1.5
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30.0,
+              "power_ftp": 1.5
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "anaerobic-5x0.5-r360",
+    "workout": {
+      "category": "anaerobic",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 30.0,
+              "power_ftp": 1.5
+            }
+          ],
+          "recovery": {
+            "seconds": 360,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30.0,
+              "power_ftp": 1.5
+            }
+          ],
+          "recovery": {
+            "seconds": 360,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30.0,
+              "power_ftp": 1.5
+            }
+          ],
+          "recovery": {
+            "seconds": 360,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30.0,
+              "power_ftp": 1.5
+            }
+          ],
+          "recovery": {
+            "seconds": 360,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30.0,
+              "power_ftp": 1.5
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "over-under-3x6",
+    "workout": {
+      "category": "threshold",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "over-under-4x6",
+    "workout": {
+      "category": "threshold",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "over-under-6x6",
+    "workout": {
+      "category": "threshold",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "over-under-4x9",
+    "workout": {
+      "category": "threshold",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "over-under-3x12",
+    "workout": {
+      "category": "threshold",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "over-under-3x15",
+    "workout": {
+      "category": "threshold",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  },
+  {
+    "name": "over-under-3x20",
+    "workout": {
+      "category": "threshold",
+      "ftp_watts": 250,
+      "blocks": [
+        {
+          "segments": [
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            }
+          ],
+          "recovery": {
+            "seconds": 180,
+            "power_ftp": 0.5
+          }
+        },
+        {
+          "segments": [
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 0.95
+            },
+            {
+              "seconds": 30,
+              "power_ftp": 1.05
+            }
+          ]
+        }
+      ],
+      "warmup": [
+        {
+          "seconds": 600,
+          "power_ftp": 0.55
+        }
+      ],
+      "cooldown": [
+        {
+          "seconds": 300,
+          "power_ftp": 0.45
+        }
+      ]
+    }
+  }
+]

@@ -50,3 +50,5 @@ Show each proposed note’s exact name and entire body as plain text, with its c
 ```
 
 The brief and optional modules are personal. Keep any old engine notes untouched. New riders need only personal notes. [Install or update the shared method](install.md) separately.
+
+The unreleased v5.0 candidate may offer optional experimental category estimates when execution and input permissions allow. They are not required for this interview or a useful first ride. Existing preferences, notes and qualitative coaching remain valid; do not collect a separate scoring questionnaire or promise official-connector live scores. See [execution limitations](docs/scoring-execution.md).

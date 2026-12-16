@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "source": "synthetic",
+  "operation": "difficulty",
+  "workout": {
+    "category": "threshold",
+    "ftp_watts": 250,
+    "blocks": [
+      {
+        "segments": [
+          {
+            "seconds": 480,
+            "power_ftp": 1.0
+          }
+        ],
+        "recovery": {
+          "seconds": 180,
+          "power_ftp": 0.5
+        }
+      },
+      {
+        "segments": [
+          {
+            "seconds": 480,
+            "power_ftp": 1.0
+          }
+        ],
+        "recovery": {
+          "seconds": 180,
+          "power_ftp": 0.5
+        }
+      },
+      {
+        "segments": [
+          {
+            "seconds": 480,
+            "power_ftp": 1.0
+          }
+        ]
+      }
+    ],
+    "warmup": [
+      {
+        "seconds": 600,
+        "power_ftp": 0.55
+      }
+    ],
+    "cooldown": [
+      {
+        "seconds": 300,
+        "power_ftp": 0.45
+      }
+    ]
+  }
+}

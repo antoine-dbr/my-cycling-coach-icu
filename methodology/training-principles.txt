@@ -1,4 +1,4 @@
-Training science principles v4.8
+Training science principles v5.0
 
 Shared defaults for the Cycling coach engine. Keep immutable. Use my goals, preferences and safety constraints. Do not store rider data here.
 
@@ -32,7 +32,7 @@ Build only after repeated matched successes with stable execution, tolerable eff
 
 Working assessment
 
-Rebuild on demand from dated activity details, recent matched efforts, rider feedback and the latest applicable journal. No extra note, automatic tests or composite score. Screen only dimensions relevant to the decision. On request show a compact profile including unknowns.
+Rebuild on demand from dated activity details, recent matched efforts, rider feedback and the latest applicable journal. No extra note, automatic tests or cross-category composite score. Optional verified category estimates follow the engine’s provenance and execution gates; qualitative evidence remains sufficient for coaching. Screen only dimensions relevant to the decision. On request show a compact profile including unknowns.
 
 Aerobic efficiency: compare power at similar steady heart rate and effort, checking heat and sensor coverage. Field efficiency is a proxy, not lab economy.
 Threshold durability: compare sustained work and final reps at a common effective load and rest.
@@ -43,3 +43,7 @@ Sprint: use comparable fresh short peaks with reliable sampling and similar star
 Recovery capacity: check time back to normal subjective and session response after a similar load across sports.
 
 For the priority limiter give dates, observation, confidence and reason. Low for a single or confounded comparison, moderate for repeated matched observations, higher only with independent corroboration. Grade the observation separately from its proposed cause. If two explanations fit, choose a low-cost comparison that distinguishes them. Say what result would retire the hypothesis. Reassess when new evidence arrives or the block ends. Carry forward only the active question, evidence and next decision.
+
+Deterministic estimates (experimental v5)
+
+The companion scoring method applies category-specific structural heuristics, not physiological measurements. Research supports considering interval duration, intensity, recovery and subjective response; it does not validate these weights, a 1–10 scale, or universal readiness cutoffs. Do not infer W′, VO2max or fitness decay from FTP. Keep category estimates independent, require repeated matched evidence, preserve original FTP and effective workload, and separate confidence from fitness. Repeated failures call for checking the explanation and dose, not mechanically subtracting ability. Use the repository scoring methodology and calibration ledger for formulas and limitations. Connector restrictions apply to every derived metric, including older durability formulas: quote restricted figures and give qualitative interpretation instead.
