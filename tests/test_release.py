@@ -109,3 +109,33 @@ class Release(unittest.TestCase):
         self.assertEqual(expected.splitlines(), [
             line for line in RAW.decode().splitlines() if line.startswith("End ")
         ])
+
+
+class ComputationRelease(unittest.TestCase):
+    def test_active_computation_matches_reviewed_bundle(self):
+        raw = (ROOT / "docs/scoring-manifest.candidate.json").read_bytes()
+        self.assertEqual(PIN["computation"]["manifest"], json.loads(raw))
+        self.assertEqual(PIN["computation"]["manifest_sha256"], sha256(raw).hexdigest())
+        self.assertRegex(PIN["computation"]["manifest"]["commit"], r"^[0-9a-f]{40}$")
+
+    def test_loaders_anchor_optional_execution_and_preserve_fallback(self):
+        for filename in ("README.md", "daily-automation.md", "weekly-automation.md"):
+            common = prompts(filename)[0].split("\n\n")[0]
+            computation = PIN["computation"]
+            self.assertIn(computation["manifest_sha256"], common)
+            self.assertIn(computation["manifest"]["commit"], common)
+            self.assertIn(computation["manifest"]["algorithm_version"], common)
+            self.assertIn("before any execution", common)
+            self.assertIn("continue qualitative coaching", common)
+            self.assertIn("do not derive scores from its restricted figures", common)
+
+    def test_v48_rollback_preserves_exact_skill_and_loader_agreement(self):
+        archive = ROOT / "releases/v4.8"
+        previous = json.loads((archive / "release.json").read_text())
+        check((archive / "SKILL.md").read_bytes(), previous)
+        setup = re.findall(r"^```text\n(.*?)\n```", (archive / "README.md").read_text(), re.M | re.S)[0]
+        for filename in ("daily-automation.md", "weekly-automation.md"):
+            loader = re.findall(r"^```text\n(.*?)\n```", (archive / filename).read_text(), re.M | re.S)[0]
+            self.assertEqual(loader.split("\n\n")[0], setup.split("\n\n")[0])
+        self.assertIn(previous["commit"], setup)
+        self.assertIn(previous["sha256"], setup)

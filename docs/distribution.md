@@ -1,6 +1,6 @@
 # How the coach reaches an assistant
 
-The rider selects a public release with a short prompt. The assistant reads **one complete file** at an immutable Git commit before reading personal data. The public [skill](../skills/cycling-coach/SKILL.md) contains the engine, training principles and workout methodology. For the currently published v4.8, no code runs from the download. The optional v5 candidate computation protocol below is a separate byte-verified capability, never inferred from Markdown access. Personal overrides, the profile and the approved weekly handoff stay in Intervals.icu. The connected assistant processes both sources. The repository receives no rider records.
+The rider selects a public release with a short prompt. The assistant reads **one complete file** at an immutable Git commit before reading personal data. The public [skill](../skills/cycling-coach/SKILL.md) contains the engine, training principles and workout methodology. Loading Markdown does not run code. The optional v5 computation protocol below is a separate byte-verified capability, never inferred from Markdown access. Personal overrides, the profile and the approved weekly handoff stay in Intervals.icu. The connected assistant processes both sources. The repository receives no rider records.
 
 ## How retrieval fails
 
@@ -38,7 +38,7 @@ python3 -B tools/package_scoring.py --commit FULL_CODE_COMMIT > docs/scoring-man
 
 The packager reads committed Git bytes, rejects uncommitted differences and does not import downloaded modules. Commit the manifest separately. Record its SHA-256 in trusted review/release metadata; a hash stored only next to an unapproved download is not sufficient trust. A branch can move, so retrieval must use the manifest's commit. Keep that code commit reachable if merging later by squash/rebase; do not publish or tag until approved.
 
-For an eventual v5 release, preserve the existing top-level `release.json` skill fields and update them through the established release sequence. Add an optional `computation` object with `manifest` containing the candidate manifest object, and `manifest_sha256` over its exact canonical file bytes (`json.dumps(manifest, indent=2, sort_keys=True) + "\n"`). The script commit may precede the skill/release metadata commit. Old v4 manifests omit `computation` and remain valid. Copy the manifest digest and full code commit into the reviewed loader metadata; executable integrity is mandatory even where text section markers are sufficient for qualitative coaching. Version/algorithm changes require review and the same explicit chat-update approval. A new chat uses the published start prompt; an existing chat does not silently inherit it.
+For a v5 release, preserve the existing top-level `release.json` skill fields and update them through the established release sequence. Add an optional `computation` object with `manifest` containing the candidate manifest object, and `manifest_sha256` over its exact canonical file bytes (`json.dumps(manifest, indent=2, sort_keys=True) + "\n"`). The script commit may precede the skill/release metadata commit. Old v4 manifests omit `computation` and remain valid. Copy the manifest digest and full code commit into the reviewed loader metadata; executable integrity is mandatory even where text section markers are sufficient for qualitative coaching. Version/algorithm changes require review and the same explicit chat-update approval. A new chat uses the published start prompt; an existing chat does not silently inherit it.
 
 After approving/trusting a manifest, run a synthetic smoke test inside the host. The values below are placeholders supplied by the approved manifest and its trusted digest, never athlete input:
 
@@ -59,7 +59,7 @@ Run `python3 -B tools/check_release.py --reads 5 --computation` to verify the pu
 
 Release checks must cover missing Python, truncated/modified scripts and manifest, same-pin retrieval, runtime metadata, fresh and existing chats, current connector restrictions, synthetic end-to-end outputs and all legacy regressions. Record actual clients tested separately from simulated tests. Never enable a scheduler, merge, publish a release or rewrite a rider's notes as a side effect of packaging.
 
-### Review this candidate
+### Run the verified v5.0 bundle
 
 The committed [candidate manifest](scoring-manifest.candidate.json) and [synthetic results](scoring-candidate-results.json) pin code commit `5648f968b3d17e3fdb5bed1d7ee022b1ee981dab`. Its reviewed manifest digest is `ecd454c1a99eb982ed11246b22d21e4ebc5693954e0504a70e20fa9a0d8c6868`. Once you trust this review/check-out, this is the concrete reproducible invocation:
 
@@ -67,4 +67,6 @@ The committed [candidate manifest](scoring-manifest.candidate.json) and [synthet
 python3 -B tools/run_scoring.py --manifest docs/scoring-manifest.candidate.json --manifest-sha256 ecd454c1a99eb982ed11246b22d21e4ebc5693954e0504a70e20fa9a0d8c6868 --commit 5648f968b3d17e3fdb5bed1d7ee022b1ee981dab < examples/scoring/recommend.json
 ```
 
-This is a candidate verification command, not a rider start prompt or release activation. Code changes require a new committed code pin, regenerated manifest, digest and replay record; the candidate-manifest regression deliberately fails stale metadata.
+This command uses the exact reviewed candidate bundle now referenced by the v5.0 release; its candidate filename and recorded outputs are retained for auditability. Riders use the README start prompt instead. Code changes require a new committed code pin, regenerated manifest, digest and replay record; the candidate-manifest regression deliberately fails stale metadata.
+
+The v5.0 loader pins the coaching skill at `a15723848c25db26b71c6577d03444d3bea912ba` and the unchanged computation code at `5648f968b3d17e3fdb5bed1d7ee022b1ee981dab`. `release.json.computation` embeds the reviewed manifest and digest. Previous v4.8 loader templates and metadata are preserved in `releases/v4.8/`; no existing schedule was changed by publication.

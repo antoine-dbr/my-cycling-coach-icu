@@ -1,6 +1,6 @@
 # Execution investigation and supported integration
 
-This is a v5.0 **candidate**, not a published release. `release.json`, README start prompt and scheduler pins remain v4.8. The v5 skill and code are reviewable in the feature branch; `releases/v4.8/SKILL.md` preserves the exact currently shipped bytes for offline regression checks. No existing chat switches versions merely because this branch exists.
+v5.0 distributes the verified coaching skill and optional experimental computation metadata through `release.json` and the README start prompt. New copies of scheduler templates also pin v5.0; existing saved schedules are unchanged. `releases/v4.8/` preserves the previous shipped skill, metadata and loader templates for regression checks and deliberate rollback. Existing chats require their normal specific update approval.
 
 ## Findings and proof of concept
 

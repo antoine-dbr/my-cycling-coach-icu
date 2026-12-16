@@ -2,7 +2,9 @@
 
 List user-visible changes under Unreleased as they land. When publishing, move them to a dated release with any upgrade steps and verification limits.
 
-## Unreleased — target v5.0
+## Unreleased
+
+## v5.0 — 2026-12-16
 
 - Add an optional deterministic standard-library Python engine for six structured cycling categories, with explainable difficulty, independently reconstructed progression, confidence and adaptive classification. Scores are experimental within-category estimates, not measured fitness or commercial-score equivalents.
 - Preserve readiness, illness/injury, fatigue, races, protected commitments and block objectives above numerical comparisons. New or incomplete evidence can remain unknown; inactivity reduces confidence without mechanically reducing fitness. Keep historical FTP and effective workload.
@@ -11,9 +13,9 @@ List user-visible changes under Unreleased as they land. When publishing, move t
 - Document a material integration limit: the inspected official Intervals MCP contract restricts derived scoring of its returned figures. Live connector coaching remains qualitative. Standalone synthetic and independently permitted input paths are supported; no restriction bypass is provided.
 - Add a 61-workout synthetic corpus, invariant sweeps, historical replay, end-to-end scenarios, distribution failure tests and an adversarial review. Real-world athlete calibration and additional clients remain unverified.
 
-**Upgrade:** No release is activated by this PR. The public manifest, start prompt and scheduled pins remain v4.8. The draft v5 skill is checked against its working sources; the exact shipped v4.8 skill is archived for legacy release verification. After eventual publication, the existing specific update approval flow applies, with no note migration.
+**Upgrade:** In an existing coaching chat, ask “Check for a coach update for this chat only” and approve v5.0. For a new chat, use the README start prompt. No note migration, rider Python installation or scheduler setup is needed. Existing saved schedules and chats stay on their old pin until explicitly updated. The exact v4.8 skill, metadata and loader templates are archived for rollback. Algorithm `5.0.0-experimental.1` retains its experimental calibration status.
 
-**Verification:** See [scoring validation and review](docs/scoring-validation.md) for actual test outcomes, public-only distribution checks, limitations and the critical review. No private athlete data were read or committed.
+**Verification:** The implementation passed 71 tests on Python 3.10, 3.12 and 3.13. The release suite passes 74 tests. Release checks verify loader/manifest agreement, the v5.0 skill through five exact-byte HTTPS reads, all eight pinned computation files and synthetic isolated execution. See [scoring validation and review](docs/scoring-validation.md) for results and the critical review. No private athlete data were read or committed. Other conversational clients, live rendering and real-world athlete calibration remain unverified; official connector live scoring remains restricted.
 
 ## v4.8 — 2026-12-16
 

@@ -1,10 +1,16 @@
-# v5.0 candidate validation and critical review
+# v5.0 validation and critical review
 
-This record concerns the unreleased implementation. No merge, tag, published release, personal athlete read, calendar write, note write or mandatory automation was performed.
+The implementation review below was completed before publication. PR #40 was then explicitly approved and merged for the v5.0 release. No personal athlete read, calendar write, note write or mandatory automation was performed.
+
+## Release verification — 2026-12-16
+
+Following explicit release approval, v5.0 pins the coaching skill at `a15723848c25db26b71c6577d03444d3bea912ba` (42,105 bytes, SHA-256 `34d2483d8a5607b64815ea6fabb059a566812f9eb72aaade7965577d9f0351f2`). Five exact HTTPS reads passed; the GitHub file connector independently returned the full v5.0 footer and all three section markers. All eight computation files passed checksum verification at the unchanged code commit. The release's embedded manifest also ran the previously downloaded bundle through isolated Python and reproduced progression 4.0 / difficulty 4.6 / Productive.
+
+The local release suite passes **74 tests**, including three additional release checks for embedded computation metadata, executable trust anchors in every loader, and exact v4.8 rollback snapshots. The release PR runs the same suite on Python 3.10, 3.12 and 3.13; its CI result is recorded on the release PR before publication. Existing athlete notes, calendars and saved schedules are unchanged. The algorithm remains experimental and live official-connector scoring remains restricted.
 
 ## Automated evidence
 
-Baseline: 34 existing tests passed before implementation. Candidate: **71 tests passed**, including all legacy tests, 61 generated/checked-in synthetic workouts and 250 seeded invariant trials. Command: `python3 -B -m unittest discover -s tests -v` on Python 3.12.14. Python 3.10+ is the supported language/API floor; the PR workflow also runs 3.10, 3.12 and 3.13 on Linux. Remote CI results must be checked before claiming those runtimes passed.
+Baseline: 34 existing tests passed before implementation. Candidate: **71 tests passed**, including all legacy tests, 61 generated/checked-in synthetic workouts and 250 seeded invariant trials. Command: `python3 -B -m unittest discover -s tests -v` on Python 3.12.14. Python 3.10+ is the supported language/API floor. The implementation also passed on Python 3.10, 3.12 and 3.13 on Linux in [CI run 49839982258](https://github.com/antoine-dbr/my-cycling-coach-icu/actions/runs/49839982258).
 
 The suite validates structure, category bounds, score limits, support duration, equal-load distinctions, over-unders, repeated successes, unknown evidence, high RPE, partial phase execution, recovery gaps, FTP shifts, interruptions, confounded/physiological failures, duplicates, setting comparability, invalid JSON, extreme numbers, strict keys, deterministic replay and isolated executable verification. It also checks every checked-in synthetic example, optional release metadata, v4.8 loader compatibility and exact v5 source export.
 
@@ -27,13 +33,13 @@ The verified runner consumes stdin JSON, validates input, scores the prescriptio
 | Unavailable interpreter or corrupted code | Execution fallback, no numerical output | Continue independently verified qualitative coaching |
 | Official MCP-derived input | Not an accepted source; skill explicitly blocks derivation | Quote official figures and coach qualitatively |
 
-Fresh/existing **release behavior** is covered by source/loader regression contracts: the published manifest and all copied start prompts remain v4.8; the new candidate skill is separate; an approved future update preserves existing notes and write approvals; an unavailable optional runtime does not block qualitative coaching. No live multi-client conversational acceptance session or client chart/form rendering was exercised. These limits are explicit, not inferred from unit tests.
+Fresh/existing **release behavior** is covered by source/loader regression contracts: the implementation PR preserved v4.8 pins until release approval; the v5.0 release updates public loader templates and embeds computation metadata while preserving v4.8 snapshots; an approved chat update preserves existing notes and write approvals; an unavailable optional runtime does not block qualitative coaching. No live multi-client conversational acceptance session or client chart/form rendering was exercised. These limits are explicit, not inferred from unit tests.
 
 ## Public-only distribution evidence
 
 The pre-architecture probe retrieved the pinned v4.8 skill twice with exact SHA-256 and loaded its existing Python verifier at the same immutable commit through the GitHub connector. A subsequent raw-byte check compared that verifier with its trusted Git object and executed its pure check function on fictional data. See [investigation](scoring-execution.md) for the digest and permissions observed.
 
-The [v5 candidate manifest](scoring-manifest.candidate.json) pins code commit `5648f968b3d17e3fdb5bed1d7ee022b1ee981dab` and lists exact byte hashes for all seven package modules and the runner. Manifest SHA-256: `ecd454c1a99eb982ed11246b22d21e4ebc5693954e0504a70e20fa9a0d8c6868`. All eight files were retrieved from that exact public GitHub commit and byte-verified. The isolated runner then executed the downloaded bundle for difficulty, recommendation, all seven over-under comparisons, the 12-week replay, fatigue override and unknown new-athlete scenarios. [Recorded synthetic outputs](scoring-candidate-results.json) preserve the actual results and parameter digest. The GitHub file connector separately retrieved the candidate parameters at the same commit. The unchanged v4.8 public skill passed **5/5 exact HTTPS reads** with optional-computation checking reporting a qualitative release. This is a review artifact; `release.json` stays v4.8. No release is activated by the proof of concept.
+The [v5 candidate manifest](scoring-manifest.candidate.json) pins code commit `5648f968b3d17e3fdb5bed1d7ee022b1ee981dab` and lists exact byte hashes for all seven package modules and the runner. Manifest SHA-256: `ecd454c1a99eb982ed11246b22d21e4ebc5693954e0504a70e20fa9a0d8c6868`. All eight files were retrieved from that exact public GitHub commit and byte-verified. The isolated runner then executed the downloaded bundle for difficulty, recommendation, all seven over-under comparisons, the 12-week replay, fatigue override and unknown new-athlete scenarios. [Recorded synthetic outputs](scoring-candidate-results.json) preserve the actual results and parameter digest. The GitHub file connector separately retrieved the candidate parameters at the same commit. The unchanged v4.8 public skill passed **5/5 exact HTTPS reads** with optional-computation checking reporting a qualitative release. These candidate artifacts are preserved unchanged and now referenced by `release.json.computation` for v5.0. The proof of concept itself did not activate a release.
 
 ## Adversarial review and fixes
 
