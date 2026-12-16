@@ -58,3 +58,13 @@ No athlete data enter the fetch step. Do not execute the fetched runner before i
 Run `python3 -B tools/check_release.py --reads 5 --computation` to verify the published skill and all optional computation bytes without executing code. A v4 manifest without `computation` remains valid and reports a qualitative release.
 
 Release checks must cover missing Python, truncated/modified scripts and manifest, same-pin retrieval, runtime metadata, fresh and existing chats, current connector restrictions, synthetic end-to-end outputs and all legacy regressions. Record actual clients tested separately from simulated tests. Never enable a scheduler, merge, publish a release or rewrite a rider's notes as a side effect of packaging.
+
+### Review this candidate
+
+The committed [candidate manifest](scoring-manifest.candidate.json) and [synthetic results](scoring-candidate-results.json) pin code commit `5648f968b3d17e3fdb5bed1d7ee022b1ee981dab`. Its reviewed manifest digest is `ecd454c1a99eb982ed11246b22d21e4ebc5693954e0504a70e20fa9a0d8c6868`. Once you trust this review/check-out, this is the concrete reproducible invocation:
+
+```sh
+python3 -B tools/run_scoring.py --manifest docs/scoring-manifest.candidate.json --manifest-sha256 ecd454c1a99eb982ed11246b22d21e4ebc5693954e0504a70e20fa9a0d8c6868 --commit 5648f968b3d17e3fdb5bed1d7ee022b1ee981dab < examples/scoring/recommend.json
+```
+
+This is a candidate verification command, not a rider start prompt or release activation. Code changes require a new committed code pin, regenerated manifest, digest and replay record; the candidate-manifest regression deliberately fails stale metadata.

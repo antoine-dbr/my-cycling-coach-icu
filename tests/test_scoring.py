@@ -432,5 +432,17 @@ class AdditionalStructureChecks(unittest.TestCase):
                 self.assertEqual(json.loads(printed.call_args.args[0])['fallback'], 'qualitative')
 
 
+class CandidateManifest(unittest.TestCase):
+    def test_committed_manifest_matches_bundle_and_reproduces_recorded_output(self):
+        raw = (ROOT / 'docs/scoring-manifest.candidate.json').read_bytes()
+        record = json.loads((ROOT / 'docs/scoring-candidate-results.json').read_text())
+        manifest, files = verified_bytes(ROOT, raw, record['manifest_sha256'], record['code_commit'])
+        self.assertEqual(manifest['algorithm_version'], record['algorithm_version'])
+        result = run(ROOT, raw, record['manifest_sha256'], record['code_commit'], (ROOT / 'examples/scoring/recommend.json').read_bytes())
+        output = json.loads(result.stdout)
+        self.assertEqual(output['parameters_sha256'], record['parameters_sha256'])
+        self.assertEqual(output['result']['classification'], record['recommendation'])
+
+
 if __name__ == "__main__":
     unittest.main()

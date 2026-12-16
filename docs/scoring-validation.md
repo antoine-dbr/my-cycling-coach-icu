@@ -4,7 +4,7 @@ This record concerns the unreleased implementation. No merge, tag, published rel
 
 ## Automated evidence
 
-Baseline: 34 existing tests passed before implementation. Candidate: **70 tests passed**, including all legacy tests, 61 generated/checked-in synthetic workouts and 250 seeded invariant trials. Command: `python3 -B -m unittest discover -s tests -v` on Python 3.12.14. Python 3.10+ is the supported language/API floor; other runtimes have not yet been exercised here.
+Baseline: 34 existing tests passed before implementation. Candidate: **71 tests passed**, including all legacy tests, 61 generated/checked-in synthetic workouts and 250 seeded invariant trials. Command: `python3 -B -m unittest discover -s tests -v` on Python 3.12.14. Python 3.10+ is the supported language/API floor; the PR workflow also runs 3.10, 3.12 and 3.13 on Linux. Remote CI results must be checked before claiming those runtimes passed.
 
 The suite validates structure, category bounds, score limits, support duration, equal-load distinctions, over-unders, repeated successes, unknown evidence, high RPE, partial phase execution, recovery gaps, FTP shifts, interruptions, confounded/physiological failures, duplicates, setting comparability, invalid JSON, extreme numbers, strict keys, deterministic replay and isolated executable verification. It also checks every checked-in synthetic example, optional release metadata, v4.8 loader compatibility and exact v5 source export.
 
@@ -33,7 +33,7 @@ Fresh/existing **release behavior** is covered by source/loader regression contr
 
 The pre-architecture probe retrieved the pinned v4.8 skill twice with exact SHA-256 and loaded its existing Python verifier at the same immutable commit through the GitHub connector. A subsequent raw-byte check compared that verifier with its trusted Git object and executed its pure check function on fictional data. See [investigation](scoring-execution.md) for the digest and permissions observed.
 
-The v5 candidate manifest pins its committed code and lists exact byte hashes for every module and the runner. Its digest and remote bundle retrieval results are recorded with the final candidate metadata in this branch. This is a review artifact; `release.json` stays v4.8. No release is activated by the proof of concept.
+The [v5 candidate manifest](scoring-manifest.candidate.json) pins code commit `5648f968b3d17e3fdb5bed1d7ee022b1ee981dab` and lists exact byte hashes for all seven package modules and the runner. Manifest SHA-256: `ecd454c1a99eb982ed11246b22d21e4ebc5693954e0504a70e20fa9a0d8c6868`. All eight files were retrieved from that exact public GitHub commit and byte-verified. The isolated runner then executed the downloaded bundle for difficulty, recommendation, all seven over-under comparisons, the 12-week replay, fatigue override and unknown new-athlete scenarios. [Recorded synthetic outputs](scoring-candidate-results.json) preserve the actual results and parameter digest. The GitHub file connector separately retrieved the candidate parameters at the same commit. The unchanged v4.8 public skill passed **5/5 exact HTTPS reads** with optional-computation checking reporting a qualitative release. This is a review artifact; `release.json` stays v4.8. No release is activated by the proof of concept.
 
 ## Adversarial review and fixes
 
