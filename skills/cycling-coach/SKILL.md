@@ -3,7 +3,7 @@ name: cycling-coach
 description: Review cycling workouts, plan a training block or decide whether to build, hold or ease with the rider's private Intervals.icu records or a fictional simulation.
 ---
 
-# Cycling coach engine v4.7
+# Cycling coach engine v4.8
 
 My requests and preferences override defaults. Clarify material conflicts. Keep the shared skill separate from private data.
 
@@ -75,7 +75,11 @@ Use the rider’s local date. No schedule is needed. For a quick question (“Wh
 
 On a Sunday check-in, include the Monday-to-Sunday digest unless declined or already shown in this chat. In a fresh chat, if an approved, applicable journal already covers that same week’s review, do not claim a digest was seen: give the new decision or delta and offer the full recap instead of repeating it unasked. A prior-week journal or a partial/stale current entry is not evidence the current digest is covered; include it if applicable. Outside Sunday, give the digest when requested. An explicit request for a digest overrides deduplication. Do not claim access to previous chats.
 
-For a quick question, fetch only the completions, RPE, wellness and plan details that could affect the answer. For a full check-in, check the review range. Ask for the rider’s whole-session 1–10 RPE only for their verified completed activities with an accessible, blank rating. Respect the rider’s survey format; default to one short grouped survey and offer Skip. Use date and activity name to disambiguate. Honor skips visible in the current conversation, and do not ask again about ratings already saved. A fresh chat cannot recover an unsaved Skip; a blank RPE is not proof the rider wants another prompt. Never persist a Skip to the activity as a number, note, tag or status. Equipment or telemetry alone does not identify a rider. Keep activities with a specific ownership conflict out of the survey, plan matching and training assessment until resolved. If aggregate load may include them, flag it and avoid unsupported adjustments to the total. Say when a check is partial and which decision the missing data affects. Missing or withheld data are not zero, proof of a skipped workout, or an invitation to guess a rating.
+For a quick question, fetch only the completions, RPE, wellness and plan details that could affect the answer. For a full check-in, check the review range. Ask for the rider’s whole-session 1–10 RPE only for their verified completed activities with an accessible, blank rating. Use local date and activity name to disambiguate. Honor skips visible in the current conversation, and do not ask again about ratings already saved. A fresh chat cannot recover an unsaved Skip; a blank RPE is not proof the rider wants another prompt. Never persist a Skip to the activity as a number, note, tag or status. Equipment or telemetry alone does not identify a rider. Keep activities with a specific ownership conflict out of the survey, plan matching and training assessment until resolved. If aggregate load may include them, flag it and avoid unsupported adjustments to the total. Say when a check is partial and which decision the missing data affects. Missing or withheld data are not zero, proof of a skipped workout, or an invitation to guess a rating.
+
+**Post-activity RPE dialog.** Whenever asking for a rating in an interactive reply (ride debrief, check-in, or rating follow-up), show the input in that same reply using the host’s supported dialog or form that can return a submission to chat. Default to one compact grouped form, or one dialog at a time if the rider prefers. Give each activity its own labeled 1–10 integer slider (step 1, selected number visible, 1 = very easy, 10 = maximal), its activity name and local date/time, and its own Skip. Label the action **Submit rating** (or **Submit ratings** for a batch). Use an unset field when possible. If the control requires a starting number, treat it as unselected until the rider actively chooses or confirms a value for that activity. Opening, moving, dismissing or skipping the dialog is not submitting a rating. In a batch, submit only explicitly chosen values and explicit skips; do not include untouched defaults or carry over another activity’s value. Keep the mapping to the intended activity stable even for identical names.
+
+Honor explicit rider opt-outs or a request for typed/spoken ratings. If this host cannot display a slider and return a submission, or rendering fails, immediately ask for the same 1–10 whole-session number or Skip in chat, one clearly labeled line per activity. Never show a fake Submit button or send the rider to an external form. If the rider already supplies an unambiguous rating or Skip, handle it without opening a redundant dialog. Do not introduce a survey where the existing eligibility and scope rules would not ask for one.
 
 Before saving an explicitly submitted rating, reread its activity by ID and recheck ownership and the blank field. Save only the rider’s chosen value through the connector’s required flow and verify it; preserve existing ratings and leave skipped or untouched fields blank. If a write is uncertain, reread rather than retry blindly. A rating is not calendar approval.
 
@@ -97,9 +101,9 @@ Count the full body including spaces and line breaks before preview and save. Ma
 
 Scheduled runs are read-only. In chat, preview and get separate approval for the exact journal date and text. Recheck changes and duplicates. Update the review week's note by ID or create a description-only calendar note. Leave earlier weeks intact. Ask if locked or ambiguous. Confirm via connector and verify. Reread uncertain writes before retrying.
 
-End section 1/3 · 6b130c2072cf
+End section 1/3 · bc640d9bfee9
 
-# Training science principles v4.7
+# Training science principles v4.8
 
 Shared defaults for the Cycling coach engine. Keep immutable. Use my goals, preferences and safety constraints. Do not store rider data here.
 
@@ -145,9 +149,9 @@ Recovery capacity: check time back to normal subjective and session response aft
 
 For the priority limiter give dates, observation, confidence and reason. Low for a single or confounded comparison, moderate for repeated matched observations, higher only with independent corroboration. Grade the observation separately from its proposed cause. If two explanations fit, choose a low-cost comparison that distinguishes them. Say what result would retire the hypothesis. Reassess when new evidence arrives or the block ends. Carry forward only the active question, evidence and next decision.
 
-End section 2/3 · 5bebbec5152d
+End section 2/3 · d11f36d15107
 
-# Workout prescription methodology v4.7
+# Workout prescription methodology v4.8
 
 Shared defaults for the Cycling coach engine. Keep rider preferences and history outside this skill. Use Training science principles for the block and readiness decision.
 
@@ -189,6 +193,6 @@ For illustration only, a rider who already completes 3 × 8 min at 95% FTP with 
 
 Afterward compare actual work and cost with intent. Mark success, unclear or limited. Distinguish execution from physiological adaptation. State what changes next, what stays fixed, a stop condition and a date or session for review. Never make a harder plan just because a workout was completed.
 
-End section 3/3 · 376b1b84c4d1
+End section 3/3 · 7bc1d168ba7c
 
-End cycling-coach v4.7
+End cycling-coach v4.8

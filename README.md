@@ -46,6 +46,8 @@ For a quick question, expect the recommendation first. Say **“Coach check-in�
 
 Change your personal coaching preferences in chat. For the coach itself, ask “Check for a coach update for this chat only.” Use the current start prompt above when opening a new chat. See [release notes](CHANGELOG.md).
 
+When the coach asks for whole-session effort (RPE), it uses a 1–10 slider with **Submit rating** and **Skip** on clients that can return the answer. You can also type or say a number or “Skip.” A rating never approves a calendar change.
+
 ## Your training stays out of GitHub
 
 GitHub supplies the shared coaching instructions. Your profile, preferences, rides and journal stay in Intervals.icu, where your connected assistant reads the data you authorize. This project runs no server collecting your training data. Updating the coach does not require uploading personal records.

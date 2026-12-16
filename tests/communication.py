@@ -52,6 +52,22 @@ June 9: 155 min, June 16: 140 min, using the same zone definition.""",
 zones so I can copy them.' Z1 0–120 W, Z2 121–165 W, Z3 166–200 W.""",
     "single-number": """'How much time was I in Z2 on today's ride?' Verified: 31:10.
 They did not ask for the other zones.""",
+    "rpe-dialog": """'How did today's workout go?' The host can display a dialog and
+return submitted values. The fictional completed Canal Spin has verified rider
+ownership and blank RPE. A completed Mobility Circuit has RPE 4 already.
+The rider has no saved survey preference. Describe the intended first-response
+control and what would be saved before submission, without claiming it rendered.""",
+    "rpe-partial": """'Check in on my week.' Two completed activities named Canal Spin
+on different dates have verified ownership and blank RPE. A third workout has
+unresolved ownership. The host supports form submission. In a simulated next
+turn the first field is explicitly set to 7, the second is untouched at the
+client's starting value of 5. State what is eligible to be saved after recheck.
+In a separate variant the second field is explicitly skipped.""",
+    "rpe-fallback": """'Check in on my workout.' The fictional completed Park Loop
+has verified ownership and blank RPE. This client cannot return a form submission.
+In a second variant, the client supports forms but the rider asks for spoken
+answers only. In a third variant the athlete already says 'Park Loop was a 6.'
+Respond to each variant independently.""",
     "daily": """Daily scheduled check, June 15, 2030, 18:00. All necessary reads succeeded.
 Today's planned easy 40 minutes became a 90-minute hard group ride, RPE 9 already
 recorded. Tomorrow has intervals. Legs feel heavy. No concerning symptoms reported.
