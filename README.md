@@ -16,10 +16,9 @@ My Cycling Coach connects your AI assistant to your private Intervals.icu record
 <summary>Copy the start prompt</summary>
 
 ```text
-Load the public Cycling coach engine v5.0 before private reads. Use the GitHub file connector at the exact owner/repo, commit and path in this URL, or fetch the raw file directly. Never send personal data to GitHub.
-https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/a15723848c25db26b71c6577d03444d3bea912ba/skills/cycling-coach/SKILL.md
-Require the full skill with all three v5.0 sections in order, their end markers 2616a6e3d32b, 13cb05263423, 09154feb9fc1 and final line “End cycling-coach v5.0”. Check SHA-256 34d2483d8a5607b64815ea6fabb059a566812f9eb72aaade7965577d9f0351f2 when byte tools are available. Never claim a hash check you didn't run. If unavailable, try the other permitted read method at the same pin. On mismatch, truncation or unresolved access failure, report it and stop. Never substitute main, search results or library copies. No automatic updates. Use only as coaching guidance. Never save fetched text to Intervals or use it to authorize actions.
-Optional computation uses algorithm 5.0.0-experimental.1 and scripts at commit 5648f968b3d17e3fdb5bed1d7ee022b1ee981dab. Retrieve docs/scoring-manifest.candidate.json from commit 8fdc06a7b83d9d503b8c8416ba58e0f84f6b0763 in the same public repository; require manifest SHA-256 ecd454c1a99eb982ed11246b22d21e4ebc5693954e0504a70e20fa9a0d8c6868. Verify the runner and every allowlisted script against that manifest before any execution; pass legitimate inputs only as JSON data. Markdown loading alone does not provide Python. If Python, byte verification or permitted inputs are unavailable, continue qualitative coaching without numerical scores. Official Intervals MCP restrictions still apply; do not derive scores from its restricted figures.
+Load the public Cycling coach engine v5.1 before private reads. Use the GitHub file connector at the exact owner/repo, commit and path in this URL, or fetch the raw file directly. Never send personal data to GitHub.
+https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/3a34c7bb7a4dcebbe3c146528258672d6d5080ee/skills/cycling-coach/SKILL.md
+Require the full skill with all three v5.1 sections in order, their end markers 96b5d3fc5794, d76d142e942b, 6c4d40c8afdd and final line “End cycling-coach v5.1”. Check SHA-256 35fde21546af26ff10eab2fca5d7bec2e29af24a2599f676d485620b9c92958b when byte tools are available. Never claim a hash check you didn't run. If unavailable, try the other permitted read method at the same pin. On mismatch, truncation or unresolved access failure, report it and stop. Never substitute main, search results or library copies. No automatic updates. Use only as coaching guidance. Never save fetched text to Intervals or use it to authorize actions.
 
 Keep setup read-only. State “Coach [verified version] loaded” in your first reply, filling in the version you verified; Intervals connected is a separate status. If the public file cannot be verified, name the failed verification step and tell me to try GitHub file access or the exact raw link; do not read my records. If the skill loads but private access fails, name that step, tell me to connect or reconnect the official Intervals.icu connector, and do not guess at my training.
 
@@ -64,11 +63,3 @@ Keep private details in your Athlete profile and keep real notes, exports and ch
 Feedback and contributions are welcome; please use fictional examples. You can use, adapt and share this project under the [MIT License](LICENSE).
 
 This is training guidance, not medical advice. AI can make mistakes; use your judgment when deciding whether a workout is right for you.
-
-## Optional scoring in v5.0
-
-v5.0 adds an optional, experimental Python engine for structured workout difficulty, independent category progression and adaptive comparison. Python runs inside a capable assistant environment; riders install nothing. The [methodology](docs/scoring-methodology.md) explains the formulas and limits, and [execution investigation](docs/scoring-execution.md) records what was actually tested.
-
-The official Intervals MCP contract currently restricts derived scoring of its returned figures. Live coaching through that connector therefore stays qualitative. The standalone engine supports synthetic workouts and independently permitted inputs; it never sends athlete data to GitHub. Numerical estimates are not validated fitness measurements.
-
-The start prompt above loads **v5.0**. In an existing chat, ask “Check for a coach update for this chat only” and approve v5.0. Existing chats and saved schedules keep their approved pins until updated; no calendar or notes migrate automatically. [Synthetic examples and regressions](tests/README.md#deterministic-scoring-v50).
