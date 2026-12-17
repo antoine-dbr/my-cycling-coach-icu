@@ -1,4 +1,4 @@
-Workout prescription methodology v5.0
+Workout prescription methodology v5.1
 
 Shared defaults for the Cycling coach engine. Keep rider preferences and history outside this skill. Use Training science principles for the block and readiness decision.
 
@@ -39,7 +39,3 @@ Fit setup, warm-up, primers and their recovery, work, easy transitions, between-
 For illustration only, a rider who already completes 3 × 8 min at 95% FTP with 3 min easy between has a 50 min slot. Allow 2 setup + 12 progressive warm-up + 24 work + 6 easy gaps + 6 cooldown = 50 min. With 40 min, 2 × 8 at the same target gives 2 + 12 + 16 + 3 + 6 = 39 min. No extra intensity. This is a time adjustment, not evidence of reduced fitness.
 
 Afterward compare actual work and cost with intent. Mark success, unclear or limited. Distinguish execution from physiological adaptation. State what changes next, what stays fixed, a stop condition and a date or session for review. Never make a harder plan just because a workout was completed.
-
-Optional structural comparison (experimental v5)
-
-For eligible structured cycling prescriptions, verified scripts can compare within-category difficulty before a one-variable change. Encode every power phase, the actual continuous interval boundaries and only real recovery opportunities; over-under phases are one sustained effort. Include preparation and cooldown in the time budget. Missing power or recovery prevents a numerical difficulty, never an excuse to guess. Mixed-category fatigue, outdoor interruptions and sprint/strength demands remain qualitative. Use difficulty with matched execution, RPE and recovery, not training load alone. Report classification separately from today's suitability; a Productive comparison can still require Ease today. No calculation approves calendar or note writes.

@@ -1,53 +1,11 @@
 {
-  "version": "v5.0",
-  "commit": "a15723848c25db26b71c6577d03444d3bea912ba",
-  "bytes": 42105,
-  "sha256": "34d2483d8a5607b64815ea6fabb059a566812f9eb72aaade7965577d9f0351f2",
+  "version": "v4.8",
+  "commit": "89c32fe1dd2a1fd713677c3ef8f15adf45ff4cc3",
+  "bytes": 33846,
+  "sha256": "3ad39b1f53aa6cc1da4f96daf8d250368172f14fb2df55c696db601ad2216670",
   "section_markers": [
-    "2616a6e3d32b",
-    "13cb05263423",
-    "09154feb9fc1"
-  ],
-  "computation": {
-    "manifest": {
-      "algorithm_version": "5.0.0-experimental.1",
-      "commit": "5648f968b3d17e3fdb5bed1d7ee022b1ee981dab",
-      "files": {
-        "skills/cycling-coach/scripts/__init__.py": {
-          "bytes": 71,
-          "sha256": "3132918b7b2f10dd50b8362b4e440969f96aac798085d76f0f0eaae8c3a529f1"
-        },
-        "skills/cycling-coach/scripts/classification.py": {
-          "bytes": 3586,
-          "sha256": "40e5a8a43e31efe6b5eda2d1e7850d001cf71e8aac5e80d0e909bba8282eabc8"
-        },
-        "skills/cycling-coach/scripts/difficulty.py": {
-          "bytes": 3511,
-          "sha256": "a1b00483596d3be37b5e0a71e6cb9d5f3722dc4206b98bdf806356a763b91b92"
-        },
-        "skills/cycling-coach/scripts/models.py": {
-          "bytes": 4500,
-          "sha256": "aaaadf555a1b6122a51d4ec7107dde4d7c02d8b1b599945d6cacdb5f5d66f1c6"
-        },
-        "skills/cycling-coach/scripts/parameters.py": {
-          "bytes": 1429,
-          "sha256": "8efd92156482fd920b2acb88c812d40eac3509d5ac7bd6e5d7fcaaf15fee853b"
-        },
-        "skills/cycling-coach/scripts/progression.py": {
-          "bytes": 9043,
-          "sha256": "b450ae1af7c267dd9a3830a8869d903288163b083a1fbe8014d5b1b67d98cac2"
-        },
-        "skills/cycling-coach/scripts/scoring.py": {
-          "bytes": 5762,
-          "sha256": "9ba90e18ed3abbe8341e2f3df3f4c4e4f54cdc23a95239b263462fcbec6d845d"
-        },
-        "tools/run_scoring.py": {
-          "bytes": 5025,
-          "sha256": "6c40baa412e5eefb530b492130c4b988a4cd7003b5976b44731a5614af15d96d"
-        }
-      },
-      "schema_version": 1
-    },
-    "manifest_sha256": "ecd454c1a99eb982ed11246b22d21e4ebc5693954e0504a70e20fa9a0d8c6868"
-  }
+    "bc640d9bfee9",
+    "d11f36d15107",
+    "7bc1d168ba7c"
+  ]
 }

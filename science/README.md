@@ -26,9 +26,3 @@ Prefer systematic reviews for general tendencies, cyclist trials for specific co
 ### Maintenance
 
 For each revision, search cycling or endurance training with the domain and outcome, including null and adverse findings. Check the newest syntheses against direct comparisons. Record design, population, comparator, outcomes, limitations, review date and what would change a rule. Resolve discrepancies before raising confidence. Update the relevant note, its version and at least one fictional decision case together. Keep private athlete history outside the review.
-
-### Experimental deterministic estimates for v5.0
-
-The [scoring methodology](../docs/scoring-methodology.md) translates interval structure into a reproducible within-category heuristic and reconstructs demonstrated progression from repeated matched sessions. It distinguishes difficulty, progression, training load, readiness and subjective RPE. Coefficients, scale anchors, success criteria and classification boundaries are **initial calibration assumptions**, not findings of the cited studies. Existing qualitative recovery and safety rules remain decisive.
-
-The public Sylta et al. trial text (ledger F) was retrieved and reviewed again during implementation. Its matched-load periodization comparison does not validate this score or a universal progression sequence. Other citations retain the ledger's existing evidence limitations. Synthetic rankings, invariants and replay have been tested; real-world athlete calibration, prediction accuracy and benefit over qualitative coaching have not. No athlete data were used or committed. Official connector restrictions currently prevent applying the new derived scores to its live figures.
