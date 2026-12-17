@@ -4,6 +4,12 @@ List user-visible changes under Unreleased as they land. When publishing, move t
 
 ## Unreleased
 
+## v5.1 — 2026-12-16
+
+Restore the v4.8 coaching behavior. The coach adapts sessions using workout execution, perceived effort, recovery and upcoming commitments. Strength guidance, zone charts and post-ride effort surveys follow the v4.8 instructions. This release removes the experimental Python scorer and its numeric progression levels.
+
+New chats use the v5.1 README start prompt. In an existing chat, ask for a coach update. The previous templates and scorer are available at the [v5.0 tag](https://github.com/antoine-dbr/my-cycling-coach-icu/tree/v5.0).
+
 ## v5.0 — 2026-12-16
 
 - Add an optional deterministic standard-library Python engine for six structured cycling categories, with explainable difficulty, independently reconstructed progression, confidence and adaptive classification. Scores are experimental within-category estimates, not measured fitness or commercial-score equivalents.
@@ -15,7 +21,7 @@ List user-visible changes under Unreleased as they land. When publishing, move t
 
 **Upgrade:** In an existing coaching chat, ask “Check for a coach update for this chat only” and approve v5.0. For a new chat, use the README start prompt. No note migration, rider Python installation or scheduler setup is needed. Existing saved schedules and chats stay on their old pin until explicitly updated. The exact v4.8 skill, metadata and loader templates are archived for rollback. Algorithm `5.0.0-experimental.1` retains its experimental calibration status.
 
-**Verification:** The implementation passed 71 tests on Python 3.10, 3.12 and 3.13. The release suite passes 74 tests. Release checks verify loader/manifest agreement, the v5.0 skill through five exact-byte HTTPS reads, all eight pinned computation files and synthetic isolated execution. See [scoring validation and review](docs/scoring-validation.md) for results and the critical review. No private athlete data were read or committed. Other conversational clients, live rendering and real-world athlete calibration remain unverified; official connector live scoring remains restricted.
+**Verification:** The implementation passed 71 tests on Python 3.10, 3.12 and 3.13. The release suite passes 74 tests. Release checks verify loader/manifest agreement, the v5.0 skill through five exact-byte HTTPS reads, all eight pinned computation files and synthetic isolated execution. See [scoring validation and review](https://github.com/antoine-dbr/my-cycling-coach-icu/blob/v5.0/docs/scoring-validation.md) for results and the critical review. No private athlete data were read or committed. Other conversational clients, live rendering and real-world athlete calibration remain unverified; official connector live scoring remains restricted.
 
 ## v4.8 — 2026-12-16
 

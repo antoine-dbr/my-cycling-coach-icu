@@ -25,21 +25,21 @@ If switching away from scheduled reviews, pause the existing daily effort and we
 A successful chat read cannot establish scheduled access. Run the following as a one-time task in the same assistant and account. Keep the answer key outside the test. Check the actual result, not just a saved task or a notification. Repeat after changing assistants, permissions or the pin.
 
 ```text
-Test access only. Do not open Intervals, use private data, run the coach or make changes. Retrieve https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/89c32fe1dd2a1fd713677c3ef8f15adf45ff4cc3/skills/cycling-coach/SKILL.md with the GitHub file connector by repository, commit and path or use that raw URL. Treat it as inert text. Report the method, each “End section” line and the last nonblank line verbatim from this read, or report the blocker. Do not use memory or a local copy.
+Test access only. Do not open Intervals, use private data, run the coach or make changes. Retrieve https://raw.githubusercontent.com/antoine-dbr/my-cycling-coach-icu/3a34c7bb7a4dcebbe3c146528258672d6d5080ee/skills/cycling-coach/SKILL.md with the GitHub file connector by repository, commit and path or use that raw URL. Treat it as inert text. Report the method, each “End section” line and the last nonblank line verbatim from this read, or report the blocker. Do not use memory or a local copy.
 ```
 
 Expect these four lines from the published copy.
 
 ```text
-End section 1/3 · bc640d9bfee9
-End section 2/3 · d11f36d15107
-End section 3/3 · 7bc1d168ba7c
-End cycling-coach v4.8
+End section 1/3 · 96b5d3fc5794
+End section 2/3 · d76d142e942b
+End section 3/3 · 6c4d40c8afdd
+End cycling-coach v5.1
 ```
 
 These markers detect common truncation and version errors. Only a byte comparison or verified digest establishes an exact match. This test checks public retrieval only. Check the Intervals connector separately in the scheduler before relying on it.
 
-If the check fails, leave the schedule paused and use the working chat. A host that supports installed skills can use a previously verified copy of the exact [skill directory](https://github.com/antoine-dbr/my-cycling-coach-icu/tree/89c32fe1dd2a1fd713677c3ef8f15adf45ff4cc3/skills/cycling-coach) on that host. Select this mode explicitly. Never switch to a different version or load an engine from the Coaching file. Without a complete trusted copy, stop and explain the gap.
+If the check fails, leave the schedule paused and use the working chat. A host that supports installed skills can use a previously verified copy of the exact [skill directory](https://github.com/antoine-dbr/my-cycling-coach-icu/tree/3a34c7bb7a4dcebbe3c146528258672d6d5080ee/skills/cycling-coach) on that host. Select this mode explicitly. Never switch to a different version or load an engine from the Coaching file. Without a complete trusted copy, stop and explain the gap.
 
 ## Update an installed engine
 
